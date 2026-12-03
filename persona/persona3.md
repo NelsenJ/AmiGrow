@@ -6,21 +6,25 @@
 | Atribut | Isi |
 |---|---|
 | Peran | Murid |
-| Gambaran | Mahasiswa dari kampus yang kurang punya akses ke tentor atau kakak tingkat yang pas, sehingga belajar lewat kelas online dengan tentor dari kampus lain |
+| Kriteria pembeda | Tentor yang dibutuhkan berasal dari kampus lain |
 | Mode kelas | Online saja |
-| Nama persona | [belum ditentukan] |
-| Usia, semester, jurusan, kampus | [belum ditentukan] |
-| Tujuan | [belum ditentukan] |
-| Kebiasaan & perangkat (termasuk kondisi koneksi) | [belum ditentukan] |
-| Kutipan khas | [belum ditentukan] |
+| Konteks | Kampusnya kurang punya akses ke tentor atau kakak tingkat yang pas, sehingga belajar lewat kelas online |
 
-## Pain Point dan Kebutuhan
-| Pain point | Kebutuhan |
+## Pain Point, Kebutuhan, dan Bukti Data
+| Pain point | Kebutuhan | Bukti data (sumber) |
+|---|---|---|
+| Kampusnya kurang punya akses ke tentor atau kakak tingkat yang pas untuk mata kuliah tertentu | Menemukan tentor dari kampus lain untuk mata kuliah yang setara | [belum dicari] D3 |
+
+## Kekhawatiran (Draf)
+Kekhawatiran bukan pain point awal, melainkan alasan murid ragu belajar dengan tentor yang tidak dikenal. Status semua baris: hipotesis, divalidasi lewat survei (D9). Tidak ada sesi perkenalan atau trial, sehingga sinyal kepercayaan bertumpu pada escrow, lencana, dan ulasan.
+
+| Kekhawatiran | Fitur penjawab |
 |---|---|
-| [belum ditentukan] | [belum ditentukan] |
+| Sulit menilai kredibilitas tentor dari kampus lain yang tidak dikenal | [Feature 1](../features/feature1.md), [Feature 7](../features/feature7.md) |
+| Takut bayar di muka ke orang asing: risiko penipuan atau tentor tidak hadir | [Feature 3](../features/feature3.md), [Feature 8](../features/feature8.md) |
 
-## Fitur Terkait (Draft)
-Daftar ini disesuaikan kembali setelah pain point dan kebutuhan ditetapkan.
+## Fitur Terkait
+Pemetaan mengikuti tabel Pain Point dan Kekhawatiran di atas.
 
 - [Feature 1: Profil Akademik Tentor](../features/feature1.md)
 - [Feature 3: Sistem Escrow (Rekening Bersama)](../features/feature3.md)

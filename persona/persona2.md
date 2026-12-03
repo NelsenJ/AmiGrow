@@ -6,21 +6,27 @@
 | Atribut | Isi |
 |---|---|
 | Peran | Tentor |
-| Gambaran | Mahasiswa berprestasi (nilai mata kuliah minimal B+/A), anak kos, butuh uang saku fleksibel, dan ragu membuka data pribadi |
+| Kriteria pembeda | Mahasiswa semester 3 ke atas yang lulus mata kuliah yang diajarkan dengan nilai B+/A |
 | Mode kelas | Online atau tatap muka (tatap muka bila satu kampus dengan murid) |
-| Nama persona | [belum ditentukan] |
-| Usia, semester, jurusan, kampus | [belum ditentukan] |
-| Tujuan | [belum ditentukan] |
-| Kebiasaan & perangkat | [belum ditentukan] |
-| Kutipan khas | [belum ditentukan] |
+| Konteks | Umumnya anak kos atau jauh dari orang tua, uang saku terbatas |
 
-## Pain Point dan Kebutuhan
-| Pain point | Kebutuhan |
+## Pain Point, Kebutuhan, dan Bukti Data
+| Pain point | Kebutuhan | Bukti data (sumber) |
+|---|---|---|
+| Uang saku terbatas, butuh penghasilan tambahan (terutama anak kos atau yang jauh dari orang tua) | Sumber penghasilan tambahan dengan tarif yang ditentukan sendiri | [belum dicari] D4, D5, D6, D7 |
+| Pekerjaan paruh waktu umum kaku dan bentrok dengan jadwal kuliah | Jadwal mengajar yang fleksibel dan diatur sendiri | [belum dicari] D5, D8 |
+| Mengajar teman secara informal tidak terstruktur: sulit cari murid, tarif tidak jelas, pembayaran tidak aman | Wadah untuk menemukan murid, tarif yang jelas, dan pembayaran yang terjamin | [belum dicari] D8 |
+
+## Kekhawatiran (Draf)
+Kekhawatiran bukan pain point awal, melainkan alasan tentor ragu bergabung di AmiGrow. Status semua baris: hipotesis, divalidasi lewat survei (D9).
+
+| Kekhawatiran | Fitur penjawab |
 |---|---|
-| [belum ditentukan] | [belum ditentukan] |
+| Ragu membuka data pribadi (KTM, KHS, IPK) saat verifikasi | [Feature 2](../features/feature2.md) |
+| Proses pendaftaran dan verifikasi terasa panjang dan melelahkan | [Feature 6](../features/feature6.md) |
 
-## Fitur Terkait (Draft)
-Daftar ini disesuaikan kembali setelah pain point dan kebutuhan ditetapkan.
+## Fitur Terkait
+Pemetaan mengikuti tabel Pain Point dan Kekhawatiran di atas.
 
 - [Feature 1: Profil Akademik Tentor](../features/feature1.md)
 - [Feature 2: Verifikasi Berlapis & Privasi Aman](../features/feature2.md)
