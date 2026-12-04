@@ -1,6 +1,6 @@
 # D4: Jumlah Mahasiswa dan Perguruan Tinggi
 
-[Kembali ke README](../README.md) | [Indeks data](README.md)
+[Kembali ke README](../README.md#data-pendukung)
 
 | | |
 |---|---|

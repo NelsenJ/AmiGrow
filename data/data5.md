@@ -1,6 +1,6 @@
 # D5: Mahasiswa yang Kuliah Sambil Bekerja
 
-[Kembali ke README](../README.md) | [Indeks data](README.md)
+[Kembali ke README](../README.md#data-pendukung)
 
 | | |
 |---|---|

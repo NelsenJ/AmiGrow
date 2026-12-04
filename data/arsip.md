@@ -1,8 +1,16 @@
 # Arsip Data
 
-[Kembali ke indeks data](README.md) | [Kembali ke README](../README.md)
+[Kembali ke README](../README.md#data-pendukung)
 
-Isi file ini bukan bagian spesifikasi dan tidak dipakai di README maupun persona. Isinya baris data yang dikeluarkan saat seleksi, data yang sebelumnya sudah ditandai "tidak dipakai", daftar cek verifikasi asli, dan daftar sumber lengkap per file. Nomor S sama dengan nomor S di file data masing-masing. File ini aman dihapus bila tidak dibutuhkan lagi.
+Isi file ini bukan bagian spesifikasi dan tidak dipakai di README maupun persona. Isinya baris data yang dikeluarkan saat seleksi, data yang sebelumnya sudah ditandai "tidak dipakai", daftar cek verifikasi asli, dan daftar sumber lengkap per file. Nomor S sama dengan nomor S di file data masing-masing. Data di file ini aman dihapus bila tidak dibutuhkan lagi; simpan dulu bagian Prioritas Cek Verifikasi bila masih dipakai sebagai daftar tugas.
+
+## Prioritas Cek Verifikasi (tugas, bukan data)
+- D5, D6, D7: angka berasal dari berita atau jurnal sekunder. Cari laporan asli Survei Biaya Hidup Mahasiswa 2024 (UPN Veteran Yogyakarta dan Bank Indonesia DIY) dan survei Project Multatuli dan APATIS.
+- D2: catat tanggal akses dan screenshot halaman harga EduPoint.
+- D9: cek booklet OJK (periode dan angka 608.167) dan PDF APJII 2026 (angka 15,0% dan ukuran sampel).
+- D10: buka laporan APJII 2025 dan 2026 langsung, dan cek angka 97,67% di tabel BPS.
+- D1, D3, D4, D8: cek angka ke sumber asli; untuk D4, ambil mahasiswa per jenjang dari Buku Statistik Pendidikan Tinggi 2024.
+- Daftar cek asli per file ada di bagian masing-masing di bawah.
 
 ## D1: Kesulitan Akademik Mahasiswa
 

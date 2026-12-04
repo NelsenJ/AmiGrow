@@ -1,6 +1,6 @@
 # D10: Kepemilikan Smartphone dan Akses Internet
 
-[Kembali ke README](../README.md) | [Indeks data](README.md)
+[Kembali ke README](../README.md#data-pendukung)
 
 | | |
 |---|---|

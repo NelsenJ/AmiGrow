@@ -1,6 +1,6 @@
 # D8: Kerja Paruh Waktu dan Mengajar Les Privat Informal
 
-[Kembali ke README](../README.md) | [Indeks data](README.md)
+[Kembali ke README](../README.md#data-pendukung)
 
 | | |
 |---|---|

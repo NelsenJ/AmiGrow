@@ -1,6 +1,6 @@
 # D7: Pengeluaran Bulanan Mahasiswa
 
-[Kembali ke README](../README.md) | [Indeks data](README.md)
+[Kembali ke README](../README.md#data-pendukung)
 
 | | |
 |---|---|

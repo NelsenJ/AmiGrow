@@ -1,6 +1,6 @@
 # D3: Sebaran Perguruan Tinggi dan Mahasiswa per Provinsi
 
-[Kembali ke README](../README.md) | [Indeks data](README.md)
+[Kembali ke README](../README.md#data-pendukung)
 
 | | |
 |---|---|

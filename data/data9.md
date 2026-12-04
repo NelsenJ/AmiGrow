@@ -1,6 +1,6 @@
 # D9: Bayar di Muka, Privasi, dan Verifikasi
 
-[Kembali ke README](../README.md) | [Indeks data](README.md)
+[Kembali ke README](../README.md#data-pendukung)
 
 | | |
 |---|---|

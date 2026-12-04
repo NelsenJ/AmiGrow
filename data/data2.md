@@ -1,6 +1,6 @@
 # D2: Tarif Les Privat dan Bimbel Tingkat Perguruan Tinggi
 
-[Kembali ke README](../README.md) | [Indeks data](README.md)
+[Kembali ke README](../README.md#data-pendukung)
 
 | | |
 |---|---|

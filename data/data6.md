@@ -1,6 +1,6 @@
 # D6: Mahasiswa Perantau, Indekos, dan Ketergantungan pada Orang Tua
 
-[Kembali ke README](../README.md) | [Indeks data](README.md)
+[Kembali ke README](../README.md#data-pendukung)
 
 | | |
 |---|---|
