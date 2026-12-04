@@ -5,35 +5,6 @@
 ## Overview
 AmiGrow adalah marketplace les privat antar-mahasiswa dengan sistem bayar per sesi, yang menghubungkan mahasiswa yang kesulitan memahami mata kuliah dengan kakak tingkat atau teman sebaya berprestasi di seluruh Indonesia.
 
-## Directories
-```
-AmiGrow/
-├── README.md
-├── features/
-│   └── feature1.md ... feature8.md
-├── persona/
-│   ├── persona1.md
-│   ├── persona2.md
-│   ├── persona3.md
-│   └── persona-flow.md
-└── data/
-    ├── data1.md ... data10.md
-    └── arsip.md (data yang tidak dipakai)
-```
-
-| File | Fitur |
-|---|---|
-| [features/feature1.md](features/feature1.md) | Profil Akademik Tentor |
-| [features/feature2.md](features/feature2.md) | Verifikasi Berlapis & Privasi Aman |
-| [features/feature3.md](features/feature3.md) | Sistem Escrow (Rekening Bersama) |
-| [features/feature4.md](features/feature4.md) | Pembelajaran Hybrid & Keamanan Offline |
-| [features/feature5.md](features/feature5.md) | Chat Anti-Bypass |
-| [features/feature6.md](features/feature6.md) | Onboarding Tentor Low-Friction |
-| [features/feature7.md](features/feature7.md) | Trust Signals pada Kartu Profil |
-| [features/feature8.md](features/feature8.md) | Penanganan Edge Case (Penolakan Dokumen, Komplain & Refund) |
-
-Persona ada di bagian [Target Pengguna](#target-pengguna). Data pendukung ada di bagian [Data Pendukung](#data-pendukung).
-
 ## Problem & Solution
 | | Deskripsi |
 |---|---|
@@ -58,17 +29,13 @@ Murid dan tentor dicocokkan lewat mata kuliah dan jurusan. Tentor dari kampus la
 | Murid dan tentor satu kampus | Online atau tatap muka (murid bebas memilih) | Area publik kampus tersebut |
 | Murid dan tentor beda kampus | Online saja | Tidak ada |
 
-- Mata kuliah yang namanya berbeda antar kampus disetarakan lewat kategori mata kuliah buatan AmiGrow. Daftar kategori: [belum ditentukan]
-
-**Persona**
-
+## Persona
 Persona dibedakan berdasarkan peran dan kondisi akses (murid atau tentor, satu kampus atau beda kampus). Isi tiap persona dibatasi pada kriteria pembeda, pain point, kebutuhan, dan bukti data. Kekhawatiran (alasan ragu memakai AmiGrow) dicatat terpisah dari pain point.
 
-| Persona | Kriteria pembeda | Pain point utama | Mode kelas |
-|---|---|---|---|
-| [Persona 1: Murid (Satu Kampus)](persona/persona1.md) | Tentor tersedia di kampus yang sama | Sulit memahami materi tertentu; bimbel dan les privat mahal serta tidak sesuai kurikulum kampus | Online atau tatap muka |
-| [Persona 2: Tentor](persona/persona2.md) | Semester 3 ke atas, lulus mata kuliah dengan nilai B+/A | Uang saku terbatas; pekerjaan paruh waktu kaku dan bentrok dengan kuliah; mengajar informal tidak terstruktur | Online atau tatap muka |
-| [Persona 3: Murid Lintas Kampus (Online)](persona/persona3.md) | Tentor berasal dari kampus lain | Kampusnya kurang punya akses ke tentor atau kakak tingkat yang pas | Online saja |
+Ringkasan dan tautan tiap persona ada di bagian [Directories](#directories).
+
+## Mata Kuliah
+Mata kuliah yang namanya berbeda antar kampus disetarakan lewat kategori mata kuliah buatan AmiGrow. Daftar kategori: [belum ditentukan]
 
 ## Data Pendukung
 Ringkasan data publik yang dipakai (hasil riset lewat Perplexity). Rincian, rumusan yang boleh ditulis, dan keterbatasan tiap data ada di folder [data](data/data1.md). Data yang tidak dipakai ada di [arsip](data/arsip.md).
@@ -130,6 +97,43 @@ Label cakupan: **Nasional** (berlaku untuk seluruh Indonesia), **Pendekatan** (a
 - MUST NOT memaksa tentor menyelesaikan seluruh verifikasi di langkah awal onboarding (harus bisa dilewati dulu).
 - MUST NOT menampilkan data pribadi sensitif tentor ke publik (KTM, IPK keseluruhan, nomor HP).
 - MUST NOT menawarkan kelas tatap muka antara murid dan tentor dari kampus berbeda.
+
+## Directories
+```
+AmiGrow/
+├── README.md
+├── features/
+│   └── feature1.md ... feature8.md
+├── persona/
+│   ├── persona1.md
+│   ├── persona2.md
+│   ├── persona3.md
+│   └── persona-flow.md
+└── data/
+    ├── data1.md ... data10.md
+    └── arsip.md (data yang tidak dipakai)
+```
+
+**Persona**
+
+| Persona | Kriteria pembeda | Pain point utama | Mode kelas |
+|---|---|---|---|
+| [Persona 1: Murid (Satu Kampus)](persona/persona1.md) | Tentor tersedia di kampus yang sama | Sulit memahami materi tertentu; bimbel dan les privat mahal serta tidak sesuai kurikulum kampus | Online atau tatap muka |
+| [Persona 2: Tentor](persona/persona2.md) | Semester 3 ke atas, lulus mata kuliah dengan nilai B+/A | Uang saku terbatas; pekerjaan paruh waktu kaku dan bentrok dengan kuliah; mengajar informal tidak terstruktur | Online atau tatap muka |
+| [Persona 3: Murid Lintas Kampus (Online)](persona/persona3.md) | Tentor berasal dari kampus lain | Kampusnya kurang punya akses ke tentor atau kakak tingkat yang pas | Online saja |
+
+**Fitur**
+
+| File | Fitur |
+|---|---|
+| [features/feature1.md](features/feature1.md) | Profil Akademik Tentor |
+| [features/feature2.md](features/feature2.md) | Verifikasi Berlapis & Privasi Aman |
+| [features/feature3.md](features/feature3.md) | Sistem Escrow (Rekening Bersama) |
+| [features/feature4.md](features/feature4.md) | Pembelajaran Hybrid & Keamanan Offline |
+| [features/feature5.md](features/feature5.md) | Chat Anti-Bypass |
+| [features/feature6.md](features/feature6.md) | Onboarding Tentor Low-Friction |
+| [features/feature7.md](features/feature7.md) | Trust Signals pada Kartu Profil |
+| [features/feature8.md](features/feature8.md) | Penanganan Edge Case (Penolakan Dokumen, Komplain & Refund) |
 
 ---
 
