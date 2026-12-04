@@ -23,6 +23,6 @@ Alur yang jelas saat terjadi masalah, yaitu dokumen verifikasi ditolak atau tent
 - Penanganan komplain di luar cakupan refund (misalnya kualitas sesi): [belum ditentukan]
 
 ## Persona Terkait
-- [Persona 1: Murid (Semester Awal)](../persona/persona1.md)
+- [Persona 1: Murid (Satu Kampus)](../persona/persona1.md)
 - [Persona 2: Tentor](../persona/persona2.md)
 - [Persona 3: Murid Lintas Kampus (Online)](../persona/persona3.md)

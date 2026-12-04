@@ -18,5 +18,5 @@ Sinyal kepercayaan ditampilkan menonjol di kartu profil tentor agar murid dapat 
 - [ ] Ulasan hanya muncul dengan label "Terverifikasi" bila berasal dari sesi yang selesai.
 
 ## Persona Terkait
-- [Persona 1: Murid (Semester Awal)](../persona/persona1.md)
+- [Persona 1: Murid (Satu Kampus)](../persona/persona1.md)
 - [Persona 3: Murid Lintas Kampus (Online)](../persona/persona3.md)

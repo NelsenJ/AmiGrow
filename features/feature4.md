@@ -23,6 +23,6 @@ Kelas dapat dilakukan online atau tatap muka di area publik kampus, dengan fitur
 - [ ] Validasi selesai lewat QR/OTP memberi umpan balik sukses/gagal yang jelas; jika gagal ada opsi coba lagi atau bantuan.
 
 ## Persona Terkait
-- [Persona 1: Murid (Semester Awal)](../persona/persona1.md)
+- [Persona 1: Murid (Satu Kampus)](../persona/persona1.md)
 - [Persona 2: Tentor](../persona/persona2.md)
 - [Persona 3: Murid Lintas Kampus (Online)](../persona/persona3.md)

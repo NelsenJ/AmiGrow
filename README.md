@@ -11,11 +11,13 @@ AmiGrow/
 ├── README.md
 ├── features/
 │   └── feature1.md ... feature8.md
-└── persona/
-    ├── persona1.md
-    ├── persona2.md
-    ├── persona3.md
-    └── persona-flow.md
+├── persona/
+│   ├── persona1.md
+│   ├── persona2.md
+│   ├── persona3.md
+│   └── persona-flow.md
+└── data/
+    └── data1.md ... data10.md
 ```
 
 **Persona**
@@ -40,14 +42,29 @@ AmiGrow/
 | [features/feature7.md](features/feature7.md) | Trust Signals pada Kartu Profil |
 | [features/feature8.md](features/feature8.md) | Penanganan Edge Case (Penolakan Dokumen, Komplain & Refund) |
 
+**Data**
+
+| File | Isi |
+|---|---|
+| [data/data1.md](data/data1.md) | D1: Kesulitan akademik mahasiswa |
+| [data/data2.md](data/data2.md) | D2: Tarif les privat dan bimbel tingkat perguruan tinggi |
+| [data/data3.md](data/data3.md) | D3: Sebaran perguruan tinggi dan mahasiswa per provinsi |
+| [data/data4.md](data/data4.md) | D4: Jumlah mahasiswa dan perguruan tinggi |
+| [data/data5.md](data/data5.md) | D5: Mahasiswa yang kuliah sambil bekerja |
+| [data/data6.md](data/data6.md) | D6: Mahasiswa perantau, indekos, dan ketergantungan pada orang tua |
+| [data/data7.md](data/data7.md) | D7: Pengeluaran bulanan mahasiswa |
+| [data/data8.md](data/data8.md) | D8: Kerja paruh waktu dan mengajar les privat informal |
+| [data/data9.md](data/data9.md) | D9: Bayar di muka, privasi, dan verifikasi |
+| [data/data10.md](data/data10.md) | D10: Kepemilikan smartphone dan akses internet |
+
 ## Problem & Solution
 
 | | Deskripsi |
 |---|---|
 | **Masalah** | Mahasiswa sulit memahami materi kuliah spesifik, sementara bimbel konvensional mahal dan tidak sesuai kurikulum kampus. Di sisi lain, banyak mahasiswa berprestasi (terutama anak kos) butuh penghasilan tambahan yang fleksibel. |
 | **Solusi** | Menghubungkan pencari les (murid) dan tentor sesama mahasiswa di seluruh Indonesia, dengan tarif per sesi yang ditentukan sendiri oleh tentor. |
-| **Bukti sisi murid** | [belum dicari] Data D1, D2, D3 (lihat [Sumber Data](#sumber-data)) |
-| **Bukti sisi tentor** | [belum dicari] Data D4, D5, D6, D7, D8 (lihat [Sumber Data](#sumber-data)) |
+| **Bukti sisi murid** | Contoh tarif les privat kuliah di platform berada pada kisaran Rp102.000 sampai Rp239.000 per jam ([D2](data/data2.md), 2026). Sebaran perguruan tinggi tidak merata: Jawa Barat memiliki 367 PT, sedangkan Kalimantan Utara dan Papua Selatan masing-masing 9 dan 8 PT ([D3](data/data3.md), BPS/PDDikti 2024). Bukti kesulitan akademik hanya berupa studi lokal; data nasional tidak ditemukan ([D1](data/data1.md)). |
+| **Bukti sisi tentor** | Indonesia memiliki 8.467.714 mahasiswa terdaftar pada 2.937 perguruan tinggi ([D4](data/data4.md), BPS/PDDikti 2024). Survei lokal DIY mencatat rata-rata pengeluaran mahasiswa Rp2.966.514 per bulan ([D7](data/data7.md), 2024) dan 52,49% mahasiswa tinggal di kos ([D6](data/data6.md), 2023). Data nasional untuk mahasiswa yang bekerja, merantau, dan uang saku tidak ditemukan ([D5](data/data5.md), [D6](data/data6.md), [D7](data/data7.md)). |
 
 Pain point terperinci per persona ada di folder [persona](persona/persona1.md).
 
@@ -55,7 +72,7 @@ Pain point terperinci per persona ada di folder [persona](persona/persona1.md).
 - **Cakupan:** seluruh mahasiswa di Indonesia, tidak terbatas pada satu universitas.
 - **Jenjang:** D3, S1, dan S2.
 - **Rumpun jurusan:** semua jurusan.
-- **Sumber data pain point:** survei dan data publik (riset belum dilakukan).
+- **Sumber data pain point:** data publik (riset awal sudah dilakukan, lihat [Sumber Data](#sumber-data)). Survei sendiri belum dilakukan.
 - **Pencocokan berdasarkan jenjang:** [belum ditentukan]
 
 **Aturan pencocokan dan mode kelas**
@@ -81,20 +98,20 @@ Persona dibedakan berdasarkan peran dan kondisi akses (murid atau tentor, satu k
 
 ## Sumber Data
 
-Daftar data yang perlu dicari untuk membuktikan pain point. Kolom sumber hanyalah kandidat dan belum diverifikasi ketersediaannya. Data yang tidak tersedia secara publik dilengkapi lewat survei kecil.
+Hasil riset data publik (dikumpulkan lewat Perplexity). Rincian angka, sumber, data yang tidak dipakai, dan daftar verifikasi ada di folder [data](data/data1.md). Label cakupan: **Nasional** (berlaku untuk seluruh Indonesia), **Pendekatan** (angka dikutip sekunder atau mengukur hal yang berdekatan), **Lokal** (satu kampus, kota, atau wilayah), **Contoh pasar** (tarif platform, bukan rata-rata), dan **Tidak ditemukan**. Semua angka masih perlu dicek ke sumber aslinya sebelum masuk proposal.
 
-| ID | Data yang dicari | Membuktikan | Kemungkinan sumber | Prioritas | Ditaruh di |
-|---|---|---|---|---|---|
-| D1 | Distribusi nilai atau IPK mahasiswa; angka mahasiswa mengulang mata kuliah atau putus kuliah | Murid kesulitan memahami materi | PDDikti, jurnal, data kampus yang terbuka | Pendukung | [Persona 1](persona/persona1.md), pain point 1 |
-| D2 | Harga les privat atau bimbel tingkat perguruan tinggi per jam; keberadaan layanan ini | Alternatif yang ada mahal dan tidak sesuai kurikulum | Pencarian marketplace dan media sosial (dikumpulkan manual) | Utama | [Persona 1](persona/persona1.md), pain point 2; Problem & Solution |
-| D3 | Sebaran perguruan tinggi dan akreditasi per wilayah; rasio dosen terhadap mahasiswa | Kampus tertentu kurang punya akses ke tentor yang pas | PDDikti, BAN-PT | Utama | [Persona 3](persona/persona3.md), pain point 1; Problem & Solution |
-| D4 | Jumlah mahasiswa aktif per jenjang (D3, S1, S2) | Ukuran pasar tentor dan murid | PDDikti, statistik pendidikan tinggi Kemendikbudristek | Utama | [Persona 2](persona/persona2.md), pain point 1; Problem & Solution |
-| D5 | Persentase mahasiswa yang kuliah sambil bekerja dan yang hanya kuliah | Mahasiswa butuh penghasilan tambahan | BPS, jurnal, survei publik | Utama | [Persona 2](persona/persona2.md), pain point 1 dan 2 |
-| D6 | Persentase mahasiswa yang tinggal jauh dari orang tua (anak kos atau merantau) | Mahasiswa bergantung pada uang kiriman | BPS, jurnal | Utama | [Persona 2](persona/persona2.md), pain point 1 |
-| D7 | Rata-rata uang saku atau pengeluaran bulanan mahasiswa | Uang saku terbatas | Survei publik, jurnal | Utama | [Persona 2](persona/persona2.md), pain point 1 |
-| D8 | Hasil survei kecil: bentrok jadwal pekerjaan paruh waktu; kesulitan mencari murid, tarif tidak jelas, dan pembayaran tidak aman saat mengajar informal | Pain point tentor 2 dan 3 | Survei sendiri (data publik kemungkinan terbatas) | Utama | [Persona 2](persona/persona2.md), pain point 2 dan 3 |
-| D9 | Hasil survei kecil: kekhawatiran murid (bayar di muka, kredibilitas tentor, keamanan tatap muka) dan tentor (data pribadi, proses verifikasi) | Validasi tabel Kekhawatiran | Survei sendiri | Utama | Tabel Kekhawatiran di tiga persona |
-| D10 | Akses internet dan kepemilikan HP di kalangan mahasiswa | Kelayakan platform mobile dan kelas online | BPS, APJII | Pendukung | Tech Stack (alasan platform mobile); [Persona 3](persona/persona3.md) |
+| Data | Hasil utama | Cakupan | Dipakai di |
+|---|---|---|---|
+| [D1](data/data1.md) | Studi lokal kesulitan memahami materi; satu angka putus studi bidang kesehatan 2019. Nasional tidak ditemukan. | Pendekatan, Lokal | [Persona 1](persona/persona1.md), pain point 1 |
+| [D2](data/data2.md) | Tarif les privat kuliah Rp102.000 sampai Rp239.000 per jam (2026). | Contoh pasar | [Persona 1](persona/persona1.md), pain point 2 |
+| [D3](data/data3.md) | Sebaran PT dan mahasiswa per provinsi (2024). | Nasional | [Persona 3](persona/persona3.md), pain point 1 |
+| [D4](data/data4.md) | 8.467.714 mahasiswa pada 2.937 PT (2024). Rincian jenjang belum ada. | Nasional (total) | [Persona 2](persona/persona2.md), pain point 1 |
+| [D5](data/data5.md) | Lebih dari 25% mahasiswa Yogyakarta kuliah sambil bekerja (2024). Nasional tidak ditemukan. | Lokal | [Persona 2](persona/persona2.md), pain point 1 dan 2 |
+| [D6](data/data6.md) | 52,49% mahasiswa DIY tinggal di kos (2023). Nasional tidak ditemukan. | Lokal | [Persona 2](persona/persona2.md), pain point 1 |
+| [D7](data/data7.md) | Pengeluaran mahasiswa DIY Rp2.966.514 per bulan (2024). Nasional tidak ditemukan. | Lokal | [Persona 2](persona/persona2.md), pain point 1 |
+| [D8](data/data8.md) | Studi lokal kualitatif tentang bentrok jadwal, tarif beragam, pembayaran manual; contoh honor tutor platform. | Lokal, Contoh pasar | [Persona 2](persona/persona2.md), pain point 2 dan 3 |
+| [D9](data/data9.md) | 608.167 laporan penipuan transaksi keuangan ke IASC (2024 sampai 2026); proxy privasi APJII. | Nasional (proxy) | Tabel Kekhawatiran di tiga persona |
+| [D10](data/data10.md) | 97,67% usia 19 sampai 24 tahun mengakses internet (2024); 83,39% pengguna internet lewat smartphone (2025). | Nasional (pendekatan) | Tech Stack; [Persona 3](persona/persona3.md) |
 
 ## Design Goals (UI/UX)
 1. **Low friction:** pendaftaran dan pencarian tentor terasa singkat dan ringan.
@@ -108,7 +125,7 @@ Daftar data yang perlu dicari untuk membuktikan pain point. Kolom sumber hanyala
 - **Usability Testing:** [Asumsi] Maze atau uji manual ke 5 pengguna (mahasiswa)
 - **Design System:** Figma Variables + Components (warna, tipografi, spacing, komponen reusable)
 - **Platform target:** Mobile app (Android/iOS), ukuran frame 390 × 844
-- **Alasan platform mobile:** mayoritas mahasiswa mengakses lewat HP, dan fitur membutuhkan HP (scan QR, notifikasi, kamera untuk KTM/KHS).
+- **Alasan platform mobile:** mayoritas mahasiswa mengakses lewat HP, dan fitur membutuhkan HP (scan QR, notifikasi, kamera untuk KTM/KHS). Pendukung: 97,67% penduduk usia 19 sampai 24 tahun mengakses internet (BPS, 2024) dan 83,39% pengguna internet mengakses lewat smartphone (APJII, 2025). Angka ini data pendekatan, bukan kepemilikan smartphone mahasiswa ([D10](data/data10.md)).
 
 > Catatan: ini adalah spesifikasi desain, bukan kode. Jika dibutuhkan prototype yang bisa dijalankan, tambahkan stack front-end di bagian ini.
 
@@ -156,4 +173,4 @@ Daftar data yang perlu dicari untuk membuktikan pain point. Kolom sumber hanyala
 
 ---
 
-*Item bertanda **[Asumsi]** adalah tambahan untuk melengkapi spesifikasi dan bukan bagian dari diskusi awal. Item bertanda `[belum ditentukan]` sengaja dikosongkan sampai diputuskan. Item bertanda `[belum dicari]` menunggu data dari bagian Sumber Data.*
+*Item bertanda **[Asumsi]** adalah tambahan untuk melengkapi spesifikasi dan bukan bagian dari diskusi awal. Item bertanda `[belum ditentukan]` sengaja dikosongkan sampai diputuskan. Label bukti (Nasional, Pendekatan, Lokal, Contoh pasar, Tidak ditemukan) dijelaskan di bagian Sumber Data.*

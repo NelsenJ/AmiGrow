@@ -18,6 +18,6 @@ Komunikasi sebelum pembayaran hanya bisa dilakukan di dalam aplikasi, dengan sen
 - [ ] Pengguna memahami alasan sensor tanpa merasa dituduh (copy/microcopy ramah).
 
 ## Persona Terkait
-- [Persona 1: Murid (Semester Awal)](../persona/persona1.md)
+- [Persona 1: Murid (Satu Kampus)](../persona/persona1.md)
 - [Persona 2: Tentor](../persona/persona2.md)
 - [Persona 3: Murid Lintas Kampus (Online)](../persona/persona3.md)

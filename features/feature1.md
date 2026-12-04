@@ -26,6 +26,6 @@ Halaman profil yang menampilkan identitas akademik tentor secara ringkas dan kre
 - Daftar kategori mata kuliah AmiGrow: [belum ditentukan]
 
 ## Persona Terkait
-- [Persona 1: Murid (Semester Awal)](../persona/persona1.md)
+- [Persona 1: Murid (Satu Kampus)](../persona/persona1.md)
 - [Persona 2: Tentor](../persona/persona2.md)
 - [Persona 3: Murid Lintas Kampus (Online)](../persona/persona3.md)

@@ -29,6 +29,6 @@ Murid membayar per sesi di muka, dana ditahan oleh aplikasi, dan baru dicairkan 
 - Kebijakan pembatalan sesi oleh murid: [belum ditentukan]
 
 ## Persona Terkait
-- [Persona 1: Murid (Semester Awal)](../persona/persona1.md)
+- [Persona 1: Murid (Satu Kampus)](../persona/persona1.md)
 - [Persona 2: Tentor](../persona/persona2.md)
 - [Persona 3: Murid Lintas Kampus (Online)](../persona/persona3.md)
