@@ -42,31 +42,20 @@ Persona dibedakan berdasarkan peran dan kondisi akses (murid atau tentor, satu k
 Mata kuliah yang namanya berbeda antar kampus disetarakan lewat kategori mata kuliah buatan AmiGrow. Daftar kategori: [belum ditentukan]
 
 ## Data Pendukung
-Ringkasan data publik yang dipakai (hasil riset lewat Perplexity), sudah diseleksi. Rincian, rumusan yang boleh ditulis, dan keterbatasan tiap data ada di [data/arsip.md](data/arsip.md), yang juga memuat data yang tidak dipakai. Data yang masih harus dicari ada di [needed-data](data/needed-data.md).
+Ringkasan data publik yang dipakai (hasil riset lewat Perplexity). Tabel lengkap, sumber, rumusan yang boleh ditulis, keterbatasan, dan data yang tidak dipakai ada di [data/arsip.md](data/arsip.md). Data yang masih harus dicari ada di [needed-data](data/needed-data.md).
 
-| Data | Angka | Sumber | Link |
+| No | Topik | Temuan utama | Cakupan |
 |---|---|---|---|
-| [Kesulitan memahami materi pada mahasiswa ber-IPK rendah](data/arsip.md#kesulitan-akademik) | Temuan kualitatif, 23 informan (2022, Lokal: FK Universitas Pattimura) | Jurnal JPKI (UGM) | [journal.ugm.ac.id](https://journal.ugm.ac.id/jpki/article/download/80162/36823) |
-| [Mahasiswa ber-IPK di bawah 2,50](data/arsip.md#kesulitan-akademik) | 9,6% tahun pertama; 7,6% tahun kedua (2022, Lokal: FK Universitas Pattimura) | Jurnal JPKI (UGM) | [journal.ugm.ac.id](https://journal.ugm.ac.id/jpki/article/download/80162/36823) |
-| [Tarif les privat kuliah, nasional](data/arsip.md#tarif-les) | Rp126.000 per 60 menit; Rp159.000 per 90 menit; Rp102.000 per jam (paket bulanan 120 menit) (2026, Contoh pasar) | EduPoint | [edupoint.id](https://edupoint.id/id/program/akademik/kuliah) |
-| [Tarif les privat kuliah, Jakarta](data/arsip.md#tarif-les) | Rp239.000 per jam, 60 menit (2026, Contoh pasar) | EduPoint | [edupoint.id](https://edupoint.id/id/les-privat/jakarta/kuliah) |
-| [Tarif les privat matematika universitas](data/arsip.md#tarif-les) | Mulai Rp175.000 per 90 menit, sekitar Rp116.667 per jam (2026, Contoh pasar) | Ruangguru | [ruangguru.com](https://www.ruangguru.com/privat/matematika) |
-| [Provinsi dengan perguruan tinggi terbanyak](data/arsip.md#sebaran-perguruan-tinggi) | Jawa Barat 367 PT (856.961 mahasiswa); Jawa Timur 344 (947.251); DKI Jakarta 250 (768.603); Jawa Tengah 241 (678.569) (2024, Nasional) | BPS (bersumber PDDikti) | [bps.go.id](https://www.bps.go.id/id/statistics-table/3/Y21kVGRHNXZVMEl3S3pCRlIyMHJRbnB1WkVZemR6MDkjMw==/-i-number-of-universities-sup-1--sup---lecturers--and-students--public-and-private--under-the-ministry-of-research--technology--and-high-education-ministry-of-education-and-culture-by-province--i---2024.html?year=2024) |
-| [Provinsi dengan perguruan tinggi paling sedikit](data/arsip.md#sebaran-perguruan-tinggi) | Papua Tengah 11 PT (5.643 mahasiswa); Kalimantan Utara 9 (14.859); Papua Pegunungan 9 (7.193); Papua Selatan 8 (16.391) (2024, Nasional) | BPS (bersumber PDDikti) | [bps.go.id](https://www.bps.go.id/id/statistics-table/3/Y21kVGRHNXZVMEl3S3pCRlIyMHJRbnB1WkVZemR6MDkjMw==/-i-number-of-universities-sup-1--sup---lecturers--and-students--public-and-private--under-the-ministry-of-research--technology--and-high-education-ministry-of-education-and-culture-by-province--i---2024.html?year=2024) |
-| [Jumlah mahasiswa dan perguruan tinggi](data/arsip.md#jumlah-mahasiswa) | 8.467.714 mahasiswa terdaftar (semua jenjang) pada 2.937 PT (2024, Nasional) | BPS (bersumber PDDikti) | [bps.go.id](https://www.bps.go.id/id/statistics-table/3/Y21kVGRHNXZVMEl3S3pCRlIyMHJRbnB1WkVZemR6MDkjMw==/-i-number-of-universities-sup-1--sup---lecturers--and-students--public-and-private--under-the-ministry-of-research--technology--and-high-education-ministry-of-education-and-culture-by-province--i---2024.html?year=2024) |
-| [Mahasiswa yang kuliah sambil bekerja](data/arsip.md#mahasiswa-kuliah-sambil-bekerja) | Lebih dari 25% mahasiswa Yogyakarta (2024, Lokal) | Survei Biaya Hidup Mahasiswa 2024 (UPN Veteran Yogyakarta dan Bank Indonesia), dikutip Jurnal IKON | [journals.upi-yai.ac.id](https://journals.upi-yai.ac.id/index.php/IKON/article/download/6971/5539/) |
-| [Tempat tinggal mahasiswa](data/arsip.md#perantau-dan-kos) | 52,49% tinggal di kos; 30,45% tinggal bersama keluarga (2023, Lokal: DIY, 384 responden) | Survei Project Multatuli dan APATIS | [projectmultatuli.org](https://projectmultatuli.org/mahasiswa-yogyakarta-dicekik-biaya-kuliah-terkuras-mental-dan-fisik-karena-ukt-mahal-tak-tepat-sasaran/) |
-| [Rata-rata pengeluaran bulanan mahasiswa](data/arsip.md#pengeluaran-mahasiswa) | Rp2.966.514 per bulan, 2.000 mahasiswa (2024, Lokal: DIY) | Survei Biaya Hidup Mahasiswa 2024 (UPN Veteran Yogyakarta dan BI DIY), dimuat detik.com | [detik.com](https://www.detik.com/edu/edutainment/d-7739682/dilema-yogya-umr-rendah-biaya-hidup-mahasiswa-tinggi-dan-bahagia) |
-| [Porsi pengeluaran untuk kos dan makan](data/arsip.md#pengeluaran-mahasiswa) | Kos 22%; makan dan minum 26% (2024, Lokal: DIY) | Survei yang sama, dimuat detik.com | [detik.com](https://www.detik.com/edu/perguruan-tinggi/d-7486796/biaya-gaya-hidup-mahasiswa-2024-di-jogja-meningkat-terbanyak-untuk-skincare) |
-| [Bentrok jadwal dan kelelahan pada mahasiswa pekerja](data/arsip.md#mahasiswa-pekerja-dan-les-privat) | Temuan kualitatif, 10 mahasiswa (2026, Lokal: Kota Medan) | Jurnal Educator (P4I) | [jurnalp4i.com](https://www.jurnalp4i.com/index.php/educator/article/view/16121) |
-| [Pembayaran les tunai atau transfer WhatsApp](data/arsip.md#mahasiswa-pekerja-dan-les-privat) | Rentan salah hitung dan salah catat; temuan kualitatif (tahun tidak disebut, Pendekatan) | Jurnal Methodika | [ejurnal.methodist.ac.id](https://ejurnal.methodist.ac.id/index.php/methodika/article/download/3680/2225) |
-| [Tarif les privat beragam](data/arsip.md#mahasiswa-pekerja-dan-les-privat) | Kualitas layanan bervariasi; temuan kualitatif (tahun tidak disebut, Pendekatan) | Jurnal Teknika (Polsri) | [jurnal.polsri.ac.id](https://jurnal.polsri.ac.id/index.php/teknika/article/download/7936/2937) |
-| [Honor tutor les privat, Bandung](data/arsip.md#mahasiswa-pekerja-dan-les-privat) | Rp100.000 sampai Rp425.000 per jam (2026, Contoh pasar) | EduPoint | [edupoint.id](https://edupoint.id/id/tutor/bandung) |
-| [Honor tutor les privat, Aceh Jaya](data/arsip.md#mahasiswa-pekerja-dan-les-privat) | Rp35.000 sampai Rp130.000 per pertemuan; beberapa kategori Rp35.000 sampai Rp120.000 per jam (2026, Contoh pasar) | EduPoint | [edupoint.id](https://edupoint.id/id/tutor/aceh-jaya) |
-| [Akses internet penduduk usia 19 sampai 24 tahun](data/arsip.md#akses-internet) | 97,67%; seluruh penduduk 72,78% sebagai pembanding (2024, Nasional, pendekatan) | BPS, Statistik Telekomunikasi Indonesia 2024 | [bps.go.id](https://www.bps.go.id/id/publication/2025/08/29/beaa2be400eda6ce6c636ef8/statistik-telekomunikasi-indonesia-2024.html) |
-| [Pengguna internet yang mengakses lewat smartphone](data/arsip.md#akses-internet) | 83,39%, 8.700 responden di 38 provinsi (2025, Nasional) | APJII | [survei.apjii.or.id](https://survei.apjii.or.id/) |
-| [Penetrasi internet provinsi tertinggi](data/arsip.md#akses-internet) | DKI Jakarta 91,35%; DI Yogyakarta 91,18%; Bali 90,59% (2025, Nasional) | APJII, via Databoks | [databoks.katadata.co.id](https://databoks.katadata.co.id/teknologi-telekomunikasi/statistik/68a5b6a1d8cbe/tingkat-penetrasi-internet-di-38-provinsi-indonesia-pada-2025) |
-| [Penetrasi internet provinsi terendah](data/arsip.md#akses-internet) | Sulawesi Barat 53,03%; Papua Pegunungan 57,50%; Sulawesi Tengah 63,57%; Kalimantan Selatan 64,67% (2025, Nasional) | APJII, via Databoks | [databoks.katadata.co.id](https://databoks.katadata.co.id/en/technology-telecommunications/statistics/68a5b6a1d8cbe/internet-penetration-rate-in-38-indonesian-provinces-in-2025) |
+| D1 | [Kesulitan akademik](data/arsip.md#kesulitan-akademik) | Mahasiswa ber-IPK rendah kesulitan memahami materi; 9,6% tahun pertama dan 7,6% tahun kedua ber-IPK di bawah 2,50 (2022) | Lokal |
+| D2 | [Tarif les](data/arsip.md#tarif-les) | Les privat kuliah Rp102.000 sampai Rp239.000 per jam (2026) | Contoh pasar |
+| D3 | [Sebaran perguruan tinggi](data/arsip.md#sebaran-perguruan-tinggi) | Tidak merata antar provinsi: Jawa Barat 367 PT, Papua Selatan 8 PT (2024) | Nasional |
+| D4 | [Jumlah mahasiswa](data/arsip.md#jumlah-mahasiswa) | 8.467.714 mahasiswa terdaftar (semua jenjang) di 2.937 PT (2024) | Nasional |
+| D5 | [Mahasiswa kuliah sambil bekerja](data/arsip.md#mahasiswa-kuliah-sambil-bekerja) | Lebih dari 25% mahasiswa Yogyakarta kuliah sambil bekerja (2024) | Lokal |
+| D6 | [Perantau dan kos](data/arsip.md#perantau-dan-kos) | 52,49% mahasiswa DIY tinggal di kos (2023) | Lokal |
+| D7 | [Pengeluaran mahasiswa](data/arsip.md#pengeluaran-mahasiswa) | Rata-rata Rp2.966.514 per bulan; kos 22%, makan dan minum 26% (DIY, 2024) | Lokal |
+| D8 | [Mahasiswa pekerja dan les privat](data/arsip.md#mahasiswa-pekerja-dan-les-privat) | Mahasiswa pekerja mengalami bentrok jadwal dan kelelahan; pembayaran les manual rawan salah catat; honor tutor Bandung Rp100.000 sampai Rp425.000 per jam | Lokal, Pendekatan, Contoh pasar |
+| D9 | [Akses internet](data/arsip.md#akses-internet) | 97,67% penduduk usia 19 sampai 24 tahun mengakses internet (2024); 83,39% pengguna internet lewat smartphone (2025) | Nasional, Pendekatan |
+| D10 | [Keamanan dan kekhawatiran](data/arsip.md#keamanan-dan-kekhawatiran) | Belum ada data yang dipakai; kekhawatiran masih hipotesis | Tidak ada |
 
 Label cakupan: **Nasional** (berlaku untuk seluruh Indonesia), **Pendekatan** (angka dikutip sekunder atau mengukur hal yang berdekatan), **Lokal** (satu kampus, kota, atau wilayah), **Contoh pasar** (tarif platform, bukan rata-rata). Semua angka masih perlu dicek ke sumber aslinya sebelum masuk proposal.
 
@@ -109,7 +98,7 @@ AmiGrow/
 │   ├── persona3.md
 │   └── persona-flow.md
 └── data/
-    ├── arsip.md (data yang dipakai, catatannya, dan yang tidak dipakai)
+    ├── arsip.md (data lengkap per topik D1 sampai D10: tabel dan catatan)
     └── needed-data.md (data yang masih dicari)
 ```
 
