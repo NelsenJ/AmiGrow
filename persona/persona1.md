@@ -13,11 +13,11 @@
 ## Pain Point, Kebutuhan, dan Bukti Data
 | Pain point | Kebutuhan | Bukti data |
 |---|---|---|
-| Sulit memahami materi mata kuliah tertentu | Bantuan belajar yang spesifik per mata kuliah dari mahasiswa yang sudah lulus mata kuliah itu | [D1](../data/data1.md): Lokal; data nasional tidak ditemukan |
-| Bimbel dan les privat mahal serta tidak sesuai kurikulum kampus | Tentor sesama mahasiswa dengan tarif terjangkau yang pernah mengambil mata kuliah serupa | [D2](../data/data2.md): Contoh pasar; bagian "tidak sesuai kurikulum kampus" belum ada buktinya |
+| Sulit memahami materi mata kuliah tertentu | Bantuan belajar yang spesifik per mata kuliah dari mahasiswa yang sudah lulus mata kuliah itu | [Kesulitan akademik](../data/arsip.md#kesulitan-akademik): Lokal; data nasional tidak ditemukan |
+| Bimbel dan les privat mahal serta tidak sesuai kurikulum kampus | Tentor sesama mahasiswa dengan tarif terjangkau yang pernah mengambil mata kuliah serupa | [Tarif les](../data/arsip.md#tarif-les): Contoh pasar; bagian "tidak sesuai kurikulum kampus" belum ada buktinya |
 
 ## Kekhawatiran (Draf)
-Kekhawatiran bukan pain point awal, melainkan alasan murid ragu memakai AmiGrow. Status semua baris: hipotesis. Bukti pendekatan ada di bawah tabel; validasi lewat survei kecil bila diperlukan.
+Kekhawatiran bukan pain point awal, melainkan alasan murid ragu memakai AmiGrow. Status semua baris: hipotesis. Belum ada data pendukung (lihat [needed-data](../data/needed-data.md)); validasi lewat survei kecil bila diperlukan.
 
 | Kekhawatiran | Fitur penjawab |
 |---|---|
@@ -25,7 +25,6 @@ Kekhawatiran bukan pain point awal, melainkan alasan murid ragu memakai AmiGrow.
 | Ragu dengan kualitas dan kredibilitas tentor | [Feature 7](../features/feature7.md) |
 | Khawatir soal keamanan saat bertemu tatap muka | [Feature 4](../features/feature4.md) |
 
-**Bukti pendekatan:** [D9](../data/data9.md) (proxy; bukan khusus les privat).
 
 ## Fitur Terkait
 Pemetaan mengikuti tabel Pain Point dan Kekhawatiran di atas.
