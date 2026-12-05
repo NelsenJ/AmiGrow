@@ -13,10 +13,10 @@
 ## Pain Point, Kebutuhan, dan Bukti Data
 | Pain point | Kebutuhan | Bukti data |
 |---|---|---|
-| Kampusnya kurang punya akses ke tentor atau kakak tingkat yang pas untuk mata kuliah tertentu | Menemukan tentor dari kampus lain untuk mata kuliah yang setara | [Sebaran perguruan tinggi](../data/data.md#sebaran-perguruan-tinggi) (sebaran kampus, Nasional), [Akses internet](../data/data.md#akses-internet) (akses internet): tidak langsung membuktikan akses tentor; bukti langsung belum ada (lihat [survei](../data/survei.md) Q3) |
+| Kampusnya kurang punya akses ke tentor atau kakak tingkat yang pas untuk mata kuliah tertentu | Menemukan tentor dari kampus lain untuk mata kuliah yang setara | [Sebaran perguruan tinggi](../data/data.md#sebaran-perguruan-tinggi): Nasional, sebaran kampus<br>[Akses internet](../data/data.md#akses-internet): Nasional, akses internet<br>Akses tentor: [belum ditemukan] |
 
-## Kekhawatiran (Draf)
-Kekhawatiran bukan pain point awal, melainkan alasan murid ragu belajar dengan tentor yang tidak dikenal. Status semua baris: hipotesis. Belum ada data pendukung (lihat [survei](../data/survei.md), butir K1); validasi lewat uji kegunaan atau survei kecil bila diperlukan. Tidak ada sesi perkenalan atau trial, sehingga sinyal kepercayaan bertumpu pada escrow, lencana, dan ulasan.
+## Kekhawatiran
+Kekhawatiran bukan pain point awal, melainkan alasan murid ragu belajar dengan tentor yang tidak dikenal. Data pendukung: [belum ditemukan]. Tidak ada sesi perkenalan atau trial, sehingga sinyal kepercayaan bertumpu pada escrow, lencana, dan ulasan.
 
 | Kekhawatiran | Fitur penjawab |
 |---|---|

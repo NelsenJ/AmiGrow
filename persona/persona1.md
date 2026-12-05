@@ -13,11 +13,11 @@
 ## Pain Point, Kebutuhan, dan Bukti Data
 | Pain point | Kebutuhan | Bukti data |
 |---|---|---|
-| Sulit memahami materi mata kuliah tertentu | Bantuan belajar yang spesifik per mata kuliah dari mahasiswa yang sudah lulus mata kuliah itu | [Kesulitan akademik](../data/data.md#kesulitan-akademik): Lokal; data nasional tidak ditemukan (lihat [survei](../data/survei.md) Q1 dan Q2) |
-| Bimbel dan les privat mahal serta tidak sesuai kurikulum kampus | Tentor sesama mahasiswa dengan tarif terjangkau yang pernah mengambil mata kuliah serupa | [Tarif les](../data/data.md#tarif-les): Contoh pasar; bagian "tidak sesuai kurikulum kampus" belum ada buktinya (lihat [survei](../data/survei.md) Q4 dan Q5) |
+| Sulit memahami materi mata kuliah tertentu | Bantuan belajar yang spesifik per mata kuliah dari mahasiswa yang sudah lulus mata kuliah itu | [Kesulitan akademik](../data/data.md#kesulitan-akademik): Lokal<br>Data Nasional: [belum ditemukan] |
+| Bimbel dan les privat mahal serta tidak sesuai kurikulum kampus | Tentor sesama mahasiswa dengan tarif terjangkau yang pernah mengambil mata kuliah serupa | [Tarif les](../data/data.md#tarif-les): Contoh pasar<br>Bukti ketidaksesuaian kurikulum kampus: [belum ditemukan] |
 
-## Kekhawatiran (Draf)
-Kekhawatiran bukan pain point awal, melainkan alasan murid ragu memakai AmiGrow. Status semua baris: hipotesis. Belum ada data pendukung (lihat [survei](../data/survei.md), butir K1 dan K3); validasi lewat uji kegunaan atau survei kecil bila diperlukan.
+## Kekhawatiran
+Kekhawatiran bukan pain point awal, melainkan alasan murid ragu memakai AmiGrow. Data pendukung: [belum ditemukan]
 
 | Kekhawatiran | Fitur penjawab |
 |---|---|

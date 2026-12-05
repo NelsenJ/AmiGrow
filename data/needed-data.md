@@ -11,12 +11,3 @@ Hanya data yang realistis ditemukan online. Data yang tidak ada di publikasi (me
 | N3 | Peta platform sejenis (EduPoint, Ruangguru Privat, grup belajar kampus): fitur, tarif, kelemahan | Pembeda AmiGrow; juri pasti bertanya "bedanya apa?" | Situs, aplikasi, dan ulasan toko aplikasi | `[belum dicari]` |
 
 N3 ditambahkan saat evaluasi ulang dan belum dibahas dengan tim.
-
-## Cek Sumber Asli Sebelum Masuk Proposal
-
-- [ ] Laporan SBHM 2024 (UPN Veteran Yogyakarta dan Bank Indonesia): angka di D5 dan D7, dan jumlah PT sampel (43 atau 126).
-- [ ] UMP DIY 2024 (Rp2.125.898): BPS atau SK gubernur.
-- [ ] Survei Project Multatuli dan APATIS (D6): cara sampling.
-- [ ] Harga EduPoint dan Ruangguru (D2, D8): tanggal akses, screenshot, dan kategori honor Bandung.
-- [ ] APJII 2026 (D9): halaman angka 84,31%; BPS 97,67% dan 72,78%.
-- [ ] Tabel BPS 2024 (D3, D4): catatan kaki, dan apakah data 2025 sudah terbit.
