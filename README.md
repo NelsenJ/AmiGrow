@@ -42,22 +42,21 @@ Persona dibedakan berdasarkan peran dan kondisi akses (murid atau tentor, satu k
 Mata kuliah yang namanya berbeda antar kampus disetarakan lewat kategori mata kuliah buatan AmiGrow. Daftar kategori: [belum ditentukan]
 
 ## Data Pendukung
-Ringkasan data publik yang dipakai (hasil riset lewat Perplexity). Tabel lengkap, sumber, rumusan yang boleh ditulis, keterbatasan, dan data yang tidak dipakai ada di [data/arsip.md](data/arsip.md). Data yang masih harus dicari ada di [needed-data](data/needed-data.md).
+Ringkasan data publik yang dipakai. Rincian, sumber, dan batas penulisan ada di [data/data.md](data/data.md); data yang masih dicari online di [needed-data](data/needed-data.md); pertanyaan survei sendiri di [survei](data/survei.md).
 
-| No | Topik | Temuan utama | Cakupan |
-|---|---|---|---|
-| D1 | [Kesulitan akademik](data/arsip.md#kesulitan-akademik) | Mahasiswa ber-IPK rendah kesulitan memahami materi; 9,6% tahun pertama dan 7,6% tahun kedua ber-IPK di bawah 2,50 (2022) | Lokal |
-| D2 | [Tarif les](data/arsip.md#tarif-les) | Les privat kuliah Rp102.000 sampai Rp239.000 per jam (2026) | Contoh pasar |
-| D3 | [Sebaran perguruan tinggi](data/arsip.md#sebaran-perguruan-tinggi) | Tidak merata antar provinsi: Jawa Barat 367 PT, Papua Selatan 8 PT (2024) | Nasional |
-| D4 | [Jumlah mahasiswa](data/arsip.md#jumlah-mahasiswa) | 8.467.714 mahasiswa terdaftar (semua jenjang) di 2.937 PT (2024) | Nasional |
-| D5 | [Mahasiswa kuliah sambil bekerja](data/arsip.md#mahasiswa-kuliah-sambil-bekerja) | Lebih dari 25% mahasiswa Yogyakarta kuliah sambil bekerja (2024) | Lokal |
-| D6 | [Perantau dan kos](data/arsip.md#perantau-dan-kos) | 52,49% mahasiswa DIY tinggal di kos (2023) | Lokal |
-| D7 | [Pengeluaran mahasiswa](data/arsip.md#pengeluaran-mahasiswa) | Rata-rata Rp2.966.514 per bulan; kos 22%, makan dan minum 26% (DIY, 2024) | Lokal |
-| D8 | [Mahasiswa pekerja dan les privat](data/arsip.md#mahasiswa-pekerja-dan-les-privat) | Mahasiswa pekerja mengalami bentrok jadwal dan kelelahan; pembayaran les manual rawan salah catat; honor tutor Bandung Rp100.000 sampai Rp425.000 per jam | Lokal, Pendekatan, Contoh pasar |
-| D9 | [Akses internet](data/arsip.md#akses-internet) | 97,67% penduduk usia 19 sampai 24 tahun mengakses internet (2024); 83,39% pengguna internet lewat smartphone (2025) | Nasional, Pendekatan |
-| D10 | [Keamanan dan kekhawatiran](data/arsip.md#keamanan-dan-kekhawatiran) | Belum ada data yang dipakai; kekhawatiran masih hipotesis | Tidak ada |
+| No | Topik | Temuan utama | Sumber | Link | Cakupan |
+|---|---|---|---|---|---|
+| D1 | [Kesulitan akademik](data/data.md#kesulitan-akademik) | Mahasiswa ber-IPK rendah kesulitan memahami materi, jadwal padat, dan transisi sekolah ke kampus (kualitatif, 23 informan, 2022). | Jurnal JPKI (UGM) | [Jurnal JPKI](https://journal.ugm.ac.id/jpki/article/download/80162/36823) | Lokal |
+| D2 | [Tarif les](data/data.md#tarif-les) | Les privat kuliah Rp102.000 sampai Rp239.000 per jam (2026) | EduPoint, Ruangguru | [EduPoint](https://edupoint.id/id/program/akademik/kuliah) | Contoh pasar |
+| D3 | [Sebaran perguruan tinggi](data/data.md#sebaran-perguruan-tinggi) | Tidak merata antar provinsi: Jawa Barat 367 PT, Papua Selatan 8 PT (2024) | BPS (bersumber PDDikti) | [BPS](https://www.bps.go.id/id/statistics-table/3/Y21kVGRHNXZVMEl3S3pCRlIyMHJRbnB1WkVZemR6MDkjMw==/-i-number-of-universities-sup-1--sup---lecturers--and-students--public-and-private--under-the-ministry-of-research--technology--and-high-education-ministry-of-education-and-culture-by-province--i---2024.html?year=2024) | Nasional |
+| D4 | [Jumlah mahasiswa](data/data.md#jumlah-mahasiswa) | 8.467.714 mahasiswa terdaftar (semua jenjang) di 2.937 PT (2024); angka per jenjang masih dicari | BPS (bersumber PDDikti) | [BPS](https://www.bps.go.id/id/statistics-table/3/Y21kVGRHNXZVMEl3S3pCRlIyMHJRbnB1WkVZemR6MDkjMw==/-i-number-of-universities-sup-1--sup---lecturers--and-students--public-and-private--under-the-ministry-of-research--technology--and-high-education-ministry-of-education-and-culture-by-province--i---2024.html?year=2024) | Nasional |
+| D5 | [Mahasiswa kuliah sambil bekerja](data/data.md#mahasiswa-kuliah-sambil-bekerja) | Lebih dari 25% mahasiswa Yogyakarta kuliah sambil bekerja, dan 9,30% dari mereka mengajar kursus (2024) | Survei Biaya Hidup Mahasiswa 2024, dikutip detik.com | [detik.com](https://www.detik.com/edu/perguruan-tinggi/d-7488439/mahasiswa-jogja-banyak-yang-kuliah-sambil-kerja-43-persen-jadi-wirausahawan) | Lokal |
+| D6 | [Perantau dan kos](data/data.md#perantau-dan-kos) | 52,49% mahasiswa DIY tinggal di kos dan 30,45% bersama keluarga (2023) | Project Multatuli dan APATIS | [Project Multatuli](https://projectmultatuli.org/mahasiswa-yogyakarta-dicekik-biaya-kuliah-terkuras-mental-dan-fisik-karena-ukt-mahal-tak-tepat-sasaran/) | Lokal |
+| D7 | [Pengeluaran mahasiswa](data/data.md#pengeluaran-mahasiswa) | Rata-rata Rp2.966.514 per bulan, sekitar 1,40 kali UMP DIY 2024 (Rp2.125.898); kos 22%, makan dan minum 26%; sumber utama kiriman orang tua (DIY, 2024) | Survei Biaya Hidup Mahasiswa 2024, dikutip detik.com | [detik.com](https://www.detik.com/edu/edutainment/d-7739682/dilema-yogya-umr-rendah-biaya-hidup-mahasiswa-tinggi-dan-bahagia) | Lokal |
+| D8 | [Mahasiswa pekerja dan les privat](data/data.md#mahasiswa-pekerja-dan-les-privat) | Mahasiswa pekerja mengalami bentrok jadwal, waktu belajar terbatas, dan kelelahan (10 mahasiswa, Medan, 2026); honor tutor Bandung Rp100.000 sampai Rp425.000 per jam | Jurnal Educator (P4I), EduPoint | [Jurnal Educator](https://www.jurnalp4i.com/index.php/educator/article/view/16121) | Lokal, Contoh pasar |
+| D9 | [Akses internet](data/data.md#akses-internet) | 97,67% penduduk usia 19 sampai 24 tahun mengakses internet (2024); 84,31% pengguna internet lewat smartphone (2026) | BPS, APJII | [BPS](https://www.bps.go.id/id/publication/2025/08/29/beaa2be400eda6ce6c636ef8/statistik-telekomunikasi-indonesia-2024.html), [APJII](https://survei.apjii.or.id/uploads/1790827973204-Survei-Penetrasi-Internet-dan-Perilaku-Penggunaan-Internet-2026.pdf) | Nasional, Pendekatan |
 
-Label cakupan: **Nasional** (berlaku untuk seluruh Indonesia), **Pendekatan** (angka dikutip sekunder atau mengukur hal yang berdekatan), **Lokal** (satu kampus, kota, atau wilayah), **Contoh pasar** (tarif platform, bukan rata-rata). Semua angka masih perlu dicek ke sumber aslinya sebelum masuk proposal.
+Label cakupan: **Nasional**, **Pendekatan** (sekunder atau mengukur hal berdekatan), **Lokal** (satu kampus, kota, atau wilayah), **Contoh pasar** (tarif platform, bukan rata-rata), **Survei sendiri** (sampel terbatas; belum ada). Angka masih perlu dicek ke sumber aslinya sebelum masuk proposal.
 
 ## Design Goals (UI/UX)
 1. **Low friction:** pendaftaran dan pencarian tentor terasa singkat dan ringan.
@@ -71,7 +70,7 @@ Label cakupan: **Nasional** (berlaku untuk seluruh Indonesia), **Pendekatan** (a
 - **Usability Testing:** [Asumsi] Maze atau uji manual ke 5 pengguna (mahasiswa)
 - **Design System:** Figma Variables + Components (warna, tipografi, spacing, komponen reusable)
 - **Platform target:** Mobile app (Android/iOS), ukuran frame 390 × 844
-- **Alasan platform mobile:** mayoritas mahasiswa mengakses lewat HP, dan fitur membutuhkan HP (scan QR, notifikasi, kamera untuk KTM/KHS). Data pendukung: [Akses internet](data/arsip.md#akses-internet) (data pendekatan, bukan kepemilikan smartphone mahasiswa).
+- **Alasan platform mobile:** mayoritas mahasiswa mengakses lewat HP, dan fitur membutuhkan HP (scan QR, notifikasi, kamera untuk KTM/KHS). Data pendukung: [Akses internet](data/data.md#akses-internet) (data pendekatan, bukan kepemilikan smartphone mahasiswa).
 
 ## Hard Constraints
 - MUST menahan dana pembayaran (escrow) sampai kelas dikonfirmasi selesai.
@@ -98,8 +97,9 @@ AmiGrow/
 │   ├── persona3.md
 │   └── persona-flow.md
 └── data/
-    ├── arsip.md (data lengkap per topik D1 sampai D10: tabel dan catatan)
-    └── needed-data.md (data yang masih dicari)
+    ├── data.md (data yang dipakai, per topik D1 sampai D9)
+    ├── needed-data.md (data yang dicari online)
+    └── survei.md (pertanyaan survei sendiri)
 ```
 
 **Persona**
