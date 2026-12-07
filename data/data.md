@@ -15,10 +15,12 @@ Rincian data yang dipakai per topik, dengan sumber dan batasan tiap data.
 | Data | Angka | Cakupan | Sumber |
 |---|---|---|---|
 | Mahasiswa ber-IPK rendah kesulitan memahami materi, jadwal padat, transisi sekolah ke kampus | Kualitatif, 23 informan | Lokal, 2022 (FK Universitas Pattimura) | [Jurnal JPKI (UGM)](https://journal.ugm.ac.id/jpki/article/download/80162/36823) |
+| Mahasiswa ber-IPK di bawah 2,50 pada tahun pertama | 9,6% | Lokal (FK Universitas Pattimura) | [Jurnal JPKI (UGM)](https://journal.ugm.ac.id/jpki/article/download/80162/36823) |
+| Mahasiswa ber-IPK di bawah 2,50 pada tahun kedua | 7,6% | Lokal (FK Universitas Pattimura) | [Jurnal JPKI (UGM)](https://journal.ugm.ac.id/jpki/article/download/80162/36823) |
 
-**Ringkasan:** Studi lokal di FK Universitas Pattimura (2022, 23 informan) menemukan mahasiswa ber-IPK rendah kesulitan memahami materi, jadwal padat, dan transisi dari sekolah ke kampus.
+**Ringkasan:** Studi lokal di FK Universitas Pattimura (2022, 23 informan) menemukan mahasiswa ber-IPK rendah kesulitan memahami materi, jadwal padat, dan transisi dari sekolah ke kampus. Mahasiswa ber-IPK di bawah 2,50 sebanyak 9,6% pada tahun pertama dan 7,6% pada tahun kedua.
 
-**Batas:** Satu fakultas dan 23 informan (eksploratif).
+**Batas:** Satu fakultas dan 23 informan (eksploratif). IPK rendah tidak selalu berarti sulit memahami materi.
 
 Data Nasional: [belum ditemukan]
 
@@ -41,50 +43,29 @@ Data Nasional: [belum ditemukan]
 
 **Batas:** Harga platform komersial dan dapat berubah. Rp126.000 per jam sekitar 4% pengeluaran bulanan mahasiswa DIY; 8 sesi sebulan [Asumsi] sekitar sepertiganya.
 
-Tarif rata-rata les mahasiswa nasional: [belum ditemukan]
-
-Bukti ketidaksesuaian kurikulum kampus: [belum ditemukan]
-
----
-
-<a id="sebaran-perguruan-tinggi"></a>
-
-## D3. Sebaran perguruan tinggi
-
-| Data | Angka | Cakupan | Sumber |
-|---|---|---|---|
-| Jawa Barat | 367 PT; 856.961 mahasiswa | Nasional, 2024 (BPS) | [BPS](https://www.bps.go.id/id/statistics-table/3/Y21kVGRHNXZVMEl3S3pCRlIyMHJRbnB1WkVZemR6MDkjMw==/-i-number-of-universities-sup-1--sup---lecturers--and-students--public-and-private--under-the-ministry-of-research--technology--and-high-education-ministry-of-education-and-culture-by-province--i---2024.html?year=2024) |
-| Papua Pegunungan | 9 PT; 7.193 mahasiswa | Nasional, 2024 (BPS) | [BPS](https://www.bps.go.id/id/statistics-table/3/Y21kVGRHNXZVMEl3S3pCRlIyMHJRbnB1WkVZemR6MDkjMw==/-i-number-of-universities-sup-1--sup---lecturers--and-students--public-and-private--under-the-ministry-of-research--technology--and-high-education-ministry-of-education-and-culture-by-province--i---2024.html?year=2024) |
-| Papua Selatan | 8 PT; 16.391 mahasiswa | Nasional, 2024 (BPS) | [BPS](https://www.bps.go.id/id/statistics-table/3/Y21kVGRHNXZVMEl3S3pCRlIyMHJRbnB1WkVZemR6MDkjMw==/-i-number-of-universities-sup-1--sup---lecturers--and-students--public-and-private--under-the-ministry-of-research--technology--and-high-education-ministry-of-education-and-culture-by-province--i---2024.html?year=2024) |
-
-**Ringkasan:** Sebaran perguruan tinggi dan mahasiswa tidak merata antar provinsi.
-
-**Batas:** Jumlah PT tidak langsung menunjukkan ketersediaan tentor.
-
-Jumlah tentor atau kakak tingkat per kampus: [belum ditemukan]
-
 ---
 
 <a id="jumlah-mahasiswa"></a>
 
-## D4. Jumlah mahasiswa
+## D3. Jumlah mahasiswa
 
 | Data | Angka | Cakupan | Sumber |
 |---|---|---|---|
-| Total mahasiswa terdaftar | 8.467.714 (PTN 3.883.583; PTS 4.584.131) | Nasional, 2024 (BPS) | [BPS](https://www.bps.go.id/id/statistics-table/3/Y21kVGRHNXZVMEl3S3pCRlIyMHJRbnB1WkVZemR6MDkjMw==/-i-number-of-universities-sup-1--sup---lecturers--and-students--public-and-private--under-the-ministry-of-research--technology--and-high-education-ministry-of-education-and-culture-by-province--i---2024.html?year=2024) |
-| Jumlah perguruan tinggi | 2.937 (125 PTN; 2.812 PTS) | Nasional, 2024 (BPS) | [BPS](https://www.bps.go.id/id/statistics-table/3/Y21kVGRHNXZVMEl3S3pCRlIyMHJRbnB1WkVZemR6MDkjMw==/-i-number-of-universities-sup-1--sup---lecturers--and-students--public-and-private--under-the-ministry-of-research--technology--and-high-education-ministry-of-education-and-culture-by-province--i---2024.html?year=2024) |
+| Total mahasiswa terdaftar | 10.754.154 | Nasional, 2025 (Kemdiktisaintek) | [Dashboard Kemdiktisaintek](https://data.kemdiktisaintek.go.id/dashboard/mahasiswa) |
+| Mahasiswa D3 | 533.067 | Nasional, 2025 (Kemdiktisaintek) | [Dataset Kemdiktisaintek](https://data.kemdiktisaintek.go.id/dataset/data-jumlah-mahasiswa-terdaftar-berdasarkan-jenis-kelamin-dan-jenjang-tahun-2025) |
+| Mahasiswa S1 | 8.542.339 | Nasional, 2025 (Kemdiktisaintek) | [Dataset Kemdiktisaintek](https://data.kemdiktisaintek.go.id/dataset/data-jumlah-mahasiswa-terdaftar-berdasarkan-jenis-kelamin-dan-jenjang-tahun-2025) |
+| Mahasiswa S2 | 402.243 | Nasional, 2025 (Kemdiktisaintek) | [Dataset Kemdiktisaintek](https://data.kemdiktisaintek.go.id/dataset/data-jumlah-mahasiswa-terdaftar-berdasarkan-jenis-kelamin-dan-jenjang-tahun-2025) |
+| D3 + S1 + S2 | 9.477.649 (88,13% dari total, hitung sendiri) | Nasional, 2025 (Kemdiktisaintek) | [Dataset Kemdiktisaintek](https://data.kemdiktisaintek.go.id/dataset/data-jumlah-mahasiswa-terdaftar-berdasarkan-jenis-kelamin-dan-jenjang-tahun-2025) |
 
-**Ringkasan:** Total mahasiswa terdaftar pada 2024 adalah 8.467.714 di 2.937 perguruan tinggi.
+**Ringkasan:** Total mahasiswa terdaftar pada 2025 adalah 10.754.154, dengan 9.477.649 (88,13%) berada di jenjang D3, S1, dan S2.
 
-**Batas:** Mencakup semua jenjang, bukan hanya D3, S1, S2.
-
-Jumlah mahasiswa per jenjang: [belum ditemukan]
+**Batas:** Total mencakup semua jenjang. Angka per jenjang dihitung sendiri dari dataset jumlah mahasiswa terdaftar menurut jenis kelamin dan jenjang 2025; baris tanpa nilai jumlah tidak ikut dihitung.
 
 ---
 
 <a id="mahasiswa-kuliah-sambil-bekerja"></a>
 
-## D5. Mahasiswa kuliah sambil bekerja
+## D4. Mahasiswa kuliah sambil bekerja
 
 | Data | Angka | Cakupan | Sumber |
 |---|---|---|---|
@@ -99,31 +80,13 @@ Data Nasional: [belum ditemukan]
 
 ---
 
-<a id="perantau-dan-kos"></a>
-
-## D6. Perantau dan kos
-
-| Data | Angka | Cakupan | Sumber |
-|---|---|---|---|
-| Mahasiswa DIY: tinggal di kos / bersama keluarga | 52,49% / 30,45% | Lokal, 2023 (384 responden) | [Project Multatuli](https://projectmultatuli.org/mahasiswa-yogyakarta-dicekik-biaya-kuliah-terkuras-mental-dan-fisik-karena-ukt-mahal-tak-tepat-sasaran/) |
-
-**Ringkasan:** Survei lokal di DIY (2023, 384 responden) menemukan 52,49% mahasiswa tinggal di kos dan 30,45% bersama keluarga.
-
-**Batas:** Hanya DIY (384 responden).
-
-Metode sampling: [belum ditemukan]
-
-Data Nasional: [belum ditemukan]
-
----
-
 <a id="pengeluaran-mahasiswa"></a>
 
-## D7. Pengeluaran mahasiswa
+## D5. Pengeluaran mahasiswa
 
 | Data | Angka | Cakupan | Sumber |
 |---|---|---|---|
-| Rata-rata pengeluaran bulanan mahasiswa DIY | Rp2.966.514 | Lokal, 2024 (SBHM, 2.000 mahasiswa, sampling error 2,23%) | [detik.com](https://www.detik.com/edu/edutainment/d-7739682/dilema-yogya-umr-rendah-biaya-hidup-mahasiswa-tinggi-dan-bahagia), [Harian Jogja](https://jogjapolitan.harianjogja.com/read/2024/08/09/510/1184215/biaya-hidup-mahasiswa-di-diy-rp296-juta-pemda-masih-wajar) |
+| Rata-rata pengeluaran bulanan mahasiswa DIY | Rp2.966.514 | Lokal, 2024 (SBHM, 2.000 mahasiswa, sampling error 2,23%) | [Harian Jogja](https://jogjapolitan.harianjogja.com/read/2024/08/09/510/1184215/biaya-hidup-mahasiswa-di-diy-rp296-juta-pemda-masih-wajar) |
 | Porsi makan dan minum / kos | 26% / 22% | Lokal, 2024 (SBHM) | [detik.com](https://www.detik.com/edu/perguruan-tinggi/d-7486796/biaya-gaya-hidup-mahasiswa-2024-di-jogja-meningkat-terbanyak-untuk-skincare) |
 | Sumber keuangan utama | Kiriman orang tua (tanpa persentase) | Lokal, 2024 (SBHM) | [detik.com](https://www.detik.com/edu/perguruan-tinggi/d-7486502/survei-2024-rerata-biaya-hidup-mahasiswa-jogja-rp-2-96-juta-bulan-melebihi-umr) |
 | UMP DIY 2024 | Rp2.125.898; pengeluaran mahasiswa sekitar 1,40 kali UMP (hitung sendiri) | Lokal, 2024 (BPS via detik.com) | [detik.com](https://www.detik.com/edu/perguruan-tinggi/d-7490208/survei-terbaru-mahasiswa-jogja-doyan-nongkrong-di-kafe-segini-per-bulannya) |
@@ -138,7 +101,7 @@ Data Nasional: [belum ditemukan]
 
 <a id="mahasiswa-pekerja-dan-les-privat"></a>
 
-## D8. Mahasiswa pekerja dan les privat
+## D6. Mahasiswa pekerja dan les privat
 
 | Data | Angka | Cakupan | Sumber |
 |---|---|---|---|
@@ -155,17 +118,16 @@ Sulit cari murid, tarif tidak jelas, pembayaran tidak aman: [belum ditemukan]
 
 <a id="akses-internet"></a>
 
-## D9. Akses internet
+## D7. Akses internet
 
 | Data | Angka | Cakupan | Sumber |
 |---|---|---|---|
-| Penduduk usia 19 sampai 24 tahun yang mengakses internet | 97,67% | Nasional, 2024 (BPS) | [BPS (Statistik Telekomunikasi 2024)](https://www.bps.go.id/id/publication/2025/08/29/beaa2be400eda6ce6c636ef8/statistik-telekomunikasi-indonesia-2024.html) |
-| Semua usia (pembanding) | 72,78% | Nasional, 2024 (BPS) | [BPS (Statistik Telekomunikasi 2024)](https://www.bps.go.id/id/publication/2025/08/29/beaa2be400eda6ce6c636ef8/statistik-telekomunikasi-indonesia-2024.html) |
-| Pengguna internet yang mengakses lewat smartphone | 84,31% | Nasional, 2026 (APJII, 8.700 responden, MoE 1,1%) | [APJII (PDF Survei 2026)](https://survei.apjii.or.id/uploads/1790827973204-Survei-Penetrasi-Internet-dan-Perilaku-Penggunaan-Internet-2026.pdf) |
+| Penduduk yang telah mengakses internet | 77,63% | Nasional, 2025 (BPS) | [BPS](https://www.bps.go.id/id/publication/2026/08/31/49c6f2edbe4fdc176175d833/statistik-telekomunikasi-indonesia-2025.html) (Statistik Telekomunikasi Indonesia 2025, lampiran 10, halaman 116 PDF) |
+| Pengguna internet yang mengakses lewat smartphone | 84,31% | Nasional, 2026 (APJII, 8.700 responden, MoE 1,1%) | [APJII](https://survei.apjii.or.id/uploads/1790827973204-Survei-Penetrasi-Internet-dan-Perilaku-Penggunaan-Internet-2026.pdf) (halaman 31) |
 
-**Ringkasan:** Sebanyak 97,67% penduduk usia 19 sampai 24 tahun mengakses internet (BPS 2024), dan 84,31% pengguna internet memakai smartphone (APJII 2026).
+**Ringkasan:** Sebanyak 77,63% penduduk Indonesia telah mengakses internet (BPS 2025), dan 84,31% pengguna internet memakai smartphone (APJII 2026).
 
-**Batas:** 97,67% adalah seluruh penduduk usia 19 sampai 24 tahun, bukan mahasiswa. BPS (72,78%) dan APJII (81,72%) menghitung penetrasi nasional dengan metode berbeda.
+**Batas:** Data pendekatan: keduanya bukan data mahasiswa (BPS mencakup penduduk secara umum, APJII seluruh pengguna internet).
 
 Kepemilikan smartphone mahasiswa: [belum ditemukan]
 

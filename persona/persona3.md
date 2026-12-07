@@ -7,13 +7,13 @@
 |---|---|
 | Peran | Murid |
 | Kriteria pembeda | Tentor yang dibutuhkan berasal dari kampus lain |
-| Mode kelas | Online saja |
+| Mode kelas | Online; tatap muka bila satu kota dengan tentor |
 | Konteks | Kampusnya kurang punya akses ke tentor atau kakak tingkat yang pas, sehingga belajar lewat kelas online |
 
 ## Pain Point, Kebutuhan, dan Bukti Data
 | Pain point | Kebutuhan | Bukti data |
 |---|---|---|
-| Kampusnya kurang punya akses ke tentor atau kakak tingkat yang pas untuk mata kuliah tertentu | Menemukan tentor dari kampus lain untuk mata kuliah yang setara | [Sebaran perguruan tinggi](../data/data.md#sebaran-perguruan-tinggi): Nasional, sebaran kampus<br>[Akses internet](../data/data.md#akses-internet): Nasional, akses internet<br>Akses tentor: [belum ditemukan] |
+| Kampusnya kurang punya akses ke tentor atau kakak tingkat yang pas untuk mata kuliah tertentu | Menemukan tentor dari kampus lain untuk mata kuliah yang setara | [Akses internet](../data/data.md#akses-internet): Nasional, akses internet<br>Akses tentor: [belum ditemukan] |
 
 ## Kekhawatiran
 Kekhawatiran bukan pain point awal, melainkan alasan murid ragu belajar dengan tentor yang tidak dikenal. Data pendukung: [belum ditemukan]. Tidak ada sesi perkenalan atau trial, sehingga sinyal kepercayaan bertumpu pada escrow, lencana, dan ulasan.
@@ -36,3 +36,4 @@ Pemetaan mengikuti tabel Pain Point dan Kekhawatiran di atas.
 
 ## User Flow
 - [Murid Lintas Kampus: Cari & Booking](persona-flow.md#murid-lintas-kampus-cari--booking)
+- [Komplain & Refund](persona-flow.md#komplain--refund)

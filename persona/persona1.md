@@ -38,3 +38,4 @@ Pemetaan mengikuti tabel Pain Point dan Kekhawatiran di atas.
 
 ## User Flow
 - [Murid: Cari & Booking](persona-flow.md#murid-cari--booking)
+- [Komplain & Refund](persona-flow.md#komplain--refund)
