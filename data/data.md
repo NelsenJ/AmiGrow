@@ -55,12 +55,12 @@ Data Nasional: [belum ditemukan]
 | Mahasiswa D3 | 533.067 | Nasional, 2025 (Kemdiktisaintek) | [Dataset Kemdiktisaintek](https://data.kemdiktisaintek.go.id/dataset/data-jumlah-mahasiswa-terdaftar-berdasarkan-jenis-kelamin-dan-jenjang-tahun-2025) |
 | Mahasiswa S1 | 8.542.339 | Nasional, 2025 (Kemdiktisaintek) | [Dataset Kemdiktisaintek](https://data.kemdiktisaintek.go.id/dataset/data-jumlah-mahasiswa-terdaftar-berdasarkan-jenis-kelamin-dan-jenjang-tahun-2025) |
 | Mahasiswa S2 | 402.243 | Nasional, 2025 (Kemdiktisaintek) | [Dataset Kemdiktisaintek](https://data.kemdiktisaintek.go.id/dataset/data-jumlah-mahasiswa-terdaftar-berdasarkan-jenis-kelamin-dan-jenjang-tahun-2025) |
-| D3 + S1 + S2 | 9.477.649 (88,13% dari total, hitung sendiri) | Nasional, 2025 (Kemdiktisaintek) | [Dataset Kemdiktisaintek](https://data.kemdiktisaintek.go.id/dataset/data-jumlah-mahasiswa-terdaftar-berdasarkan-jenis-kelamin-dan-jenjang-tahun-2025) |
-| Mahasiswa baru: D3 + S1 + S2 | 1.897.168 (87,52% dari 2.167.796 mahasiswa baru; D3 140.464, S1 1.618.979, S2 137.725; hitung sendiri) | Nasional, 2025 (Kemdiktisaintek) | [Dataset mahasiswa baru](https://data.kemdiktisaintek.go.id/dataset/data-jumlah-mahasiswa-baru-berdasarkan-jenjang-dan-akreditasi-tahun-2025) |
+| D3 + S1 + S2 | 9.477.649 (88,13% dari total) | Nasional, 2025 (Kemdiktisaintek) | [Dataset Kemdiktisaintek](https://data.kemdiktisaintek.go.id/dataset/data-jumlah-mahasiswa-terdaftar-berdasarkan-jenis-kelamin-dan-jenjang-tahun-2025) |
+| Mahasiswa baru: D3 + S1 + S2 | 1.897.168 (87,52% dari 2.167.796 mahasiswa baru; D3 140.464, S1 1.618.979, S2 137.725) | Nasional, 2025 (Kemdiktisaintek) | [Dataset mahasiswa baru](https://data.kemdiktisaintek.go.id/dataset/data-jumlah-mahasiswa-baru-berdasarkan-jenjang-dan-akreditasi-tahun-2025) |
 
 **Ringkasan:** Total mahasiswa terdaftar pada 2025 adalah 10.754.154, dengan 9.477.649 (88,13%) berada di jenjang D3, S1, dan S2. Mahasiswa baru 2025 berjumlah 2.167.796, dengan 1.897.168 (87,52%) di jenjang D3, S1, dan S2.
 
-**Batas:** Total mencakup semua jenjang. Angka per jenjang dihitung sendiri dari dataset jumlah mahasiswa terdaftar menurut jenis kelamin dan jenjang 2025; baris tanpa nilai jumlah tidak ikut dihitung. Total mahasiswa baru di dataset (2.167.796) sedikit berbeda dari dashboard (2.158.826).
+**Batas:** Total mencakup semua jenjang. Angka per jenjang dihitung sendiri dari dataset asli jumlah mahasiswa terdaftar menurut jenis kelamin dan jenjang 2025; baris tanpa nilai jumlah tidak ikut dihitung. Total mahasiswa baru di dataset (2.167.796) sedikit berbeda dari dashboard (2.158.826).
 
 ---
 
