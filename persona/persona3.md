@@ -8,12 +8,12 @@
 | Peran | Murid |
 | Kriteria pembeda | Tentor yang dibutuhkan berasal dari kampus lain |
 | Mode kelas | Online; tatap muka bila satu kota dengan tentor |
-| Konteks | Kampusnya kurang punya akses ke tentor atau kakak tingkat yang pas, sehingga belajar lewat kelas online |
+| Konteks | Tentor sekampus untuk mata kuliah tertentu sulit ditemukan, sehingga mencari tentor dari kampus lain |
 
 ## Pain Point, Kebutuhan, dan Bukti Data
 | Pain point | Kebutuhan | Bukti data |
 |---|---|---|
-| Kampusnya kurang punya akses ke tentor atau kakak tingkat yang pas untuk mata kuliah tertentu | Menemukan tentor dari kampus lain untuk mata kuliah yang setara | [Akses internet](../data/data.md#akses-internet): Nasional, akses internet<br>Akses tentor: [belum ditemukan] |
+| Tentor sekampus untuk mata kuliah tertentu sulit ditemukan | Menemukan tentor dari kampus lain untuk mata kuliah yang setara | [Akses internet](../data/data.md#akses-internet): Nasional, akses internet<br>Akses tentor: [belum ditemukan] |
 
 ## Kekhawatiran
 Kekhawatiran bukan pain point awal, melainkan alasan murid ragu belajar dengan tentor yang tidak dikenal. Data pendukung: [belum ditemukan]. Tidak ada sesi perkenalan atau trial, sehingga sinyal kepercayaan bertumpu pada escrow, lencana, dan ulasan.

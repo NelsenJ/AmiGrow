@@ -37,7 +37,7 @@ Persona dibedakan berdasarkan peran dan kondisi akses (murid atau tentor, satu k
 |---|---|---|---|
 | [Persona 1: Murid (Satu Kampus)](persona/persona1.md) | Tentor tersedia di kampus yang sama | Sulit memahami materi tertentu; bimbel dan les privat mahal serta tidak sesuai kurikulum kampus | Online atau tatap muka |
 | [Persona 2: Tentor](persona/persona2.md) | Semester 3 ke atas, lulus mata kuliah dengan nilai B+/A | Uang saku terbatas; pekerjaan paruh waktu kaku dan bentrok dengan kuliah; mengajar informal tidak terstruktur | Online atau tatap muka |
-| [Persona 3: Murid Lintas Kampus (Online)](persona/persona3.md) | Tentor berasal dari kampus lain | Kampusnya kurang punya akses ke tentor atau kakak tingkat yang pas | Online; tatap muka bila satu kota dengan tentor |
+| [Persona 3: Murid Lintas Kampus (Online)](persona/persona3.md) | Tentor berasal dari kampus lain | Tentor sekampus untuk mata kuliah tertentu sulit ditemukan | Online; tatap muka bila satu kota dengan tentor |
 
 ## Mata Kuliah
 Mata kuliah yang namanya berbeda antar kampus disetarakan lewat kategori mata kuliah buatan AmiGrow. Daftar kategori: [belum ditentukan]
@@ -49,11 +49,12 @@ Ringkasan data publik yang dipakai. Rincian dan sumber ada di [data/data.md](dat
 |---|---|---|---|---|---|
 | D1 | [Kesulitan akademik](data/data.md#kesulitan-akademik) | Mahasiswa ber-IPK rendah kesulitan memahami materi, jadwal padat, dan transisi sekolah ke kampus (kualitatif, 23 informan, 2022). Mahasiswa ber-IPK di bawah 2,50: 9,6% pada tahun pertama dan 7,6% pada tahun kedua (FK Universitas Pattimura). | Jurnal JPKI (UGM) | [Jurnal JPKI](https://journal.ugm.ac.id/jpki/article/download/80162/36823) | Lokal |
 | D2 | [Tarif les](data/data.md#tarif-les) | Les privat kuliah Rp102.000 sampai Rp239.000 per jam (2026) | EduPoint, Ruangguru | [EduPoint](https://edupoint.id/id/program/akademik/kuliah) | Contoh pasar |
-| D3 | [Jumlah mahasiswa](data/data.md#jumlah-mahasiswa) | 10.754.154 mahasiswa terdaftar (2025); 9.477.649 (88,13%) di jenjang D3, S1, dan S2 (hitung sendiri) | Kemdiktisaintek | [Dataset Kemdiktisaintek](https://data.kemdiktisaintek.go.id/dataset/data-jumlah-mahasiswa-terdaftar-berdasarkan-jenis-kelamin-dan-jenjang-tahun-2025) | Nasional |
-| D4 | [Mahasiswa kuliah sambil bekerja](data/data.md#mahasiswa-kuliah-sambil-bekerja) | Lebih dari 25% mahasiswa Yogyakarta kuliah sambil bekerja, dan 9,30% dari mereka mengajar kursus (2024) | Survei Biaya Hidup Mahasiswa 2024, dikutip detik.com | [detik.com](https://www.detik.com/edu/perguruan-tinggi/d-7488439/mahasiswa-jogja-banyak-yang-kuliah-sambil-kerja-43-persen-jadi-wirausahawan) | Lokal |
+| D3 | [Jumlah mahasiswa](data/data.md#jumlah-mahasiswa) | 10.754.154 mahasiswa terdaftar (2025); 9.477.649 (88,13%) di jenjang D3, S1, dan S2 (hitung sendiri); mahasiswa baru 2025: 1.897.168 di D3, S1, dan S2 (hitung sendiri) | Kemdiktisaintek | [Dataset Kemdiktisaintek](https://data.kemdiktisaintek.go.id/dataset/data-jumlah-mahasiswa-terdaftar-berdasarkan-jenis-kelamin-dan-jenjang-tahun-2025) | Nasional |
+| D4 | [Mahasiswa kuliah sambil bekerja](data/data.md#mahasiswa-kuliah-sambil-bekerja) | Lebih dari 25% mahasiswa Yogyakarta kuliah sambil bekerja, dan 9,30% dari mereka mengajar kursus (2024). Secara nasional, 30,55% peserta didik jenjang perguruan tinggi bekerja (BPS, 2025) | Survei Biaya Hidup Mahasiswa 2024, dikutip detik.com, BPS | [detik.com](https://www.detik.com/edu/perguruan-tinggi/d-7488439/mahasiswa-jogja-banyak-yang-kuliah-sambil-kerja-43-persen-jadi-wirausahawan), [BPS](https://www.bps.go.id/id/publication/2025/11/21/d048070f37740b0e04d99350/statistik-pendidikan-2025.html) | Lokal, Nasional |
 | D5 | [Pengeluaran mahasiswa](data/data.md#pengeluaran-mahasiswa) | Rata-rata Rp2.966.514 per bulan, sekitar 1,40 kali UMP DIY 2024 (Rp2.125.898); kos 22%, makan dan minum 26%; sumber utama kiriman orang tua (DIY, 2024) | Survei Biaya Hidup Mahasiswa 2024, dikutip Harian Jogja dan detik.com | [Harian Jogja](https://jogjapolitan.harianjogja.com/read/2024/08/09/510/1184215/biaya-hidup-mahasiswa-di-diy-rp296-juta-pemda-masih-wajar), [detik.com](https://www.detik.com/edu/perguruan-tinggi/d-7490208/survei-terbaru-mahasiswa-jogja-doyan-nongkrong-di-kafe-segini-per-bulannya) | Lokal |
 | D6 | [Mahasiswa pekerja dan les privat](data/data.md#mahasiswa-pekerja-dan-les-privat) | Mahasiswa pekerja mengalami bentrok jadwal, waktu belajar terbatas, dan kelelahan (10 mahasiswa, Medan, 2026); honor tutor Bandung Rp100.000 sampai Rp425.000 per jam | Jurnal Educator (P4I), EduPoint | [Jurnal Educator](https://www.jurnalp4i.com/index.php/educator/article/view/16121) | Lokal, Contoh pasar |
 | D7 | [Akses internet](data/data.md#akses-internet) | 77,63% penduduk telah mengakses internet (2025); 84,31% pengguna internet lewat smartphone (2026) | BPS, APJII | [BPS](https://www.bps.go.id/id/publication/2026/08/31/49c6f2edbe4fdc176175d833/statistik-telekomunikasi-indonesia-2025.html), [APJII](https://survei.apjii.or.id/uploads/1790827973204-Survei-Penetrasi-Internet-dan-Perilaku-Penggunaan-Internet-2026.pdf) | Nasional, Pendekatan |
+| D8 | [Platform sejenis](data/data.md#platform-sejenis) | EduPoint (15.000 pendidik di 282 kota), Ruangguru Privat (online atau tatap muka, bayar paket dulu), Edufio (11.000 tutor di Yogyakarta); UNITE (proyek mahasiswa) dan BM AI Tutor berskala satu kampus | Antara, Ruangguru, Harian Jogja, UMN, JPNN | [EduPoint](https://www.antaranews.com/berita/5630025/edupoint-perluas-akses-les-privat-berkualitas-lewat-jaringan-15000-pendidik-di-282-kota), [Ruangguru](https://www.ruangguru.com/privat-lite), [Edufio](https://www.harianjogja.com/r-1270815/edufio-kelola-11000-tutor-jaringan-les-privat-terbesar-di-yogyakarta) | Contoh pasar |
 
 Label cakupan: **Nasional**, **Pendekatan** (sekunder atau mengukur hal berdekatan), **Lokal** (satu kampus, kota, atau wilayah), **Contoh pasar** (tarif platform, bukan rata-rata).
 
@@ -97,8 +98,7 @@ AmiGrow/
 │   ├── persona3.md
 │   └── persona-flow.md
 └── data/
-    ├── data.md (data yang dipakai, per topik D1 sampai D7)
-    ├── needed-data.md (data yang dicari online)
+    ├── data.md (data yang dipakai, per topik D1 sampai D8)
     └── survei.md (pertanyaan survei sendiri)
 ```
 

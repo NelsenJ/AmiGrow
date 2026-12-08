@@ -56,10 +56,11 @@ Data Nasional: [belum ditemukan]
 | Mahasiswa S1 | 8.542.339 | Nasional, 2025 (Kemdiktisaintek) | [Dataset Kemdiktisaintek](https://data.kemdiktisaintek.go.id/dataset/data-jumlah-mahasiswa-terdaftar-berdasarkan-jenis-kelamin-dan-jenjang-tahun-2025) |
 | Mahasiswa S2 | 402.243 | Nasional, 2025 (Kemdiktisaintek) | [Dataset Kemdiktisaintek](https://data.kemdiktisaintek.go.id/dataset/data-jumlah-mahasiswa-terdaftar-berdasarkan-jenis-kelamin-dan-jenjang-tahun-2025) |
 | D3 + S1 + S2 | 9.477.649 (88,13% dari total, hitung sendiri) | Nasional, 2025 (Kemdiktisaintek) | [Dataset Kemdiktisaintek](https://data.kemdiktisaintek.go.id/dataset/data-jumlah-mahasiswa-terdaftar-berdasarkan-jenis-kelamin-dan-jenjang-tahun-2025) |
+| Mahasiswa baru: D3 + S1 + S2 | 1.897.168 (87,52% dari 2.167.796 mahasiswa baru; D3 140.464, S1 1.618.979, S2 137.725; hitung sendiri) | Nasional, 2025 (Kemdiktisaintek) | [Dataset mahasiswa baru](https://data.kemdiktisaintek.go.id/dataset/data-jumlah-mahasiswa-baru-berdasarkan-jenjang-dan-akreditasi-tahun-2025) |
 
-**Ringkasan:** Total mahasiswa terdaftar pada 2025 adalah 10.754.154, dengan 9.477.649 (88,13%) berada di jenjang D3, S1, dan S2.
+**Ringkasan:** Total mahasiswa terdaftar pada 2025 adalah 10.754.154, dengan 9.477.649 (88,13%) berada di jenjang D3, S1, dan S2. Mahasiswa baru 2025 berjumlah 2.167.796, dengan 1.897.168 (87,52%) di jenjang D3, S1, dan S2.
 
-**Batas:** Total mencakup semua jenjang. Angka per jenjang dihitung sendiri dari dataset jumlah mahasiswa terdaftar menurut jenis kelamin dan jenjang 2025; baris tanpa nilai jumlah tidak ikut dihitung.
+**Batas:** Total mencakup semua jenjang. Angka per jenjang dihitung sendiri dari dataset jumlah mahasiswa terdaftar menurut jenis kelamin dan jenjang 2025; baris tanpa nilai jumlah tidak ikut dihitung. Total mahasiswa baru di dataset (2.167.796) sedikit berbeda dari dashboard (2.158.826).
 
 ---
 
@@ -71,12 +72,11 @@ Data Nasional: [belum ditemukan]
 |---|---|---|---|
 | Mahasiswa Yogyakarta yang kuliah sambil bekerja | Lebih dari 25% | Lokal, 2024 (SBHM, 2.000 mahasiswa) | [detik.com](https://www.detik.com/edu/perguruan-tinggi/d-7488439/mahasiswa-jogja-banyak-yang-kuliah-sambil-kerja-43-persen-jadi-wirausahawan) |
 | Dari yang bekerja: pengajar kursus | 9,30% (sedikitnya sekitar 2,3% seluruh responden, hitung sendiri) | Lokal, 2024 (SBHM) | [detik.com](https://www.detik.com/edu/perguruan-tinggi/d-7488439/mahasiswa-jogja-banyak-yang-kuliah-sambil-kerja-43-persen-jadi-wirausahawan) |
+| Peserta didik jenjang perguruan tinggi yang bekerja | 30,55% | Nasional, 2025 (BPS, Susenas Maret 2025) | [BPS Statistik Pendidikan 2025](https://www.bps.go.id/id/publication/2025/11/21/d048070f37740b0e04d99350/statistik-pendidikan-2025.html) (halaman 114) |
 
-**Ringkasan:** Survei Biaya Hidup Mahasiswa 2024 di Yogyakarta (2.000 mahasiswa) mencatat lebih dari 25% mahasiswa kuliah sambil bekerja, dan 9,30% dari mereka mengajar kursus.
+**Ringkasan:** Survei Biaya Hidup Mahasiswa 2024 di Yogyakarta (2.000 mahasiswa) mencatat lebih dari 25% mahasiswa kuliah sambil bekerja, dan 9,30% dari mereka mengajar kursus. Secara nasional, 30,55% peserta didik jenjang perguruan tinggi bekerja (BPS 2025).
 
-**Batas:** Hanya Yogyakarta; "lebih dari 25%" adalah batas bawah; sumber berupa berita atas laporan SBHM.
-
-Data Nasional: [belum ditemukan]
+**Batas:** Hanya Yogyakarta; "lebih dari 25%" adalah batas bawah; sumber berupa berita atas laporan SBHM. Angka 30,55% mencakup peserta didik jenjang perguruan tinggi secara umum.
 
 ---
 
@@ -94,8 +94,6 @@ Data Nasional: [belum ditemukan]
 **Ringkasan:** Survei Biaya Hidup Mahasiswa 2024 di DIY mencatat rata-rata pengeluaran Rp2.966.514 per bulan, sekitar 1,40 kali UMP DIY 2024; kos sekitar 22%, makan dan minum sekitar 26%; sumber utama kiriman orang tua.
 
 **Batas:** Hanya DIY, bukan rata-rata nasional. UMP adalah upah pekerja, jadi perbandingannya ilustratif. Survei yang sama mencatat 23% pengeluaran untuk gaya hidup.
-
-Data Nasional: [belum ditemukan]
 
 ---
 
@@ -131,3 +129,22 @@ Sulit cari murid, tarif tidak jelas, pembayaran tidak aman: [belum ditemukan]
 
 Kepemilikan smartphone mahasiswa: [belum ditemukan]
 
+---
+
+<a id="platform-sejenis"></a>
+
+## D8. Platform sejenis
+
+| Platform | Temuan | Cakupan | Sumber |
+|---|---|---|---|
+| EduPoint | Layanan les privat nasional dengan jaringan 15.000 pendidik di 282 kota | Contoh pasar, 2026 | [Antara](https://www.antaranews.com/berita/5630025/edupoint-perluas-akses-les-privat-berkualitas-lewat-jaringan-15000-pendidik-di-282-kota) |
+| Ruangguru Privat | Les privat online (video call) atau tatap muka di rumah, dari TK sampai universitas; bayar paket dulu, lalu pesan sesi; ketersediaan pengajar tatap muka terbatas; pengajar direkrut perusahaan, termasuk mahasiswa tingkat akhir paruh waktu | Contoh pasar, 2026 | [Privat](https://www.ruangguru.com/privat-lite), [Belajar privat](https://ruangguru.com/belajar-privat), [Guru privat](https://ruangguru.com/guru-privat/), [Lowongan](https://dealls.com/en/loker/guru-les-privat-jakarta-selatan~ruangguru) |
+| Edufio | Jaringan les privat terbesar di Yogyakarta, 11.000 tutor | Contoh pasar, Yogyakarta | [Harian Jogja](https://www.harianjogja.com/r-1270815/edufio-kelola-11000-tutor-jaringan-les-privat-terbesar-di-yogyakarta) |
+| UNITE (proyek mahasiswa UMN) | Website bimbel online yang mempertemukan mahasiswa baru dan kakak tingkat; kakak tingkat memperoleh uang dan pengalaman dari mengajar | Proyek mahasiswa, satu kampus | [Laporan UMN, Bab I](https://kc.umn.ac.id/id/eprint/33102/2/BAB_I.pdf), [Bab III](https://kc.umn.ac.id/id/eprint/33102/4/BAB_III.pdf) |
+| BM AI Tutor (Universitas Bunda Mulia) | Tutor berbasis AI yang terintegrasi dengan kurikulum OBE kampus | Contoh pasar, satu kampus | [JPNN](https://www.jpnn.com/news/pertama-di-indonesia-ubm-punya-platform-ai-tutor-terintegrasi-kurikulum-obe) |
+
+**Ringkasan:** Platform les privat komersial (EduPoint, Ruangguru Privat, Edufio) melayani banyak jenjang dengan jaringan pengajar besar; inisiatif sejenis di kampus (UNITE, BM AI Tutor) berskala satu kampus.
+
+**Batas:** Riset awal dari beberapa halaman, belum mencakup seluruh fitur tiap platform.
+
+Verifikasi nilai per mata kuliah dan pencocokan mata kuliah kampus pada platform komersial: [belum ditemukan]
