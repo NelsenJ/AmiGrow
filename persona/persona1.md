@@ -1,4 +1,4 @@
-# Persona 1: Murid (Satu Kampus)
+# Persona 1: Murid
 
 [Kembali ke README](../README.md) | [Persona Flow](persona-flow.md)
 
@@ -6,23 +6,24 @@
 | Atribut | Isi |
 |---|---|
 | Peran | Murid |
-| Kriteria pembeda | Tentor yang dibutuhkan tersedia di kampus yang sama |
-| Mode kelas | Online atau tatap muka (murid bebas memilih) |
-| Konteks | Umumnya semester awal, budget terbatas, sering mendesak menjelang UTS/UAS |
+| Kriteria pembeda | Mahasiswa D3, S1, atau S2 yang butuh bantuan belajar mata kuliah tertentu |
+| Mode kelas | Online; offline bila tentor satu universitas atau kota (dipilih lewat filter) |
+| Konteks | Umumnya semester awal, budget terbatas, sering mendesak menjelang UTS/UAS; tentor sekampus untuk mata kuliah tertentu bisa sulit ditemukan, sehingga mencari tentor dari kampus lain |
 
 ## Pain Point, Kebutuhan, dan Bukti Data
 | Pain point | Kebutuhan | Bukti data |
 |---|---|---|
-| Sulit memahami materi mata kuliah tertentu | Bantuan belajar yang spesifik per mata kuliah dari mahasiswa yang sudah lulus mata kuliah itu | [Kesulitan akademik](../data/data.md#kesulitan-akademik): Lokal<br>Data Nasional: [belum ditemukan] |
+| Sulit memahami materi mata kuliah tertentu | Bantuan belajar yang spesifik per mata kuliah dari mahasiswa yang sudah lulus mata kuliah itu | [Kesulitan akademik](../data/data.md#kesulitan-akademik): Lokal, kualitatif<br>Data Nasional: [belum ditemukan] |
 | Bimbel dan les privat mahal serta tidak sesuai kurikulum kampus | Tentor sesama mahasiswa dengan tarif terjangkau yang pernah mengambil mata kuliah serupa | [Tarif les](../data/data.md#tarif-les): Contoh pasar<br>Bukti ketidaksesuaian kurikulum kampus: [belum ditemukan] |
+| Tentor sekampus untuk mata kuliah tertentu sulit ditemukan | Menemukan tentor dari kampus lain untuk mata kuliah yang setara | [Akses internet](../data/data.md#akses-internet): Nasional, akses internet<br>Akses tentor: [belum ditemukan] |
 
 ## Kekhawatiran
-Kekhawatiran bukan pain point awal, melainkan alasan murid ragu memakai AmiGrow. Data pendukung: [belum ditemukan]
+Kekhawatiran bukan pain point awal, melainkan alasan murid ragu memakai AmiGrow. Data pendukung: [belum ditemukan]. Tidak ada sesi perkenalan atau trial, sehingga sinyal kepercayaan bertumpu pada escrow, lencana, dan ulasan.
 
 | Kekhawatiran | Fitur penjawab |
 |---|---|
 | Takut bayar di muka: risiko penipuan atau tentor tidak hadir | [Feature 3](../features/feature3.md), [Feature 8](../features/feature8.md) |
-| Ragu dengan kualitas dan kredibilitas tentor | [Feature 7](../features/feature7.md) |
+| Ragu dengan kualitas dan kredibilitas tentor, terutama dari kampus lain yang tidak dikenal | [Feature 1](../features/feature1.md), [Feature 7](../features/feature7.md) |
 | Khawatir soal keamanan saat bertemu tatap muka | [Feature 4](../features/feature4.md) |
 
 
@@ -37,5 +38,8 @@ Pemetaan mengikuti tabel Pain Point dan Kekhawatiran di atas.
 - [Feature 8: Penanganan Edge Case (Penolakan Dokumen, Komplain & Refund)](../features/feature8.md)
 
 ## User Flow
-- [Murid: Cari & Booking](persona-flow.md#murid-cari--booking)
+- [Murid: Daftar & Masuk](persona-flow.md#murid-daftar--masuk)
+- [Murid: Cari Tutor](persona-flow.md#murid-cari-tutor)
+- [Murid: Memesan Sesi](persona-flow.md#murid-memesan-sesi)
+- [Murid: Kelas & Konfirmasi](persona-flow.md#murid-kelas--konfirmasi)
 - [Komplain & Refund](persona-flow.md#komplain--refund)

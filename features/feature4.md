@@ -10,6 +10,7 @@ Kelas dapat dilakukan online atau tatap muka di area publik kampus, dengan fitur
 - MUST: Mendukung kelas tatap muka dengan rekomendasi titik temu aman di area publik kampus, untuk pasangan murid-tentor yang berada di kota yang sama.
 - MUST: Pada pasangan beda kampus satu kota, murid memilih kampus tentor atau kampus murid saat memesan; pilihan ini hanya pilihan awal dan masih dapat didiskusikan dan diubah lewat chat.
 - MUST: Murid dan tentor yang dapat bertatap muka tetap bebas memilih online.
+- MUST: Mode kelas tersedia sebagai filter pencarian: Online menampilkan semua tentor, Offline hanya menampilkan tentor di universitas atau kota yang sama dengan murid.
 - MUST: Fitur Share Live Session agar pengguna bisa membagikan info sesi ke teman.
 - MUST: Bukti kehadiran sesi untuk keperluan sengketa memakai [check-in QR/OTP di awal sesi / konfirmasi QR/OTP di akhir sesi / selfie tentor dan murid / gabungan] belum ditentukan.
 - SHOULD: Pengingat sebelum kelas dimulai.
@@ -18,6 +19,7 @@ Kelas dapat dilakukan online atau tatap muka di area publik kampus, dengan fitur
 
 ## Acceptance Criteria
 - [ ] Pengguna dapat memilih mode online/offline saat memesan dan pilihannya terlihat jelas di detail pesanan.
+- [ ] Filter Offline hanya menampilkan tentor di universitas atau kota yang sama dengan murid, sedangkan filter Online menampilkan semua tentor.
 - [ ] Untuk pasangan beda kota, opsi tatap muka tidak muncul dan hanya online yang ditawarkan, dengan penjelasan singkat alasannya.
 - [ ] Untuk pasangan beda kampus satu kota, murid dapat memilih kampus tentor atau kampus murid saat memesan, dan lokasi terpilih terlihat di detail pesanan.
 - [ ] Untuk kelas offline, daftar titik temu aman tampil dengan nama lokasi dan keterangan singkat.
@@ -28,6 +30,5 @@ Kelas dapat dilakukan online atau tatap muka di area publik kampus, dengan fitur
 - Metode bukti kehadiran sesi: [check-in QR/OTP di awal sesi / konfirmasi QR/OTP di akhir sesi / selfie tentor dan murid / gabungan] belum ditentukan
 
 ## Persona Terkait
-- [Persona 1: Murid (Satu Kampus)](../persona/persona1.md)
+- [Persona 1: Murid](../persona/persona1.md)
 - [Persona 2: Tentor](../persona/persona2.md)
-- [Persona 3: Murid Lintas Kampus (Online)](../persona/persona3.md)

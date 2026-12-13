@@ -22,32 +22,34 @@ Bukti data pendukung ada di bagian [Data Pendukung](#data-pendukung). Pain point
 
 **Aturan pencocokan dan mode kelas**
 
-Murid dan tentor dicocokkan lewat mata kuliah dan jurusan. Tentor dari kampus lain tampil dengan lencana asal universitas.
+Murid dan tentor dicocokkan lewat mata kuliah dan jurusan. Tentor dari kampus lain tampil dengan lencana asal universitas. Mode kelas menjadi filter pencarian:
 
-| Kondisi | Mode kelas yang tersedia | Titik temu |
+| Filter mode kelas | Tentor yang muncul | Titik temu |
 |---|---|---|
-| Murid dan tentor satu kampus | Online atau tatap muka (murid bebas memilih) | Area publik kampus tersebut |
-| Murid dan tentor beda kampus, satu kota | Online atau tatap muka (murid bebas memilih) | Area publik kampus tentor atau kampus murid; murid memilih saat memesan, masih bisa didiskusikan di chat |
-| Murid dan tentor beda kota | Online saja | Tidak ada |
+| Online | Semua tentor, dari kampus mana pun | Tidak ada (kelas lewat Google Meet) |
+| Offline | Hanya tentor di universitas yang sama atau kota yang sama dengan murid | Area publik kampus; untuk beda kampus satu kota, murid memilih kampus tentor atau kampus murid saat memesan, masih bisa didiskusikan di chat |
+
+Murid yang satu universitas atau satu kota dengan tentor tetap bebas memilih online.
 
 ## Persona
-Persona dibedakan berdasarkan peran dan kondisi akses (murid atau tentor, satu kampus atau beda kampus). Isi tiap persona dibatasi pada kriteria pembeda, pain point, kebutuhan, dan bukti data. Kekhawatiran (alasan ragu memakai AmiGrow) dicatat terpisah dari pain point.
+Persona dibagi dua berdasarkan peran: murid dan tentor. Perbedaan online atau tatap muka ditangani lewat filter mode kelas, bukan lewat persona terpisah. Isi tiap persona dibatasi pada kriteria pembeda, pain point, kebutuhan, dan bukti data. Kekhawatiran (alasan ragu memakai AmiGrow) dicatat terpisah dari pain point.
 
 | Persona | Kriteria pembeda | Pain point utama | Mode kelas |
 |---|---|---|---|
-| [Persona 1: Murid (Satu Kampus)](persona/persona1.md) | Tentor tersedia di kampus yang sama | Sulit memahami materi tertentu; bimbel dan les privat mahal serta tidak sesuai kurikulum kampus | Online atau tatap muka |
-| [Persona 2: Tentor](persona/persona2.md) | Semester 3 ke atas, lulus mata kuliah dengan nilai B+/A | Uang saku terbatas; pekerjaan paruh waktu kaku dan bentrok dengan kuliah; mengajar informal tidak terstruktur | Online atau tatap muka |
-| [Persona 3: Murid Lintas Kampus (Online)](persona/persona3.md) | Tentor berasal dari kampus lain | Tentor sekampus untuk mata kuliah tertentu sulit ditemukan | Online; tatap muka bila satu kota dengan tentor |
+| [Persona 1: Murid](persona/persona1.md) | Mahasiswa D3, S1, atau S2 yang butuh bantuan belajar mata kuliah tertentu | Sulit memahami materi tertentu; bimbel dan les privat mahal serta tidak sesuai kurikulum kampus; tentor sekampus untuk mata kuliah tertentu sulit ditemukan | Online; offline bila tentor satu universitas atau kota |
+| [Persona 2: Tentor](persona/persona2.md) | Semester 3 ke atas, lulus mata kuliah dengan nilai B+/A | Uang saku terbatas; pekerjaan paruh waktu kaku dan bentrok dengan kuliah; mengajar informal tidak terstruktur | Online; offline bila satu universitas atau kota dengan murid |
 
-## Mata Kuliah
+## Mata Kuliah dan Tag
 Mata kuliah yang namanya berbeda antar kampus disetarakan lewat kategori mata kuliah buatan AmiGrow. Daftar kategori: [belum ditentukan]
+
+Di dalam kategori, tentor menambahkan tag atau kata kunci seperti keahlian di LinkedIn untuk menjelaskan materi yang dikuasai. Contoh: pada kategori Pemrograman, tentor menambahkan tag Java atau Python. Murid memakai tag untuk menyaring hasil pencarian. Tag bebas atau dari daftar saran: [belum ditentukan]
 
 ## Data Pendukung
 Ringkasan data publik yang dipakai. Rincian dan sumber ada di [data/data.md](data/data.md).
 
 | No | Topik | Temuan utama | Sumber | Link | Cakupan |
 |---|---|---|---|---|---|
-| D1 | [Kesulitan akademik](data/data.md#kesulitan-akademik) | Mahasiswa ber-IPK rendah kesulitan memahami materi, jadwal padat, dan transisi sekolah ke kampus (kualitatif, 23 informan, 2022). Mahasiswa ber-IPK di bawah 2,50: 9,6% pada tahun pertama dan 7,6% pada tahun kedua (FK Universitas Pattimura). | Jurnal JPKI (UGM) | [Jurnal JPKI](https://journal.ugm.ac.id/jpki/article/download/80162/36823) | Lokal |
+| D1 | [Kesulitan akademik](data/data.md#kesulitan-akademik) | Kesulitan memahami mata kuliah tertentu muncul di tiga studi kualitatif lokal (FK Universitas Pattimura, STKIP PGRI Pasuruan, FKIP UNTAN): konsep dasar belum kuat, jadwal padat, transisi sekolah ke kampus, dan takut bertanya kepada dosen | Jurnal JPKI (UGM), CORE | [Jurnal JPKI](https://journal.ugm.ac.id/jpki/article/download/80162/36823), [Pasuruan](https://core.ac.uk/download/480551395.pdf), [UNTAN](https://core.ac.uk/download/289709226.pdf) | Lokal, kualitatif |
 | D2 | [Tarif les](data/data.md#tarif-les) | Les privat kuliah Rp102.000 sampai Rp239.000 per jam (2026) | EduPoint, Ruangguru | [EduPoint](https://edupoint.id/id/program/akademik/kuliah) | Contoh pasar |
 | D3 | [Jumlah mahasiswa](data/data.md#jumlah-mahasiswa) | 10.754.154 mahasiswa terdaftar (2025); 9.477.649 (88,13%) di jenjang D3, S1, dan S2; mahasiswa baru 2025: 1.897.168 di D3, S1, dan S2 | Kemdiktisaintek | [Dataset Kemdiktisaintek](https://data.kemdiktisaintek.go.id/dataset/data-jumlah-mahasiswa-terdaftar-berdasarkan-jenis-kelamin-dan-jenjang-tahun-2025) | Nasional |
 | D4 | [Mahasiswa kuliah sambil bekerja](data/data.md#mahasiswa-kuliah-sambil-bekerja) | Lebih dari 25% mahasiswa Yogyakarta kuliah sambil bekerja, dan 9,30% dari mereka mengajar kursus (2024). Secara nasional, 30,55% peserta didik jenjang perguruan tinggi bekerja (BPS, 2025) | Survei Biaya Hidup Mahasiswa 2024, dikutip detik.com, BPS | [detik.com](https://www.detik.com/edu/perguruan-tinggi/d-7488439/mahasiswa-jogja-banyak-yang-kuliah-sambil-kerja-43-persen-jadi-wirausahawan), [BPS](https://www.bps.go.id/id/publication/2025/11/21/d048070f37740b0e04d99350/statistik-pendidikan-2025.html) | Lokal, Nasional |
@@ -95,7 +97,6 @@ AmiGrow/
 ├── persona/
 │   ├── persona1.md
 │   ├── persona2.md
-│   ├── persona3.md
 │   └── persona-flow.md
 └── data/
     ├── data.md (data yang dipakai, per topik D1 sampai D8)
@@ -106,9 +107,8 @@ AmiGrow/
 
 | File | Persona |
 |---|---|
-| [persona/persona1.md](persona/persona1.md) | Persona 1: Murid (Satu Kampus) |
+| [persona/persona1.md](persona/persona1.md) | Persona 1: Murid |
 | [persona/persona2.md](persona/persona2.md) | Persona 2: Tentor |
-| [persona/persona3.md](persona/persona3.md) | Persona 3: Murid Lintas Kampus (Online) |
 | [persona/persona-flow.md](persona/persona-flow.md) | Core user flows dan daftar layar per persona |
 
 **Fitur**

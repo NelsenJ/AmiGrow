@@ -40,6 +40,5 @@ Murid mengajukan sesi, dan setelah tentor menerima, murid membayar per sesi di m
 - Kebijakan pembatalan sesi oleh murid: sementara refund penuh bila batal 24 jam atau lebih sebelum sesi dan tidak ada refund di bawah itu; [belum ditentukan secara pasti]
 
 ## Persona Terkait
-- [Persona 1: Murid (Satu Kampus)](../persona/persona1.md)
+- [Persona 1: Murid](../persona/persona1.md)
 - [Persona 2: Tentor](../persona/persona2.md)
-- [Persona 3: Murid Lintas Kampus (Online)](../persona/persona3.md)

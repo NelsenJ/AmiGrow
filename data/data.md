@@ -14,15 +14,17 @@ Rincian data yang dipakai per topik, dengan sumber dan batasan tiap data.
 
 | Data | Angka | Cakupan | Sumber |
 |---|---|---|---|
-| Mahasiswa ber-IPK rendah kesulitan memahami materi, jadwal padat, transisi sekolah ke kampus | Kualitatif, 23 informan | Lokal, 2022 (FK Universitas Pattimura) | [Jurnal JPKI (UGM)](https://journal.ugm.ac.id/jpki/article/download/80162/36823) |
-| Mahasiswa ber-IPK di bawah 2,50 pada tahun pertama | 9,6% | Lokal (FK Universitas Pattimura) | [Jurnal JPKI (UGM)](https://journal.ugm.ac.id/jpki/article/download/80162/36823) |
-| Mahasiswa ber-IPK di bawah 2,50 pada tahun kedua | 7,6% | Lokal (FK Universitas Pattimura) | [Jurnal JPKI (UGM)](https://journal.ugm.ac.id/jpki/article/download/80162/36823) |
+| Mahasiswa kesulitan memahami materi, jadwal padat, transisi sekolah ke kampus | Kualitatif, 23 informan | Lokal, 2022 (FK Universitas Pattimura) | [Jurnal JPKI (UGM)](https://journal.ugm.ac.id/jpki/article/download/80162/36823) |
+| Banyak mahasiswa tidak tuntas pada Kalkulus Peubah Banyak: konsep dasar kalkulus sebelumnya kurang dipahami, dan interaksi dengan dosen kurang sehingga mahasiswa tegang dan takut bertanya | Kualitatif | Lokal (STKIP PGRI Pasuruan, angkatan 2015) | [CORE (STKIP PGRI Pasuruan)](https://core.ac.uk/download/480551395.pdf) |
+| Kesulitan belajar pada Analisis Laporan Keuangan: pemahaman dasar, minat belajar dan latihan, sikap belajar, cara dosen mengajar, dan sumber belajar | Kualitatif | Lokal (FKIP UNTAN, Pendidikan Ekonomi) | [CORE (FKIP UNTAN)](https://core.ac.uk/download/289709226.pdf) |
 
-**Ringkasan:** Studi lokal di FK Universitas Pattimura (2022, 23 informan) menemukan mahasiswa ber-IPK rendah kesulitan memahami materi, jadwal padat, dan transisi dari sekolah ke kampus. Mahasiswa ber-IPK di bawah 2,50 sebanyak 9,6% pada tahun pertama dan 7,6% pada tahun kedua.
+**Ringkasan:** Kesulitan memahami mata kuliah tertentu muncul di tiga studi kualitatif dari bidang yang berbeda. Penyebab yang disebut antara lain konsep dasar yang belum kuat (Pasuruan dan UNTAN), jadwal padat dan transisi dari sekolah ke kampus (UNPATTI), serta interaksi dengan dosen yang kurang sehingga mahasiswa takut bertanya (Pasuruan).
 
-**Batas:** Satu fakultas dan 23 informan (eksploratif). IPK rendah tidak selalu berarti sulit memahami materi.
+**Batas:** Setiap studi hanya mencakup satu kampus dengan sampel kecil.
 
 Data Nasional: [belum ditemukan]
+
+**Catatan:** Ketiga studi bersifat lokal, jadi angkanya tidak dipakai. Yang dipakai adalah fenomenanya (kualitatif): kesulitan memahami mata kuliah tertentu terjadi di berbagai bidang dan kampus, tidak hanya di satu tempat.
 
 ---
 
@@ -43,6 +45,8 @@ Data Nasional: [belum ditemukan]
 
 **Batas:** Harga platform komersial dan dapat berubah. Rp126.000 per jam sekitar 4% pengeluaran bulanan mahasiswa DIY; 8 sesi sebulan [Asumsi] sekitar sepertiganya.
 
+**Catatan:** Tarif platform nasional dipakai sebagai acuan harga yang sudah ada di pasar. Tarif tentor di AmiGrow ditentukan sendiri oleh tentor.
+
 ---
 
 <a id="jumlah-mahasiswa"></a>
@@ -62,6 +66,8 @@ Data Nasional: [belum ditemukan]
 
 **Batas:** Total mencakup semua jenjang. Angka per jenjang dihitung sendiri dari dataset asli jumlah mahasiswa terdaftar menurut jenis kelamin dan jenjang 2025; baris tanpa nilai jumlah tidak ikut dihitung. Total mahasiswa baru di dataset (2.167.796) sedikit berbeda dari dashboard (2.158.826).
 
+**Catatan:** Data nasional resmi dari Kemdiktisaintek, dipakai untuk menunjukkan ukuran calon pengguna di jenjang D3, S1, dan S2.
+
 ---
 
 <a id="mahasiswa-kuliah-sambil-bekerja"></a>
@@ -77,6 +83,8 @@ Data Nasional: [belum ditemukan]
 **Ringkasan:** Survei Biaya Hidup Mahasiswa 2024 di Yogyakarta (2.000 mahasiswa) mencatat lebih dari 25% mahasiswa kuliah sambil bekerja, dan 9,30% dari mereka mengajar kursus. Secara nasional, 30,55% peserta didik jenjang perguruan tinggi bekerja (BPS 2025).
 
 **Batas:** Hanya Yogyakarta; "lebih dari 25%" adalah batas bawah; sumber berupa berita atas laporan SBHM. Angka 30,55% mencakup peserta didik jenjang perguruan tinggi secara umum.
+
+**Catatan:** Data Yogyakarta dipakai karena Yogyakarta dikenal sebagai kota pelajar dengan banyak mahasiswa, dan survei SBHM 2024 melibatkan 2.000 mahasiswa. Angkanya hanya berlaku untuk Yogyakarta; yang dipakai sebagai gambaran adalah fenomena kuliah sambil bekerja dan mengajar kursus, lalu dilengkapi angka nasional BPS.
 
 ---
 
@@ -95,6 +103,8 @@ Data Nasional: [belum ditemukan]
 
 **Batas:** Hanya DIY, bukan rata-rata nasional. UMP adalah upah pekerja, jadi perbandingannya ilustratif. Survei yang sama mencatat 23% pengeluaran untuk gaya hidup.
 
+**Catatan:** Data Yogyakarta dipakai karena Yogyakarta adalah kota pelajar dan survei biaya hidup mahasiswa yang rinci hanya kami temukan untuk daerah ini. Angkanya tidak mewakili seluruh Indonesia; dipakai sebagai gambaran besaran dan susunan pengeluaran mahasiswa di kota pelajar.
+
 ---
 
 <a id="mahasiswa-pekerja-dan-les-privat"></a>
@@ -112,6 +122,8 @@ Data Nasional: [belum ditemukan]
 
 Sulit cari murid, tarif tidak jelas, pembayaran tidak aman: [belum ditemukan]
 
+**Catatan:** Studi Medan dipakai untuk fenomenanya (bentrok jadwal, waktu belajar terbatas, kelelahan), bukan angkanya, karena hanya melibatkan 10 mahasiswa. Honor Bandung adalah contoh dari satu platform, bukan rata-rata.
+
 ---
 
 <a id="akses-internet"></a>
@@ -128,6 +140,8 @@ Sulit cari murid, tarif tidak jelas, pembayaran tidak aman: [belum ditemukan]
 **Batas:** Data pendekatan: keduanya bukan data mahasiswa (BPS mencakup penduduk secara umum, APJII seluruh pengguna internet).
 
 Kepemilikan smartphone mahasiswa: [belum ditemukan]
+
+**Catatan:** Data nasional, dipakai karena mewakili seluruh Indonesia. Keduanya mengukur penduduk atau pengguna internet secara umum, sehingga dipakai sebagai pendekatan.
 
 ---
 
@@ -148,3 +162,5 @@ Kepemilikan smartphone mahasiswa: [belum ditemukan]
 **Batas:** Riset awal dari beberapa halaman, belum mencakup seluruh fitur tiap platform.
 
 Verifikasi nilai per mata kuliah dan pencocokan mata kuliah kampus pada platform komersial: [belum ditemukan]
+
+**Catatan:** Dipakai untuk memetakan pembeda AmiGrow terhadap yang sudah ada, bukan sebagai ukuran pasar.
