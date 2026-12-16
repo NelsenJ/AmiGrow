@@ -9,11 +9,11 @@ Alur yang jelas saat terjadi masalah, yaitu dokumen verifikasi ditolak, tentor t
 - MUST: Layar penolakan dokumen yang menjelaskan alasan dan langkah perbaikan, serta tombol unggah ulang.
 - MUST: Fitur komplain jika tentor tidak hadir atau sesi bermasalah, yang dapat dibuka dari layar pesanan atau dari tombol "Ada masalah" pada notifikasi konfirmasi.
 - MUST: Tentor yang dikomplain dapat menanggapi sebelum komplain diputuskan.
-- MUST: Tim AmiGrow memutuskan hasil komplain berdasarkan data sistem dan tanggapan murid dan tentor.
+- MUST: Tim AmiGrow memutuskan hasil komplain berdasarkan data sistem (untuk kelas online, catatan masuk-keluar meeting) dan tanggapan murid dan tentor.
 - MUST: Menahan dana escrow selama komplain ditinjau.
-- MUST: Alur refund dana escrow ke murid bila tentor tidak hadir, sesi tidak terlaksana, atau murid membatalkan sesuai kebijakan pembatalan (lihat [Feature 3](feature3.md)).
-- MUST: Tentor yang berulang kali tidak hadir menerima peringatan, lalu penangguhan sementara bila berulang.
-- MUST NOT: Memberikan refund di luar kondisi tentor tidak hadir, sesi tidak terlaksana, atau pembatalan yang memenuhi kebijakan pembatalan.
+- MUST: Alur refund dana escrow ke murid bila tentor tidak hadir, tentor membatalkan, sesi tidak terlaksana, atau murid membatalkan sesuai kebijakan pembatalan (lihat [Feature 3](feature3.md)).
+- MUST: Tentor yang berulang kali tidak hadir, atau membatalkan kurang dari 24 jam sebelum sesi, menerima peringatan, lalu penangguhan sementara bila berulang.
+- MUST NOT: Memberikan refund di luar kondisi tentor tidak hadir, tentor membatalkan, sesi tidak terlaksana, atau pembatalan murid yang memenuhi kebijakan pembatalan.
 - SHOULD: Menampilkan estimasi waktu proses komplain/refund.
 - MUST NOT: Menampilkan pesan error generik tanpa langkah lanjut.
 

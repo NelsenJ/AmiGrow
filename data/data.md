@@ -15,10 +15,10 @@ Rincian data yang dipakai per topik, dengan sumber dan batasan tiap data.
 | Data | Angka | Cakupan | Sumber |
 |---|---|---|---|
 | Mahasiswa kesulitan memahami materi, jadwal padat, transisi sekolah ke kampus | Kualitatif, 23 informan | Lokal, 2022 (FK Universitas Pattimura) | [Jurnal JPKI (UGM)](https://journal.ugm.ac.id/jpki/article/download/80162/36823) |
-| Banyak mahasiswa tidak tuntas pada Kalkulus Peubah Banyak: konsep dasar kalkulus sebelumnya kurang dipahami, dan interaksi dengan dosen kurang sehingga mahasiswa tegang dan takut bertanya | Kualitatif | Lokal (STKIP PGRI Pasuruan, angkatan 2015) | [CORE (STKIP PGRI Pasuruan)](https://core.ac.uk/download/480551395.pdf) |
-| Kesulitan belajar pada Analisis Laporan Keuangan: pemahaman dasar, minat belajar dan latihan, sikap belajar, cara dosen mengajar, dan sumber belajar | Kualitatif | Lokal (FKIP UNTAN, Pendidikan Ekonomi) | [CORE (FKIP UNTAN)](https://core.ac.uk/download/289709226.pdf) |
+| Kesulitan belajar Kalkulus (topik turunan) pada mahasiswa semester 1: kemampuan dasar matematika belum kuat (banyak dari SMK), motivasi belajar rendah, serta media dan metode pembelajaran yang kurang tepat | Kualitatif | Lokal, 2021 (STT Dumai, Teknik Informatika) | [Jurnal Logaritma](https://jurnal.uinsyahada.ac.id/index.php/LGR/article/download/2804/pdf) |
+| Kesulitan menyelesaikan soal integral lipat tiga pada Kalkulus Peubah Banyak: kemampuan visualisasi ruang dan pengetahuan prasyarat belum kuat, kesalahan prosedur, dan motivasi turun saat materi dianggap terlalu sulit | Kualitatif | Lokal, 2024 (Universitas Sriwijaya, Pendidikan Matematika) | [Prosiding SENPIKA](https://prosiding.senpika.ulm.ac.id/index.php/senpika/article/download/36/29/164) |
 
-**Ringkasan:** Kesulitan memahami mata kuliah tertentu muncul di tiga studi kualitatif dari bidang yang berbeda. Penyebab yang disebut antara lain konsep dasar yang belum kuat (Pasuruan dan UNTAN), jadwal padat dan transisi dari sekolah ke kampus (UNPATTI), serta interaksi dengan dosen yang kurang sehingga mahasiswa takut bertanya (Pasuruan).
+**Ringkasan:** Kesulitan memahami mata kuliah tertentu muncul di tiga studi kualitatif dari bidang yang berbeda (kedokteran, teknik informatika, dan pendidikan matematika). Penyebab yang disebut antara lain pengetahuan dasar atau prasyarat yang belum kuat (Dumai dan Sriwijaya), jadwal padat dan transisi dari sekolah ke kampus (UNPATTI), serta motivasi belajar yang rendah (Dumai dan Sriwijaya).
 
 **Batas:** Setiap studi hanya mencakup satu kampus dengan sampel kecil.
 
@@ -164,3 +164,28 @@ Kepemilikan smartphone mahasiswa: [belum ditemukan]
 Verifikasi nilai per mata kuliah dan pencocokan mata kuliah kampus pada platform komersial: [belum ditemukan]
 
 **Catatan:** Dipakai untuk memetakan pembeda AmiGrow terhadap yang sudah ada, bukan sebagai ukuran pasar.
+
+---
+
+<a id="mahasiswa-putus-kuliah"></a>
+
+## D9. Mahasiswa putus kuliah (DO)
+
+| Data | Angka | Cakupan | Sumber |
+|---|---|---|---|
+| Mahasiswa putus kuliah | 289.670 orang, naik 2,62% dari 2024 | Nasional, 2025 (Kemdiktisaintek, hal. 337) | [Statistik Pendidikan Tinggi 2025](https://kemdiktisaintek.go.id/library/book/statistik-pendidikan-tinggi-2025) |
+| Sebaran menurut jenis perguruan tinggi | PTS 213.800 (73,81%); PTN 49.831 (17,20%); PTA 22.417 (7,74%); PTK 3.622 (1,25%) | Nasional, 2025 (Kemdiktisaintek, hal. 337) | [Statistik Pendidikan Tinggi 2025](https://kemdiktisaintek.go.id/library/book/statistik-pendidikan-tinggi-2025) |
+| Waktu putus kuliah | Paling banyak dari angkatan yang sudah lama kuliah, terutama sarjana; cenderung terjadi mendekati batas akhir masa studi | Nasional, 2025 (Kemdiktisaintek, hal. 340) | [Statistik Pendidikan Tinggi 2025](https://kemdiktisaintek.go.id/library/book/statistik-pendidikan-tinggi-2025) |
+| Batas masa studi sarjana | Paling lama 2 kali masa tempuh kurikulum, yaitu 16 semester (8 tahun) bagi mahasiswa penuh waktu | Nasional, aturan (Permendiktisaintek 39/2025 Pasal 23 ayat 2) | [Hukumonline](https://www.hukumonline.com/klinik/a/peraturan-drop-out-mahasiswa-yang-melebihi-masa-studi-lt580ebfdbe4538) |
+| Evaluasi awal di PTN: Universitas Indonesia | Mahasiswa sarjana dinyatakan putus studi bila setelah 2 semester pertama lulus kurang dari 24 SKS dengan nilai minimal C; evaluasi serupa di semester 4, 6, 8, dan 10 | Lokal, aturan (Peraturan Rektor UI 1/2024 Pasal 56) | [Hukumonline](https://www.hukumonline.com/klinik/a/peraturan-drop-out-mahasiswa-yang-melebihi-masa-studi-lt580ebfdbe4538) |
+| Evaluasi awal di PTN: Universitas Gadjah Mada | Evaluasi tahap awal sarjana pada 4 semester pertama: minimal 30 SKS dan IPK 2,00 untuk dapat melanjutkan | Lokal, aturan (Peraturan Rektor UGM 7/2023) | [Peraturan Rektor UGM](https://s3.fkkmk.ugm.ac.id/wp-content/uploads/sites/114/download-manager-files/PR-7-Tahun-2023-Perubahan-PR-7-Tahun-2022-SALINAN-WEB.pdf) |
+| Penyebab DO | Motivasi belajar rendah, ekonomi keluarga, biaya kuliah, dan kebutuhan bekerja; secara formal DO karena IPK dan SKS tidak memenuhi syarat evaluasi | Lokal, 2020 (Sosiologi FISIP Universitas Riau, 7 mantan mahasiswa, kualitatif) | [JOM FISIP](https://jom.unri.ac.id/index.php/JOMFSIP/article/download/28902/27856) |
+| Kepuasan akademik dan kecenderungan DO | Kepuasan akademik berpengaruh negatif signifikan terhadap kecenderungan DO; dukungan sosial tidak berpengaruh | Lokal, 2021 (UIN Sunan Ampel Surabaya, 135 mahasiswa semester 5) | [Jurnal Psikoislamika](https://ejournal.uin-malang.ac.id/index.php/psiko/article/download/11546/pdf) |
+
+**Ringkasan:** Pada 2025, 289.670 mahasiswa putus kuliah (naik 2,62% dari 2024), sebagian besar dari PTS. DO dapat terjadi dari dua arah: evaluasi tahap awal di semester awal (contoh: UI setelah semester 2, UGM setelah semester 4) dan batas masa studi paling lama 8 tahun. Penyebabnya campuran akademik (IPK dan SKS tidak memenuhi syarat, kepuasan akademik rendah) dan nonakademik (ekonomi, motivasi, bekerja).
+
+**Batas:** Data nasional tidak memisahkan alasan putus kuliah (akademik, ekonomi, atau mengundurkan diri) dan mencakup semua jenjang. Aturan evaluasi berbeda tiap kampus; UI dan UGM hanya contoh PTN. Studi penyebab bersifat lokal dengan sampel kecil.
+
+Persentase putus kuliah terhadap mahasiswa terdaftar: [belum ditemukan]
+
+**Catatan:** Dipakai untuk menunjukkan dampak kesulitan akademik: mahasiswa yang tertinggal SKS atau IPK di semester awal berisiko dikeluarkan lewat evaluasi tahap awal, dan banyak yang akhirnya putus kuliah mendekati batas masa studi. Data nasional dipakai untuk besaran masalah; aturan UI dan UGM dipakai sebagai contoh mekanisme evaluasi di PTN.

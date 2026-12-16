@@ -7,7 +7,7 @@ Sinyal kepercayaan ditampilkan menonjol di kartu profil tentor agar murid dapat 
 
 ## Capabilities
 - MUST: Lencana verifikasi nilai KHS.
-- MUST: Status mahasiswa aktif.
+- MUST: Status mahasiswa aktif, diperbarui lewat verifikasi ulang tiap awal semester (lihat [Feature 2](feature2.md)).
 - MUST: Ulasan terverifikasi (hanya dari murid yang benar-benar menyelesaikan sesi).
 - SHOULD: Menampilkan rating dan jumlah sesi selesai.
 - MUST NOT: Menampilkan lencana yang belum lolos verifikasi.

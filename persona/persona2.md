@@ -6,8 +6,8 @@
 | Atribut | Isi |
 |---|---|
 | Peran | Tentor |
-| Kriteria pembeda | Mahasiswa semester 3 ke atas yang lulus mata kuliah yang diajarkan dengan nilai B+/A |
-| Mode kelas | Online; offline bila satu universitas atau kota dengan murid |
+| Kriteria pembeda | Mahasiswa aktif semester 3 ke atas yang lulus mata kuliah yang diajarkan dengan nilai B+/A |
+| Mode kelas | Online; offline bila satu universitas atau kota kampus dengan murid |
 | Konteks | Umumnya anak kos atau jauh dari orang tua, uang saku terbatas |
 
 ## Pain Point, Kebutuhan, dan Bukti Data
@@ -38,10 +38,11 @@ Pemetaan mengikuti tabel Pain Point dan Kekhawatiran di atas.
 - [Feature 8: Penanganan Edge Case (Penolakan Dokumen, Komplain & Refund)](../features/feature8.md)
 
 ## User Flow
-- [Tentor: Daftar & Masuk](persona-flow.md#tentor-daftar--masuk)
+- [Daftar & Masuk](persona-flow.md#daftar--masuk)
 - [Tentor: Onboarding](persona-flow.md#tentor-onboarding)
 - [Tentor: Verifikasi](persona-flow.md#tentor-verifikasi)
-- [Tentor: Kelola Mata Kuliah & Tag](persona-flow.md#tentor-kelola-mata-kuliah--tag)
+- [Tentor: Kelola Kelas & Tag](persona-flow.md#tentor-kelola-kelas--tag)
 - [Tentor: Kelola Jadwal](persona-flow.md#tentor-kelola-jadwal)
 - [Tentor: Permintaan Pesanan & Pencairan](persona-flow.md#tentor-permintaan-pesanan--pencairan)
+- [Jadwal Ulang](persona-flow.md#jadwal-ulang)
 - [Komplain & Refund](persona-flow.md#komplain--refund)
