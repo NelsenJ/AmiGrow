@@ -5,8 +5,10 @@
 Pertanyaan singkat untuk mengisi bukti yang tidak ada di data publik. Disalin dari Google Form "Survei AmiGrow" (11 bagian). Status: belum disebar.
 
 ## Pelaksanaan
-- Responden: mahasiswa D3, S1, S2 dari berbagai kota atau provinsi, sebisanya; target sekitar 100 atau lebih. Kanal sebar dan tenggat: `[belum ditentukan]`.
-- MUST NOT meminta nama atau kontak responden. [Asumsi]
+- Responden: mahasiswa D3, S1, S2 dari berbagai kota atau provinsi, sebisanya; minimal 50, target sekitar 100.
+- Kanal sebar: grup WhatsApp/Line angkatan dan UKM, serta teman di kampus lain.
+- Tenggat: survei ditutup Sen, 21 Des 2026; data untuk tarif rekomendasi dan bukti persona dipotong Sab, 19 Des 2026, dan respons setelahnya hanya menambah jumlah responden di versi akhir.
+- MUST NOT meminta nama atau kontak responden.
 - Hasil MUST ditulis dengan jumlah responden dan tanggal survei, dan MUST NOT ditulis sebagai data nasional.
 - Skala 1 sampai 5 diberi label di kedua ujung, dengan angka 5 selalu sisi positif.
 - Rentang rupiah selalu per 1 jam.
@@ -36,13 +38,13 @@ Pertanyaan singkat untuk mengisi bukti yang tidak ada di data publik. Disalin da
 | Setelah | Jawaban | Lanjut ke |
 |---|---|---|
 | Bagian 2 (mahasiswa?) | Ya | Bagian 3 |
-| Bagian 2 (mahasiswa?) | Tidak | Bagian 11 [Asumsi] |
-| Bagian 5 (pernah bayar les?) | Pernah | Bagian 6 [Asumsi] |
-| Bagian 5 (pernah bayar les?) | Belum Pernah | Bagian 7 [Asumsi] |
+| Bagian 2 (mahasiswa?) | Tidak | Bagian 11 |
+| Bagian 5 (pernah bayar les?) | Pernah | Bagian 6 |
+| Bagian 5 (pernah bayar les?) | Belum Pernah | Bagian 7 |
 | Bagian 6 | Semua | Bagian 7 |
-| Bagian 7 (pernah mengajar?) | Pernah | Bagian 8 [Asumsi] |
-| Bagian 7 (pernah mengajar?) | Belum, tapi mau | Bagian 9 [Asumsi] |
-| Bagian 7 (pernah mengajar?) | Belum, dan tidak berminat | Bagian 10 [Asumsi] |
+| Bagian 7 (pernah mengajar?) | Pernah | Bagian 8 |
+| Bagian 7 (pernah mengajar?) | Belum, tapi mau | Bagian 9 |
+| Bagian 7 (pernah mengajar?) | Belum, dan tidak berminat | Bagian 10 |
 
 ## Pertanyaan
 
@@ -69,7 +71,7 @@ Pengantar: "Ceritakan bagaimana kuliahmu semester ini. Jawab sesuai yang kamu ra
 |---|---|---|---|---|
 | Q1 | Berapa banyak mata kuliah yang kamu ambil semester ini? (Isi angka saja) | Isian angka | Ya | Pembanding untuk Q2 |
 | Q2 | Semester ini, berapa banyak mata kuliahmu yang terasa sulit dipahami? | 0; 1; 2; 3; yang lain | Ya | Persona 1: sulit memahami materi |
-| Q3 | Mata kuliah apa yang paling sulit bagimu? (opsional) | Teks singkat | Tidak | Mata kuliah yang sering dianggap sulit; bahan saran tag awal [Asumsi] |
+| Q3 | Mata kuliah apa yang paling sulit bagimu? (opsional) | Teks singkat | Tidak | Mata kuliah yang sering dianggap sulit; bahan saran tag awal |
 | Q4 | Kalau harus belajar dengan orang lain, siapa yang akan kamu pilih? | Teman sekelas; kakak tingkat; asdos (asisten dosen); dosen; tutor les atau bimbel | Ya | Minat belajar bersama kakak tingkat |
 | Q5 | Seberapa mudah bagimu menemukan kakak tingkat di kampus yang bisa membantumu memahami mata kuliah sulit? | 1 (sangat sulit) sampai 5 (sangat mudah) | Ya | Persona 1: tentor sekampus sulit ditemukan |
 | Q6 | Berapa harga yang menurutmu wajar untuk belajar 1 jam bersama kakak tingkat? | Kurang dari Rp25.000; Rp25.000 - Rp49.000; Rp50.000 - Rp74.000; Rp75.000 - Rp99.000; Rp100.000 atau lebih; tidak yakin | Ya | Tarif sisi murid (Feature 6) |
@@ -121,4 +123,4 @@ Pengantar: "Sekarang, coba bayangkan sebentar, yaa! Ada aplikasi yang mempertemu
 | Q16 | Kalau memakai aplikasi seperti ini, apa yang paling membuatmu ragu? (bisa pilih lebih dari satu) | Takut bayar di muka ke orang yang belum kukenal; ragu apakah kakak tingkatnya benar-benar paham materinya; khawatir kakak tingkatnya tidak datang atau tidak jadi mengajar; khawatir soal keamanan saat bertemu tatap muka; khawatir data pribadiku disalahgunakan; tidak ada yang kuragukan; yang lain | Ya | Kekhawatiran Murid |
 | Q17 | Ada hal lain yang ingin kamu sampaikan untuk AmiGrow? (Opsional) | Teks panjang | Tidak | Masukan terbuka |
 
-Hasil yang lolos masuk ke [data](data.md) dengan label "Survei sendiri (sampel terbatas)". Jawaban Q3 menjadi bahan saran tag awal [Asumsi], dan Q6 serta Q13 menjadi masukan rentang tarif rekomendasi Feature 6 yang masih `[belum ditentukan]`.
+Hasil yang lolos masuk ke [data](data.md) dengan label "Survei sendiri (sampel terbatas)". Jawaban Q3 menjadi bahan saran tag awal, dan Q6 serta Q13 menjadi masukan rentang tarif rekomendasi Feature 6 yang masih `[belum ditentukan]`.

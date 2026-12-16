@@ -43,7 +43,7 @@ Data Nasional: [belum ditemukan]
 
 **Ringkasan:** Tarif les privat kuliah di platform berkisar Rp102.000 sampai Rp239.000 per jam; sesi tunggal terendah Rp126.000.
 
-**Batas:** Harga platform komersial dan dapat berubah. Rp126.000 per jam sekitar 4% pengeluaran bulanan mahasiswa DIY; 8 sesi sebulan [Asumsi] sekitar sepertiganya.
+**Batas:** Harga platform komersial dan dapat berubah. Rp126.000 per jam sekitar 4% pengeluaran bulanan mahasiswa DIY; 4 sesi sebulan (1x seminggu, ilustrasi) sekitar 17%.
 
 **Catatan:** Tarif platform nasional dipakai sebagai acuan harga yang sudah ada di pasar. Tarif tentor di AmiGrow ditentukan sendiri oleh tentor.
 

@@ -18,14 +18,15 @@ Murid mengajukan sesi, dan setelah tentor menerima, murid membayar per sesi di m
 - MUST: Mengirim notifikasi ke murid setelah sesi berakhir dengan tombol "Selesai" dan "Ada masalah", disertai pengingat bahwa dana cair otomatis dalam 24 jam.
 - MUST: Mencairkan dana ke saldo tentor setelah murid menekan "Selesai", atau otomatis 24 jam setelah sesi berakhir bila tidak ada komplain.
 - MUST: Menahan dana selama komplain ditinjau (lihat [Feature 8](feature8.md)).
-- MUST: Tentor dapat menarik saldo yang sudah tersedia kapan saja ke e-wallet atau rekening.
-- MUST: AmiGrow memotong persentase dari pendapatan tentor sebagai biaya layanan; murid membayar sesuai harga yang tertera.
+- MUST: Tentor dapat menarik saldo yang sudah tersedia kapan saja ke e-wallet atau rekening, minimal Rp20.000 per penarikan; biaya admin transfer ditanggung AmiGrow.
+- MUST: AmiGrow memotong 10% dari pendapatan tentor sebagai biaya layanan; murid membayar sesuai harga yang tertera.
 - MUST: Murid mendapat refund penuh bila membatalkan dalam 15 menit setelah membayar (selama sesi belum dimulai), atau 24 jam atau lebih sebelum sesi.
+- MUST: Murid mendapat refund 50% bila membatalkan 3 jam sampai kurang dari 24 jam sebelum sesi; 50% sisanya menjadi pendapatan tentor. Pembatalan kurang dari 3 jam sebelum sesi tidak mendapat refund.
 - MUST: Bila tentor membatalkan sesi yang sudah dibayar, murid mendapat refund penuh; pembatalan kurang dari 24 jam sebelum sesi dihitung seperti tidak hadir (lihat [Feature 8](feature8.md)).
 - MUST: Murid atau tentor dapat mengajukan jadwal ulang dari detail pesanan minimal 24 jam sebelum sesi; pihak lain menerima atau menolak, dana tetap ditahan, dan bila ditolak jadwal awal tetap berlaku.
 - MUST: Tombol "Pesan lagi" di riwayat sesi dan setelah ulasan mengisi kelas dan durasi yang sama; murid tinggal memilih jadwal, dan permintaan tetap membutuhkan persetujuan tentor.
 - SHOULD: Menampilkan rincian biaya (tarif per jam dan durasi) ke murid sebelum bayar, dan rincian potongan biaya layanan ke tentor.
-- SHOULD: Mengunci jam yang diminta selama menunggu respons tentor dan pembayaran, lalu melepasnya otomatis bila kedaluwarsa. [Asumsi]
+- MUST: Mengunci jam yang diminta selama menunggu respons tentor dan pembayaran, lalu melepasnya otomatis bila ditolak atau kedaluwarsa, sehingga dua murid tidak dapat memesan jam yang sama.
 - MUST NOT: Mencairkan dana sebelum murid menekan "Selesai" atau batas 24 jam berakhir, kecuali melalui keputusan penyelesaian komplain.
 
 ## Acceptance Criteria
@@ -40,14 +41,12 @@ Murid mengajukan sesi, dan setelah tentor menerima, murid membayar per sesi di m
 - [ ] Tentor melihat saldo "Ditahan" dan "Tersedia" secara terpisah, dan dapat menarik saldo "Tersedia" ke e-wallet atau rekening.
 - [ ] Pembayaran gagal/kedaluwarsa menampilkan status dan opsi bayar ulang.
 - [ ] Murid yang membatalkan dalam 15 menit setelah membayar melihat status refund penuh.
+- [ ] Layar pembatalan menampilkan besar refund (penuh, 50%, atau tidak ada) sesuai sisa waktu sebelum sesi, sebelum murid mengonfirmasi.
+- [ ] Penarikan saldo di bawah Rp20.000 tidak dapat diajukan, dan jumlah yang diterima tentor sama dengan jumlah yang ditarik.
+- [ ] Jam yang sedang menunggu respons tentor atau pembayaran tidak dapat dipilih murid lain.
 - [ ] Pengajuan jadwal ulang hanya tersedia sampai 24 jam sebelum sesi, dan pihak lain menerima notifikasi untuk menerima atau menolak.
 - [ ] Tombol "Pesan lagi" membuka pemesanan dengan kelas dan durasi yang sama sudah terisi.
 - [ ] Bila tentor membatalkan, murid menerima notifikasi dan status refund penuh.
-
-## Belum Ditentukan
-- Besaran persentase biaya layanan yang dipotong dari pendapatan tentor: [belum ditentukan]
-- Minimal penarikan saldo tentor: [belum ditentukan]
-- Aturan refund penuh bila murid batal 24 jam atau lebih sebelum sesi (tidak ada refund di bawah itu, kecuali masa batal 15 menit): sementara, [belum ditentukan secara pasti]
 
 ## Persona Terkait
 - [Persona 1: Murid](../persona/persona1.md)

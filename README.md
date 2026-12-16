@@ -72,10 +72,10 @@ Label cakupan: **Nasional**, **Pendekatan** (sekunder atau mengukur hal berdekat
 ## Tech Stack (Design Stack)
 - **Design & Prototyping:** Figma (high-fidelity + prototype interaktif)
 - **Research & Flow:** FigJam / Miro (user flow, user journey, information architecture)
-- **Usability Testing:** [Asumsi] Maze atau uji manual ke 5 pengguna (mahasiswa)
+- **Usability Testing:** uji manual prototype Figma ke 5 mahasiswa dari jurusan berbeda; tugas: mencari dan memesan tentor, serta onboarding tentor; target 80% peserta menyelesaikan tugas tanpa bantuan
 - **Design System:** Figma Variables + Components (warna, tipografi, spacing, komponen reusable)
 - **Platform target:** Mobile app (Android/iOS), ukuran frame 390 × 844
-- **Alasan platform mobile:** mayoritas mahasiswa mengakses lewat HP, dan fitur membutuhkan HP (scan QR, notifikasi, kamera untuk KTM/KHS). Data pendukung: [Akses internet](data/data.md#akses-internet) (data pendekatan, bukan kepemilikan smartphone mahasiswa).
+- **Alasan platform mobile:** mayoritas mahasiswa mengakses lewat HP, dan fitur membutuhkan HP (kamera untuk KTM/KHS dan foto dokumentasi kelas tatap muka, notifikasi, dan meeting kelas online). Data pendukung: [Akses internet](data/data.md#akses-internet) (data pendekatan, bukan kepemilikan smartphone mahasiswa).
 
 ## Hard Constraints
 - MUST menahan dana pembayaran (escrow) sampai murid mengonfirmasi kelas selesai, atau 24 jam setelah sesi berakhir bila tidak ada komplain.
@@ -84,6 +84,7 @@ Label cakupan: **Nasional**, **Pendekatan** (sekunder atau mengukur hal berdekat
 - MUST memverifikasi ulang status mahasiswa aktif tentor tiap awal semester.
 - MUST memungkinkan tentor menyensor/crop data pribadi (misalnya IPK keseluruhan) pada KHS yang diunggah.
 - MUST menjalankan chat dan kelas online (meeting) di dalam aplikasi.
+- MUST mewajibkan tentor mengunggah foto dokumentasi saat kelas tatap muka dimulai.
 - MUST menawarkan kelas tatap muka hanya jika murid dan tentor berada di kota kampus yang sama.
 - MUST hanya mengizinkan mahasiswa aktif semester 3 ke atas yang lulus mata kuliah terkait dengan nilai B+/A menjadi tentor untuk mata kuliah tersebut.
 - MUST menampilkan harga final sesi (tarif per jam sesuai durasi) sebelum murid membayar.
@@ -131,4 +132,4 @@ AmiGrow/
 
 ---
 
-*Item bertanda **[Asumsi]** adalah tambahan untuk melengkapi spesifikasi dan bukan bagian dari diskusi awal. Item bertanda `[belum ditentukan]` sengaja dikosongkan sampai diputuskan. Label cakupan data dijelaskan di bagian [Data Pendukung](#data-pendukung).*
+*Item bertanda `[belum ditentukan]` sengaja dikosongkan sampai diputuskan. Label cakupan data dijelaskan di bagian [Data Pendukung](#data-pendukung).*

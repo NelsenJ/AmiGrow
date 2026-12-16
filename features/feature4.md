@@ -13,7 +13,8 @@ Kelas dapat dilakukan online lewat meeting di dalam aplikasi atau tatap muka di 
 - MUST: Mode kelas tersedia sebagai filter pencarian: Online menampilkan semua tentor, Offline hanya menampilkan tentor di universitas atau kota kampus yang sama dengan murid.
 - MUST: Fitur Share Live Session agar pengguna bisa membagikan info sesi ke teman.
 - MUST: Kelas online mencatat otomatis waktu masuk dan keluar murid dan tentor di meeting sebagai bukti kehadiran untuk keperluan sengketa.
-- MUST: Bukti kehadiran kelas tatap muka untuk keperluan sengketa memakai [check-in QR/OTP di awal sesi / konfirmasi QR/OTP di akhir sesi / selfie tentor dan murid / gabungan] belum ditentukan.
+- MUST: Untuk kelas tatap muka, tentor wajib mengunggah foto dokumentasi berdua saat sesi dimulai lewat kamera aplikasi (bukan galeri), dengan waktu dan lokasi tercatat otomatis, sebagai bukti kehadiran untuk keperluan sengketa.
+- MUST: Foto dokumentasi hanya dapat dilihat murid dan tentor di detail pesanan, dan dibuka tim AmiGrow hanya saat ada komplain; foto dihapus otomatis 30 hari setelah sesi bila tidak ada sengketa.
 - SHOULD: Pengingat sebelum kelas dimulai.
 - MUST NOT: Merekomendasikan lokasi pertemuan yang tertutup/pribadi.
 - MUST NOT: Menampilkan opsi tatap muka untuk murid dan tentor yang berada di kota kampus berbeda.
@@ -27,10 +28,9 @@ Kelas dapat dilakukan online lewat meeting di dalam aplikasi atau tatap muka di 
 - [ ] Untuk kelas offline, daftar titik temu aman tampil dengan nama lokasi dan keterangan singkat.
 - [ ] Share Live Session dapat dikirim ke kontak dalam maksimal 2 langkah dari layar kelas.
 - [ ] Waktu masuk dan keluar meeting kelas online tersimpan dan dapat dipakai tim AmiGrow saat meninjau komplain.
-- [ ] Bukti kehadiran kelas tatap muka memberi umpan balik sukses/gagal yang jelas; jika gagal ada opsi coba lagi atau bantuan. (Metode: belum ditentukan.)
-
-## Belum Ditentukan
-- Metode bukti kehadiran kelas tatap muka: [check-in QR/OTP di awal sesi / konfirmasi QR/OTP di akhir sesi / selfie tentor dan murid / gabungan] belum ditentukan
+- [ ] Tentor dapat mengambil foto dokumentasi dari layar kelas tatap muka dengan kamera aplikasi; foto dari galeri tidak dapat dipilih.
+- [ ] Unggah foto memberi umpan balik sukses/gagal yang jelas; jika gagal ada opsi coba lagi.
+- [ ] Foto tampil di detail pesanan murid dan tentor, lalu terhapus 30 hari setelah sesi bila tidak ada sengketa.
 
 ## Persona Terkait
 - [Persona 1: Murid](../persona/persona1.md)

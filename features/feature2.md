@@ -14,6 +14,7 @@ Sistem verifikasi bertahap yang memastikan tentor adalah mahasiswa aktif dengan 
 - MUST: Hanya mahasiswa aktif semester 3 ke atas yang dapat menjadi tentor; alumni (sudah lulus) tidak dapat menjadi tentor.
 - MUST: Kelas baru dapat dibuat setelah tentor terverifikasi; tentor yang belum terverifikasi tidak tampil di pencarian.
 - MUST: Tentor memverifikasi ulang status mahasiswa aktif tiap awal semester dengan KTM atau bukti aktif kuliah terbaru; KHS terbaru diunggah bila ingin menambah kelas.
+- MUST: Verifikasi ulang dibuka untuk semua tentor tiap 1 Februari dan 1 September, dengan batas waktu 30 hari; pengingat dikirim pada hari ke-1, ke-14, dan ke-25.
 - MUST: Kelas tentor yang belum memperbarui verifikasi sampai batas waktu disembunyikan sementara dari pencarian.
 - MUST: Menyediakan fitur sensor/crop pada KHS untuk menyembunyikan IPK keseluruhan dan data pribadi lain sebelum diunggah.
 - SHOULD: Menampilkan progres verifikasi (misalnya 1 dari 3 selesai).
@@ -30,9 +31,6 @@ Sistem verifikasi bertahap yang memastikan tentor adalah mahasiswa aktif dengan 
 - [ ] Mata kuliah dengan nilai di bawah B+ tidak dapat dipilih sebagai kelas yang diajarkan.
 - [ ] Tentor menerima pengingat verifikasi ulang di awal semester, dan kelasnya tersembunyi bila batas waktu terlewat, dengan penjelasan cara mengaktifkannya kembali.
 - [ ] Penjelasan singkat "kenapa kami butuh data ini" muncul di setiap langkah unggah.
-
-## Belum Ditentukan
-- Batas waktu verifikasi ulang di awal semester: [belum ditentukan]
 
 ## Persona Terkait
 - [Persona 2: Tentor](../persona/persona2.md)

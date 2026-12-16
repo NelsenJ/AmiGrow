@@ -13,7 +13,7 @@ Satu akun memiliki mode Belajar dan Mengajar. Pendaftaran tentor dibuka dari mod
 - MUST: Menyimpan progres sehingga tentor bisa melanjutkan nanti.
 - MUST: Pada Langkah 3, nama kelas dipilih dari mata kuliah di KHS dengan nilai B+/A.
 - MUST: Pada Langkah 3, menampilkan rentang tarif rekomendasi berdasarkan durasi kelas; tentor tetap bebas menetapkan tarif per jam untuk tiap kelas.
-- MUST: Pada Langkah 3, tentor dapat menambahkan tag untuk tiap kelas dengan saran tag yang sudah ada (misalnya Dasar Pemrograman, Java, Python).
+- MUST: Pada Langkah 3, tentor menambahkan 1 sampai 5 tag untuk tiap kelas dengan saran tag yang sudah ada (misalnya Dasar Pemrograman, Java, Python).
 - MUST: Pada Langkah 3, tentor dapat mengunggah video micro-teaching 1 menit per kelas secara opsional.
 - MUST: Setelah onboarding, Dashboard Mengajar menampilkan prompt mengatur jadwal selama jadwal masih kosong.
 - SHOULD: Menampilkan pengingat halus untuk melengkapi langkah yang dilewati.
@@ -25,10 +25,10 @@ Satu akun memiliki mode Belajar dan Mengajar. Pendaftaran tentor dibuka dari mod
 - [ ] Langkah 3 tampil terkunci dengan penjelasan singkat selama tentor belum terverifikasi.
 - [ ] Langkah 3 hanya menawarkan mata kuliah dari KHS dengan nilai B+/A.
 - [ ] Saat mengisi tarif per kelas, tentor melihat rentang rekomendasi dan tetap bisa mengisi nilai di luar rentang.
-- [ ] Saat mengisi kelas, tentor dapat menambahkan tag dan melanjutkan tanpa tag bila belum ingin mengisinya. [Asumsi]
+- [ ] Kelas tidak dapat disimpan tanpa minimal 1 tag, dan tag dibatasi maksimal 5 per kelas.
 - [ ] Tentor dapat menyimpan kelas tanpa video micro-teaching.
 - [ ] Pengguna dapat berpindah antara mode Belajar dan Mengajar dari satu tombol.
-- [ ] Usability test: minimal 80% peserta uji menyelesaikan langkah pertama tanpa bantuan. [Asumsi target, bisa disesuaikan]
+- [ ] Usability test manual ke 5 mahasiswa: minimal 80% (4 dari 5) peserta menyelesaikan langkah pertama tanpa bantuan.
 
 ## Belum Ditentukan
 - Nilai rentang tarif rekomendasi untuk tiap durasi: [belum ditentukan]
