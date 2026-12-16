@@ -13,12 +13,12 @@
 ## Pain Point, Kebutuhan, dan Bukti Data
 | Pain point | Kebutuhan | Bukti data |
 |---|---|---|
-| Uang saku terbatas, butuh penghasilan tambahan (terutama anak kos atau yang jauh dari orang tua) | Sumber penghasilan tambahan dengan tarif yang ditentukan sendiri | [Jumlah mahasiswa](../data/data.md#jumlah-mahasiswa): Nasional, ukuran pasar<br>[Mahasiswa kuliah sambil bekerja](../data/data.md#mahasiswa-kuliah-sambil-bekerja), [Pengeluaran mahasiswa](../data/data.md#pengeluaran-mahasiswa): Lokal (DIY)<br>Data Nasional: [belum ditemukan] |
+| Uang saku terbatas, butuh penghasilan tambahan (terutama anak kos atau yang jauh dari orang tua) | Sumber penghasilan tambahan dengan tarif yang ditentukan sendiri | [Jumlah mahasiswa](../data/data.md#jumlah-mahasiswa): Nasional, ukuran pasar<br>[Mahasiswa kuliah sambil bekerja](../data/data.md#mahasiswa-kuliah-sambil-bekerja), [Pengeluaran mahasiswa](../data/data.md#pengeluaran-mahasiswa): Lokal (DIY) |
 | Pekerjaan paruh waktu umum kaku dan bentrok dengan jadwal kuliah | Jadwal mengajar yang fleksibel dan diatur sendiri | [Mahasiswa kuliah sambil bekerja](../data/data.md#mahasiswa-kuliah-sambil-bekerja), [Mahasiswa pekerja dan les privat](../data/data.md#mahasiswa-pekerja-dan-les-privat): Lokal, kualitatif |
-| Mengajar teman secara informal tidak terstruktur: sulit cari murid, tarif tidak jelas, pembayaran tidak aman | Wadah untuk menemukan murid, tarif yang jelas, dan pembayaran yang terjamin | [Mahasiswa kuliah sambil bekerja](../data/data.md#mahasiswa-kuliah-sambil-bekerja): Lokal, 9,30% mahasiswa yang bekerja mengajar kursus<br>[Mahasiswa pekerja dan les privat](../data/data.md#mahasiswa-pekerja-dan-les-privat): Contoh pasar, honor tutor<br>Sulit cari murid, tarif tidak jelas, pembayaran tidak aman: [belum ditemukan] |
+| Mengajar teman secara informal tidak terstruktur: sulit cari murid, tarif tidak jelas, pembayaran tidak aman | Wadah untuk menemukan murid, tarif yang jelas, dan pembayaran yang terjamin | [Mahasiswa kuliah sambil bekerja](../data/data.md#mahasiswa-kuliah-sambil-bekerja): Lokal, 9,30% mahasiswa yang bekerja mengajar kursus<br>[Mahasiswa pekerja dan les privat](../data/data.md#mahasiswa-pekerja-dan-les-privat): Contoh pasar, honor tutor<br>Sulit cari murid, tarif tidak jelas, pembayaran tidak aman: [data dari survei] |
 
 ## Kekhawatiran
-Kekhawatiran bukan pain point awal, melainkan alasan tentor ragu bergabung di AmiGrow. Data pendukung: [belum ditemukan]
+Kekhawatiran bukan pain point awal, melainkan alasan tentor ragu bergabung di AmiGrow.
 
 | Kekhawatiran | Fitur penjawab |
 |---|---|

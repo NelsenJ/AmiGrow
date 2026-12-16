@@ -31,7 +31,7 @@ Satu akun memiliki mode Belajar dan Mengajar. Pendaftaran tentor dibuka dari mod
 - [ ] Usability test manual ke 5 mahasiswa: minimal 80% (4 dari 5) peserta menyelesaikan langkah pertama tanpa bantuan.
 
 ## Belum Ditentukan
-- Nilai rentang tarif rekomendasi untuk tiap durasi: [belum ditentukan]
+- Nilai rentang tarif rekomendasi untuk tiap durasi: [data dari survei]
 
 ## Persona Terkait
 - [Persona 2: Tentor](../persona/persona2.md)

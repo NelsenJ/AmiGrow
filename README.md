@@ -71,10 +71,10 @@ Label cakupan: **Nasional**, **Pendekatan** (sekunder atau mengukur hal berdekat
 
 ## Tech Stack (Design Stack)
 - **Design & Prototyping:** Figma (high-fidelity + prototype interaktif)
-- **Research & Flow:** FigJam / Miro (user flow, user journey, information architecture)
+- **Research & Flow:** Figma / FigJam (user flow, user journey, information architecture)
 - **Usability Testing:** uji manual prototype Figma ke 5 mahasiswa dari jurusan berbeda; tugas: mencari dan memesan tentor, serta onboarding tentor; target 80% peserta menyelesaikan tugas tanpa bantuan
 - **Design System:** Figma Variables + Components (warna, tipografi, spacing, komponen reusable)
-- **Platform target:** Mobile app (Android/iOS), ukuran frame 390 × 844
+- **Platform target:** Mobile app (Android/iOS), desain dibuat di Figma dengan frame iPhone 16 (393 × 852)
 - **Alasan platform mobile:** mayoritas mahasiswa mengakses lewat HP, dan fitur membutuhkan HP (kamera untuk KTM/KHS dan foto dokumentasi kelas tatap muka, notifikasi, dan meeting kelas online). Data pendukung: [Akses internet](data/data.md#akses-internet) (data pendekatan, bukan kepemilikan smartphone mahasiswa).
 
 ## Hard Constraints
@@ -132,4 +132,4 @@ AmiGrow/
 
 ---
 
-*Item bertanda `[belum ditentukan]` sengaja dikosongkan sampai diputuskan. Label cakupan data dijelaskan di bagian [Data Pendukung](#data-pendukung).*
+*Item bertanda `[data dari survei]` akan diisi dari hasil survei AmiGrow. Label cakupan data dijelaskan di bagian [Data Pendukung](#data-pendukung).*

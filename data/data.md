@@ -22,8 +22,6 @@ Rincian data yang dipakai per topik, dengan sumber dan batasan tiap data.
 
 **Batas:** Setiap studi hanya mencakup satu kampus dengan sampel kecil.
 
-Data Nasional: [belum ditemukan]
-
 **Catatan:** Ketiga studi bersifat lokal, jadi angkanya tidak dipakai. Yang dipakai adalah fenomenanya (kualitatif): kesulitan memahami mata kuliah tertentu terjadi di berbagai bidang dan kampus, tidak hanya di satu tempat.
 
 ---
@@ -120,7 +118,7 @@ Data Nasional: [belum ditemukan]
 
 **Batas:** Sampel kecil (10 mahasiswa). Honor bukan harga ke murid. Studi IAIN Sorong tidak menemukan beda IPK signifikan antara mahasiswa bekerja dan tidak bekerja.
 
-Sulit cari murid, tarif tidak jelas, pembayaran tidak aman: [belum ditemukan]
+Sulit cari murid, tarif tidak jelas, pembayaran tidak aman: [data dari survei]
 
 **Catatan:** Studi Medan dipakai untuk fenomenanya (bentrok jadwal, waktu belajar terbatas, kelelahan), bukan angkanya, karena hanya melibatkan 10 mahasiswa. Honor Bandung adalah contoh dari satu platform, bukan rata-rata.
 
@@ -138,8 +136,6 @@ Sulit cari murid, tarif tidak jelas, pembayaran tidak aman: [belum ditemukan]
 **Ringkasan:** Sebanyak 77,63% penduduk Indonesia telah mengakses internet (BPS 2025), dan 84,31% pengguna internet memakai smartphone (APJII 2026).
 
 **Batas:** Data pendekatan: keduanya bukan data mahasiswa (BPS mencakup penduduk secara umum, APJII seluruh pengguna internet).
-
-Kepemilikan smartphone mahasiswa: [belum ditemukan]
 
 **Catatan:** Data nasional, dipakai karena mewakili seluruh Indonesia. Keduanya mengukur penduduk atau pengguna internet secara umum, sehingga dipakai sebagai pendekatan.
 
@@ -160,8 +156,6 @@ Kepemilikan smartphone mahasiswa: [belum ditemukan]
 **Ringkasan:** Platform les privat komersial (EduPoint, Ruangguru Privat, Edufio) melayani banyak jenjang dengan jaringan pengajar besar; inisiatif sejenis di kampus (UNITE, BM AI Tutor) berskala satu kampus.
 
 **Batas:** Riset awal dari beberapa halaman, belum mencakup seluruh fitur tiap platform.
-
-Verifikasi nilai per mata kuliah dan pencocokan mata kuliah kampus pada platform komersial: [belum ditemukan]
 
 **Catatan:** Dipakai untuk memetakan pembeda AmiGrow terhadap yang sudah ada, bukan sebagai ukuran pasar.
 
@@ -185,7 +179,5 @@ Verifikasi nilai per mata kuliah dan pencocokan mata kuliah kampus pada platform
 **Ringkasan:** Pada 2025, 289.670 mahasiswa putus kuliah (naik 2,62% dari 2024), sebagian besar dari PTS. DO dapat terjadi dari dua arah: evaluasi tahap awal di semester awal (contoh: UI setelah semester 2, UGM setelah semester 4) dan batas masa studi paling lama 8 tahun. Penyebabnya campuran akademik (IPK dan SKS tidak memenuhi syarat, kepuasan akademik rendah) dan nonakademik (ekonomi, motivasi, bekerja).
 
 **Batas:** Data nasional tidak memisahkan alasan putus kuliah (akademik, ekonomi, atau mengundurkan diri) dan mencakup semua jenjang. Aturan evaluasi berbeda tiap kampus; UI dan UGM hanya contoh PTN. Studi penyebab bersifat lokal dengan sampel kecil.
-
-Persentase putus kuliah terhadap mahasiswa terdaftar: [belum ditemukan]
 
 **Catatan:** Dipakai untuk menunjukkan dampak kesulitan akademik: mahasiswa yang tertinggal SKS atau IPK di semester awal berisiko dikeluarkan lewat evaluasi tahap awal, dan banyak yang akhirnya putus kuliah mendekati batas masa studi. Data nasional dipakai untuk besaran masalah; aturan UI dan UGM dipakai sebagai contoh mekanisme evaluasi di PTN.

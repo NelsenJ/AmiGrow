@@ -123,4 +123,4 @@ Pengantar: "Sekarang, coba bayangkan sebentar, yaa! Ada aplikasi yang mempertemu
 | Q16 | Kalau memakai aplikasi seperti ini, apa yang paling membuatmu ragu? (bisa pilih lebih dari satu) | Takut bayar di muka ke orang yang belum kukenal; ragu apakah kakak tingkatnya benar-benar paham materinya; khawatir kakak tingkatnya tidak datang atau tidak jadi mengajar; khawatir soal keamanan saat bertemu tatap muka; khawatir data pribadiku disalahgunakan; tidak ada yang kuragukan; yang lain | Ya | Kekhawatiran Murid |
 | Q17 | Ada hal lain yang ingin kamu sampaikan untuk AmiGrow? (Opsional) | Teks panjang | Tidak | Masukan terbuka |
 
-Hasil yang lolos masuk ke [data](data.md) dengan label "Survei sendiri (sampel terbatas)". Jawaban Q3 menjadi bahan saran tag awal, dan Q6 serta Q13 menjadi masukan rentang tarif rekomendasi Feature 6 yang masih `[belum ditentukan]`.
+Hasil yang lolos masuk ke [data](data.md) dengan label "Survei sendiri (sampel terbatas)". Jawaban Q3 menjadi bahan saran tag awal, dan Q6 serta Q13 menjadi masukan rentang tarif rekomendasi Feature 6 yang masih `[data dari survei]`.

@@ -13,12 +13,12 @@
 ## Pain Point, Kebutuhan, dan Bukti Data
 | Pain point | Kebutuhan | Bukti data |
 |---|---|---|
-| Sulit memahami materi mata kuliah tertentu | Bantuan belajar yang spesifik per mata kuliah dari mahasiswa yang sudah lulus mata kuliah itu | [Kesulitan akademik](../data/data.md#kesulitan-akademik): Lokal, kualitatif<br>[Mahasiswa putus kuliah](../data/data.md#mahasiswa-putus-kuliah): Nasional, dampak kesulitan akademik<br>Data Nasional: [belum ditemukan] |
-| Bimbel dan les privat mahal serta tidak sesuai kurikulum kampus | Tentor sesama mahasiswa dengan tarif terjangkau yang pernah mengambil mata kuliah serupa | [Tarif les](../data/data.md#tarif-les): Contoh pasar<br>Bukti ketidaksesuaian kurikulum kampus: [belum ditemukan] |
-| Tentor sekampus untuk mata kuliah tertentu sulit ditemukan | Menemukan tentor dari kampus lain untuk mata kuliah yang setara | [Akses internet](../data/data.md#akses-internet): Nasional, akses internet<br>Akses tentor: [belum ditemukan] |
+| Sulit memahami materi mata kuliah tertentu | Bantuan belajar yang spesifik per mata kuliah dari mahasiswa yang sudah lulus mata kuliah itu | [Kesulitan akademik](../data/data.md#kesulitan-akademik): Lokal, kualitatif<br>[Mahasiswa putus kuliah](../data/data.md#mahasiswa-putus-kuliah): Nasional, dampak kesulitan akademik |
+| Bimbel dan les privat mahal serta tidak sesuai kurikulum kampus | Tentor sesama mahasiswa dengan tarif terjangkau yang pernah mengambil mata kuliah serupa | [Tarif les](../data/data.md#tarif-les): Contoh pasar<br>Bukti ketidaksesuaian kurikulum kampus: [data dari survei] |
+| Tentor sekampus untuk mata kuliah tertentu sulit ditemukan | Menemukan tentor dari kampus lain untuk mata kuliah yang setara | [Akses internet](../data/data.md#akses-internet): Nasional, akses internet<br>Akses tentor: [data dari survei] |
 
 ## Kekhawatiran
-Kekhawatiran bukan pain point awal, melainkan alasan murid ragu memakai AmiGrow. Data pendukung: [belum ditemukan]. Tidak ada sesi perkenalan atau trial, sehingga sinyal kepercayaan bertumpu pada escrow, lencana, dan ulasan.
+Kekhawatiran bukan pain point awal, melainkan alasan murid ragu memakai AmiGrow. Data pendukung: [data dari survei]. Tidak ada sesi perkenalan atau trial, sehingga sinyal kepercayaan bertumpu pada escrow, lencana, dan ulasan.
 
 | Kekhawatiran | Fitur penjawab |
 |---|---|
