@@ -1,13 +1,13 @@
 # Survei
 
-[Kembali ke README](../README.md#data-pendukung)
+[Kembali ke README](../../README.md#data-pendukung)
 
-Pertanyaan singkat untuk mengisi bukti yang tidak ada di data publik. Disalin dari Google Form "Survei AmiGrow" (11 bagian). Status: belum disebar.
+Pertanyaan singkat untuk mengisi bukti yang tidak ada di data publik. Disalin dari Google Form "Survei AmiGrow" (11 bagian). Status: sudah ditutup, 57 responden (16 sampai 18 Des 2026). Hasil ada di [Survei AmiGrow](data.md#survei-amigrow).
 
 ## Pelaksanaan
 - Responden: mahasiswa D3, S1, S2 dari berbagai kota atau provinsi, sebisanya; minimal 50, target sekitar 100.
 - Kanal sebar: grup WhatsApp/Line angkatan dan UKM, serta teman di kampus lain.
-- Tenggat: survei ditutup Sen, 21 Des 2026; data untuk tarif rekomendasi dan bukti persona dipotong Sab, 19 Des 2026, dan respons setelahnya hanya menambah jumlah responden di versi akhir.
+- Ini survei pertama; datanya tetap 57 respons dan tidak bertambah lagi.
 - MUST NOT meminta nama atau kontak responden.
 - Hasil MUST ditulis dengan jumlah responden dan tanggal survei, dan MUST NOT ditulis sebagai data nasional.
 - Skala 1 sampai 5 diberi label di kedua ujung, dengan angka 5 selalu sisi positif.
@@ -123,4 +123,4 @@ Pengantar: "Sekarang, coba bayangkan sebentar, yaa! Ada aplikasi yang mempertemu
 | Q16 | Kalau memakai aplikasi seperti ini, apa yang paling membuatmu ragu? (bisa pilih lebih dari satu) | Takut bayar di muka ke orang yang belum kukenal; ragu apakah kakak tingkatnya benar-benar paham materinya; khawatir kakak tingkatnya tidak datang atau tidak jadi mengajar; khawatir soal keamanan saat bertemu tatap muka; khawatir data pribadiku disalahgunakan; tidak ada yang kuragukan; yang lain | Ya | Kekhawatiran Murid |
 | Q17 | Ada hal lain yang ingin kamu sampaikan untuk AmiGrow? (Opsional) | Teks panjang | Tidak | Masukan terbuka |
 
-Hasil yang lolos masuk ke [data](data.md) dengan label "Survei sendiri (sampel terbatas)". Jawaban Q3 menjadi bahan saran tag awal, dan Q6 serta Q13 menjadi masukan rentang tarif rekomendasi Feature 6 yang masih `[data dari survei]`.
+Hasil ada di [data](data.md#survei-amigrow) dengan label "Survei sendiri". Jawaban Q3 menjadi bahan saran tag awal, dan Q6 serta Q13 menjadi masukan rentang tarif rekomendasi Feature 6.

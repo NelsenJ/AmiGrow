@@ -1,6 +1,6 @@
 # Data: Rincian
 
-[Kembali ke README](../README.md#data-pendukung)
+[Kembali ke README](../../README.md#data-pendukung)
 
 Rincian data yang dipakai per topik, dengan sumber dan batasan tiap data.
 
@@ -118,7 +118,7 @@ Rincian data yang dipakai per topik, dengan sumber dan batasan tiap data.
 
 **Batas:** Sampel kecil (10 mahasiswa). Honor bukan harga ke murid. Studi IAIN Sorong tidak menemukan beda IPK signifikan antara mahasiswa bekerja dan tidak bekerja.
 
-Sulit cari murid, tarif tidak jelas, pembayaran tidak aman: [data dari survei]
+Sulit cari murid, tarif tidak jelas, pembayaran tidak aman: lihat [Survei AmiGrow](#survei-amigrow).
 
 **Catatan:** Studi Medan dipakai untuk fenomenanya (bentrok jadwal, waktu belajar terbatas, kelelahan), bukan angkanya, karena hanya melibatkan 10 mahasiswa. Honor Bandung adalah contoh dari satu platform, bukan rata-rata.
 
@@ -157,7 +157,7 @@ Sulit cari murid, tarif tidak jelas, pembayaran tidak aman: [data dari survei]
 
 **Batas:** Riset awal dari beberapa halaman, belum mencakup seluruh fitur tiap platform.
 
-**Catatan:** Dipakai untuk memetakan pembeda AmiGrow terhadap yang sudah ada, bukan sebagai ukuran pasar.
+**Catatan:** Dipakai untuk memetakan pembeda AmiGrow terhadap yang sudah ada.
 
 ---
 
@@ -181,3 +181,55 @@ Sulit cari murid, tarif tidak jelas, pembayaran tidak aman: [data dari survei]
 **Batas:** Data nasional tidak memisahkan alasan putus kuliah (akademik, ekonomi, atau mengundurkan diri) dan mencakup semua jenjang. Aturan evaluasi berbeda tiap kampus; UI dan UGM hanya contoh PTN. Studi penyebab bersifat lokal dengan sampel kecil.
 
 **Catatan:** Dipakai untuk menunjukkan dampak kesulitan akademik: mahasiswa yang tertinggal SKS atau IPK di semester awal berisiko dikeluarkan lewat evaluasi tahap awal, dan banyak yang akhirnya putus kuliah mendekati batas masa studi. Data nasional dipakai untuk besaran masalah; aturan UI dan UGM dipakai sebagai contoh mekanisme evaluasi di PTN.
+
+---
+
+<a id="survei-amigrow"></a>
+
+## D10. Survei AmiGrow
+
+Survei sendiri lewat Google Form, 57 responden mahasiswa, 16 sampai 18 Des 2026. Persentase dihitung dari 57 responden kecuali disebut lain.
+
+**Profil responden**
+
+| Data | Angka |
+|---|---|
+| Jenjang | S1 46 orang (80,7%); D3/D4 11 orang (19,3%); tidak ada responden S2 |
+| Semester | Semester 1 atau 2: 47 orang (82,5%); semester 3 ke atas: 10 orang (17,5%) |
+| Provinsi | Sumatera Selatan 41 orang (71,9%); 16 lainnya dari 6 provinsi |
+
+**Sisi murid**
+
+| Data | Angka |
+|---|---|
+| Punya minimal 1 mata kuliah yang sulit dipahami semester ini | 49 orang (86,0%) |
+| Sulit menemukan kakak tingkat yang bisa membantu (nilai 1 atau 2 dari 5) | 29 orang (50,9%) |
+| Pilihan teman belajar | Teman sekelas 25 (43,9%); kakak tingkat 14 (24,6%); tutor les atau bimbel 11 (19,3%); asdos 4 (7,0%); dosen 3 (5,3%) |
+| Belum pernah membayar les atau tutor | 49 orang (86,0%) |
+| Kesesuaian materi les dengan mata kuliah kampus (8 orang yang pernah les) | Nilai 4 atau 5: 4 orang; nilai 3: 1 orang; nilai 1 atau 2: 3 orang |
+| Harga wajar per jam (40 orang yang memilih rentang; 17 lainnya tidak yakin) | Kurang dari Rp25.000: 8 (20,0%); Rp25.000 - Rp49.000: 19 (47,5%); Rp50.000 - Rp74.000: 11 (27,5%); Rp75.000 - Rp99.000: 2 (5,0%); Rp100.000 atau lebih: 0 |
+| Mata kuliah tersulit yang paling sering disebut | Dasar Pemrograman (8), Matematika Diskrit (6), Kalkulus (4) |
+
+**Sisi tentor**
+
+| Data | Angka |
+|---|---|
+| Pernah mengajar atau mau mengajar teman atau adik tingkat | Pernah 19 (33,3%); belum tapi mau 22 (38,6%); tidak berminat 16 (28,1%) |
+| Selalu mengajar gratis (19 orang yang pernah mengajar) | 13 orang (68,4%) |
+| Kesulitan saat mengajar (19 orang, boleh lebih dari satu) | Tarif tidak jelas 6; jadwal sulit diatur 6; sulit cari murid 3; pembayaran tidak pasti 1; tidak ada kesulitan 7 |
+| Bekerja selain kuliah | 17 orang (29,8%); 3 di antaranya pernah bentrok dengan jadwal kuliah |
+| Tarif minimal per jam (31 orang yang memilih rentang; 10 lainnya tidak yakin) | Kurang dari Rp25.000: 1 (3,2%); Rp25.000 - Rp49.000: 17 (54,8%); Rp50.000 - Rp74.000: 7 (22,6%); Rp75.000 - Rp99.000: 2 (6,5%); Rp100.000 atau lebih: 4 (12,9%) |
+
+**Pendapat tentang AmiGrow**
+
+| Data | Angka |
+|---|---|
+| Kemungkinan mencoba (skala 1 sampai 5) | Nilai 4 atau 5: 31 orang (54,4%); nilai 3: 16 (28,1%); nilai 1 atau 2: 10 (17,5%) |
+| Tatap muka dengan kakak tingkat dari kampus lain di kota yang sama | Di tempat yang disepakati, misalnya kafe: 33 (57,9%); lebih suka online: 16 (28,1%); hanya di kampus sendiri: 4 (7,0%); di salah satu kampus: 3 (5,3%); lainnya: 1 (1,8%) |
+| Hal yang membuat ragu (boleh lebih dari satu) | Kemampuan kakak tingkat 36 (63,2%); bayar di muka 24 (42,1%); data pribadi 23 (40,4%); kakak tingkat tidak datang 22 (38,6%); keamanan tatap muka 20 (35,1%) |
+
+**Ringkasan:** Kesulitan memahami mata kuliah dan sulitnya menemukan kakak tingkat muncul jelas di survei. Rentang harga yang paling banyak dipilih murid dan tentor sama, yaitu Rp25.000 - Rp49.000 per jam. Sebagian besar responden belum pernah membayar les, dan keraguan terbesar adalah kemampuan kakak tingkat.
+
+**Batas:** Sampel kecil, sebagian besar semester 1 atau 2 dan dari Sumatera Selatan, sehingga tidak mewakili seluruh mahasiswa Indonesia. Minat mencoba adalah jawaban hipotetis, bukan prediksi pemakaian. Data kesesuaian les hanya dari 8 orang dan tidak cukup untuk membuktikan les tidak sesuai kurikulum kampus.
+
+**Catatan:** Survei pertama AmiGrow dan sudah ditutup. Daftar pertanyaan ada di [survei.md](survei.md).
