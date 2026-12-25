@@ -48,7 +48,7 @@ Murid menemukan tentor lewat nama kelas dan tag; jurusan tentor dapat dipakai se
 | Filter mode kelas | Tentor yang muncul | Tempat |
 |---|---|---|
 | Online | Semua tentor, dari kampus mana pun | Tidak ada (kelas lewat meeting di dalam aplikasi) |
-| Offline | Hanya tentor di universitas yang sama atau kota kampus yang sama dengan murid | Hanya di kampus tentor atau kampus murid; dipilih saat memesan. Kelas kelompok terbuka selalu di kampus tentor |
+| Tatap muka | Hanya tentor di universitas yang sama atau kota kampus yang sama dengan murid | Hanya di kampus tentor atau kampus murid; dipilih saat memesan. Kelas kelompok terbuka selalu di kampus tentor |
 
 Murid yang satu universitas atau satu kota dengan tentor tetap bebas memilih online.
 
@@ -57,8 +57,8 @@ Persona dibagi dua berdasarkan peran: murid dan tentor. Satu akun memiliki dua m
 
 | Persona | Kriteria pembeda | Pain point utama | Mode kelas |
 |---|---|---|---|
-| [Persona 1: Murid](docs/persona/persona1.md) | Mahasiswa D3, S1, atau S2 yang butuh bantuan belajar mata kuliah tertentu | Sulit memahami materi tertentu; les privat di platform yang ada terlalu mahal; tentor sekampus untuk mata kuliah tertentu sulit ditemukan | Online; offline bila tentor satu universitas atau kota |
-| [Persona 2: Tentor](docs/persona/persona2.md) | Mahasiswa aktif yang lulus mata kuliah dengan nilai B+/A, mulai semester 2, setelah nilai mata kuliahnya keluar | Uang saku terbatas; pekerjaan paruh waktu kaku dan bentrok dengan kuliah; mengajar informal tidak terstruktur | Online; offline bila satu universitas atau kota dengan murid |
+| [Persona 1: Murid](docs/persona/persona1.md) | Mahasiswa D3, S1, atau S2 yang butuh bantuan belajar mata kuliah tertentu | Sulit memahami materi tertentu; les privat di platform yang ada terlalu mahal; tentor sekampus untuk mata kuliah tertentu sulit ditemukan | Online; tatap muka bila tentor satu universitas atau kota |
+| [Persona 2: Tentor](docs/persona/persona2.md) | Mahasiswa aktif yang lulus mata kuliah dengan nilai B+/A, mulai semester 2, setelah nilai mata kuliahnya keluar | Uang saku terbatas; pekerjaan paruh waktu kaku dan bentrok dengan kuliah; mengajar informal tidak terstruktur | Online; tatap muka bila satu universitas atau kota dengan murid |
 
 ## Mata Kuliah dan Tag
 AmiGrow tidak memakai daftar kategori mata kuliah yang tetap. Nama kelas diambil dari mata kuliah di KHS tentor yang lulus dengan nilai B+/A, sehingga nama kelas dapat berbeda antar kampus (misalnya "Algoritma dan Pemrograman" dan "Dasar Pemrograman").
@@ -133,7 +133,9 @@ AmiGrow/
 │   ├── persona/
 │   │   ├── persona1.md
 │   │   ├── persona2.md
-│   │   └── persona-flow.md
+│   │   ├── persona-flow.md
+│   │   ├── halaman-murid.md
+│   │   └── halaman-tentor.md
 │   └── data/
 │       ├── data.md (data yang dipakai, per topik D1 sampai D10)
 │       └── survei.md (pertanyaan survei sendiri)
@@ -149,6 +151,8 @@ AmiGrow/
 | [docs/persona/persona1.md](docs/persona/persona1.md) | Persona 1: Murid |
 | [docs/persona/persona2.md](docs/persona/persona2.md) | Persona 2: Tentor |
 | [docs/persona/persona-flow.md](docs/persona/persona-flow.md) | Core user flows dan daftar layar per persona |
+| [docs/persona/halaman-murid.md](docs/persona/halaman-murid.md) | Isi 42 layar murid dan layar umum |
+| [docs/persona/halaman-tentor.md](docs/persona/halaman-tentor.md) | Isi 32 layar tentor |
 
 **Fitur**
 

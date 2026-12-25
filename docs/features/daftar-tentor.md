@@ -7,6 +7,9 @@ Satu akun memiliki mode Belajar dan Mengajar. Pendaftaran tentor dibuka dari mod
 
 ## Capabilities
 - MUST: Satu akun memiliki dua mode, Belajar (murid) dan Mengajar (tentor), dengan tombol ganti mode; tentor dapat berpindah ke mode Belajar untuk mencari dan memesan kelas.
+- MUST: Pengguna semester 1 melihat syaratnya saat menekan "Mulai mengajar", sebelum mengunggah dokumen.
+- MUST: Tombol ganti mode tampil di Beranda kedua mode bagi pengguna yang sudah menjadi tentor, dan notifikasi permintaan membuka mode Mengajar secara otomatis.
+- MUST: Dashboard Mengajar menampilkan satu kartu utama untuk hal yang paling mendesak, saldo, dan kelas berikutnya.
 - MUST: Alur pendaftaran tentor 3 langkah dengan indikator progres: Langkah 1 foto dan bio, Langkah 2 verifikasi (lihat [Feature 2](verifikasi-tentor.md)), Langkah 3 kelas, tag & tarif.
 - MUST: Data universitas, jurusan, semester, dan jenjang diambil dari profil akun dan tidak diminta ulang.
 - MUST: Opsi "Lewati Dulu" pada Langkah 2; Langkah 3 terkunci sampai dokumen diunggah, lalu dapat diisi sebagai draf selama pemeriksaan (lihat [Feature 2](verifikasi-tentor.md)).

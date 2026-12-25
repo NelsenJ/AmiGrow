@@ -7,7 +7,7 @@
 |---|---|
 | Peran | Tentor |
 | Kriteria pembeda | Mahasiswa aktif (mulai semester 2, setelah nilai mata kuliahnya keluar) yang lulus mata kuliah yang diajarkan dengan nilai B+/A |
-| Mode kelas | Online; offline bila satu universitas atau kota kampus dengan murid |
+| Mode kelas | Online; tatap muka bila satu universitas atau kota kampus dengan murid |
 | Konteks | Umumnya anak kos atau jauh dari orang tua, uang saku terbatas |
 
 ## Pain Point, Kebutuhan, dan Bukti Data

@@ -7,7 +7,7 @@
 |---|---|
 | Peran | Murid |
 | Kriteria pembeda | Mahasiswa D3, S1, atau S2 yang butuh bantuan belajar mata kuliah tertentu |
-| Mode kelas | Online; offline bila tentor satu universitas atau kota kampus (dipilih lewat filter) |
+| Mode kelas | Online; tatap muka bila tentor satu universitas atau kota kampus (dipilih lewat filter) |
 | Konteks | Umumnya semester awal, budget terbatas, sering mendesak menjelang UTS/UAS; tentor sekampus untuk mata kuliah tertentu bisa sulit ditemukan, sehingga mencari tentor dari kampus lain |
 
 ## Pain Point, Kebutuhan, dan Bukti Data
