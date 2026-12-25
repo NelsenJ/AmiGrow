@@ -161,7 +161,7 @@ const { splash, sambungan } = (() => {
       const usai = () => { if (o.tutup) return; o.tutup = 1; diam(0); const N = tujuan(); if (T) T.g.svg.style.visibility = ''; if (N) { N.g.svg.style.visibility = ''; const nm = o.nm || N.g.nm; if (g.jn[0] == 'alami') { g.jn[0] = 'tutup'; g.jn[1] = 'buka'; } N.g.salin(g); if (!q) N.g.pose(nm); else { q.Gr.nm = 'sapa'; N.g.nm = 'sapa'; } } e.remove(); if (q && App.cur?.pmb == q) { q.par.splash = 0; q.kam = null; q.set(q.p); q.e.classList.remove('tunggu', 'henti'); q.tiba(0); } };
       if (calm.matches || !T) { if (T) return usai(); return setTimeout(usai, 900); }
       diam(1); if (q) q.e.classList.add('henti'); const telinga = ['tdk', 'tdn', 'sel1', 'sel2'].map(k => g.e[k][0]); telinga.forEach(x => x.setAttribute('opacity', 0));
-      const btg = BTG.map(b => { const n = bikin('btg', `<svg viewBox="-50 -50 100 100"><path d="${b[7] ? 'M0,-42L12,-15 41,-12 19,8 26,37 0,22 -26,37 -19,8 -41,-12 -12,-15Z' : 'M0,-44Q7,-7 44,0Q7,7 0,44Q-7,7 -44,0Q-7,-7 0,-44Z'}"/></svg>`); n.style.cssText = `width:${b[4]}px;height:${b[4]}px;margin:${-b[4] / 2}px;opacity:0`; e.append(n); return n; });
+      const btg = BTG.map(b => { const n = bikin('spbt', `<svg viewBox="-50 -50 100 100"><path d="${b[7] ? 'M0,-42L12,-15 41,-12 19,8 26,37 0,22 -26,37 -19,8 -41,-12 -12,-15Z' : 'M0,-44Q7,-7 44,0Q7,7 0,44Q-7,7 -44,0Q-7,-7 0,-44Z'}"/></svg>`); n.style.cssText = `width:${b[4]}px;height:${b[4]}px;margin:${-b[4] / 2}px;opacity:0`; e.append(n); return n; });
       const hrf = Object.keys(HURUF).map(h => lg.L[h].style);
       const maju = t => {
         if (t > MZ - 60 && !o.t2) { o.t2 = 1; if (q) { q.kam = null; q.set(q.p); } T = tujuan() || T; T.g.svg.style.visibility = 'hidden'; }

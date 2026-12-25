@@ -170,7 +170,8 @@ const Dunia = {
   waktu(t) { const h = D_(t).getUTCHours(), w = h < 5 || h >= 18 ? 'malam' : h < 11 ? 'pagi' : h < 16 ? 'siang' : 'sore'; if (this.w == w) return; this.el.classList.remove('w-' + this.w); this.el.classList.add('w-' + w); this.w = w; this.warna(); },
   warna() { App.sbWarna(this.p == 'rak' || (this.p == 'kampus' && this.w == 'malam' && this.v != 'o')); },
   ruang(v) { this.v = v; this.el.dataset.v = v; this.warna(); },
-  meja(v) { this.el.dataset.meja = v ? 1 : 0; },
+  /* jam dinding turun sampai tepat di bawah tombol kanan atas, di HP pendek maupun tinggi */
+  meja(v) { this.el.dataset.meja = v ? 1 : 0; if (v) this.el.style.setProperty('--jy', Math.max(10, App.sa + 419 - App.th(392)) + 'px'); },
   orang(id) { this.ot = id; $$('.tt,.tl', this.dx).forEach(i => { const s = TENTOR[id] ? `img/ta-${id}.webp` : POTRET[id] ? 'data:image/svg+xml,' + encodeURIComponent(potret(POTRET[id]).replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ')) : ''; if (s) { if (i.getAttribute('src') != s) i.src = s; } }); },
   gbrPapan(r, g) { const e = $('.papan', r); if (!e) return; const k = PAPAN[g] != null ? g : ''; if (e.dataset.k == k) return; const L = e.innerHTML; e.dataset.k = k; e.innerHTML = PAPAN[k]; if (L) $$('.kp', e).forEach((x, i) => App.an(x, [{ strokeDashoffset: 1, strokeOpacity: 0 }, { strokeOpacity: 1, offset: .02 }, { strokeDashoffset: 0, strokeOpacity: 1 }], 520, { delay: i * 70, easing: E.io, bebas: 1 })); },
   papan(g) { this.gbrPapan(this.tempat('ruang'), g); },

@@ -1,6 +1,6 @@
 /* Layar 11: splash dan onboarding */
 .spl{position:absolute;inset:0;z-index:90;overflow:hidden;touch-action:none}
-.prt{position:absolute;inset:0;background:#f09137;will-change:opacity}.btg{position:absolute;left:0;top:0;will-change:transform,opacity}.btg svg{display:block;width:100%;height:100%;overflow:visible}.btg path{fill:#ffe04a;stroke:#ffe04a;stroke-width:12;stroke-linejoin:round}.henti .pdn *{animation-play-state:paused!important}
+.prt{position:absolute;inset:0;background:#f09137;will-change:opacity}.spbt{position:absolute;left:0;top:0;will-change:transform,opacity}.spbt svg{display:block;width:100%;height:100%;overflow:visible}.spbt path{fill:#ffe04a;stroke:#ffe04a;stroke-width:12;stroke-linejoin:round}.henti .pdn *{animation-play-state:paused!important}
 .pgw{position:absolute;left:0;top:0;width:250px;height:296px;transform-origin:40.3% 98.6%;will-change:transform}.pgw .growie{width:100%;height:100%}
 .plogo{will-change:transform,opacity;position:absolute;left:46px;width:300px;height:87px}.phrf{position:absolute;inset:0;will-change:transform}
 .smbt{background:#fff}.pdn{position:absolute;inset:0;overflow:hidden;background:#c5e6ee;touch-action:pan-y;user-select:none}
