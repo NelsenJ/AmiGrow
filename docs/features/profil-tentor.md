@@ -17,7 +17,7 @@ Halaman profil yang menampilkan identitas akademik tentor dan kelas yang diajark
 - MUST: Halaman Cari menampilkan pencarian terakhir murid sebelum ia mengetik.
 - MUST: Bila pencarian tidak menemukan tentor, menampilkan saran mengubah filter dengan tombol cepat (misalnya Coba Online atau Hapus filter tarif).
 - MUST: Kota pengguna diambil dari kota kampus yang dipilih saat pertama membuka AmiGrow; kampus yang memiliki beberapa lokasi memilih lokasi kampusnya.
-- MUST: Bila ada pesanan yang menunggu pembayaran, kelas hari ini, laporan tidak hadir yang bisa dibantah, pilihan "tersisa 1 murid", atau permintaan yang ditolak atau kedaluwarsa dan belum dibuka, satu kartu pengingat tampil paling atas di Beranda; bila ada beberapa, urutannya: yang punya batas waktu (paling dekat lebih dulu), kelas hari ini, lalu yang ditolak atau kedaluwarsa. Menekannya membuka detail pesanan.
+- MUST: Bila ada pesanan yang menunggu pembayaran, kelas hari ini, laporan tidak hadir yang bisa dibantah, pilihan "tersisa 1 murid", usulan ubah jadwal dari tentor, kelas yang dibatalkan tentor dan belum dibuka, atau permintaan yang ditolak atau kedaluwarsa dan belum dibuka, satu kartu pengingat tampil paling atas di Beranda; bila ada beberapa, urutannya: yang punya batas waktu (paling dekat lebih dulu), kelas yang dibatalkan tentor, kelas hari ini, lalu yang ditolak atau kedaluwarsa. Menekannya membuka detail pesanan.
 - MUST: Beranda menampilkan mata kuliah semester ini di bagian teratas, atau tepat di bawah kartu pengingat bila kartu itu tampil, sesuai kampus, jurusan, dan semester pengguna, beserta jumlah tentornya; menekan mata kuliah membuka daftar tentornya.
 - MUST: Bila belum ada tentor yang cocok dengan jurusan dan semester pengguna, Beranda menampilkan mata kuliah lain yang sudah ada tentornya dan tombol "Minta tentor".
 - MUST: Daftar mata kuliah di Beranda berasal dari KHS tentor terverifikasi di kampus yang sama (nama mata kuliah, jurusan, dan semester), bukan dari daftar kurikulum yang diisi tim.
@@ -59,7 +59,7 @@ Halaman profil yang menampilkan identitas akademik tentor dan kelas yang diajark
 - [ ] Murid dapat mengatur rentang tarif dan mengubah urutan hasil; urutan default adalah Relevan.
 - [ ] Hasil pencarian kosong menampilkan saran dan tombol cepat untuk mengubah filter.
 - [ ] Filter Privat hanya menampilkan kelas privat, dan filter Kelompok hanya menampilkan kelas kelompok.
-- [ ] Kartu pengingat tampil di atas mata kuliah hanya bila ada pesanan yang menunggu pembayaran, kelas hari ini, laporan tidak hadir yang bisa dibantah, pilihan "tersisa 1 murid", atau permintaan yang ditolak atau kedaluwarsa dan belum dibuka.
+- [ ] Kartu pengingat tampil di atas mata kuliah hanya bila ada pesanan yang menunggu pembayaran, kelas hari ini, laporan tidak hadir yang bisa dibantah, pilihan "tersisa 1 murid", usulan ubah jadwal dari tentor, kelas yang dibatalkan tentor, atau permintaan yang ditolak atau kedaluwarsa dan belum dibuka.
 - [ ] Tanda "Sesi pertama bergaransi" tidak tampil bagi murid yang sudah pernah menyelesaikan sesi.
 - [ ] Halaman Cari menampilkan pencarian terakhir sebelum murid mengetik.
 - [ ] Murid dapat menyaring lewat tag, dan hasilnya hanya memuat tentor yang memiliki tag tersebut.

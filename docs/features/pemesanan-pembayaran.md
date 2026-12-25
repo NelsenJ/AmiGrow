@@ -18,8 +18,8 @@ Murid mengajukan sesi, dan setelah tentor menerima, murid membayar per sesi di m
 - MUST: Detail pesanan adalah satu halaman untuk semua status, dari menunggu tentor, membayar, sampai dana dicairkan.
 - MUST: Batas waktu tentor menjawab dan lama waktu membayar tampil sebelum murid mengajukan permintaan.
 - MUST: Ringkasan dan layar pembayaran menampilkan aturan batal yang dihitung dari jam kelas itu, bukan kalimat umum; batas yang sudah lewat tidak ditampilkan.
-- MUST: Bila permintaan ditolak, tidak dijawab, atau dibatalkan murid, Detail pesanan menampilkan paling banyak 3 tentor lain untuk kelas dan mode yang sama beserta jam kosong terdekatnya; topik yang sama, catatan, durasi, dan mode sudah terisi.
-- MUST: Aplikasi meminta izin notifikasi saat murid mengirim permintaan pertama dan saat tentor menyimpan jadwal pertama, bukan saat aplikasi pertama dibuka.
+- MUST: Bila permintaan ditolak, tidak dijawab, atau dibatalkan murid, Detail pesanan menampilkan paling banyak 3 tentor lain untuk kelas dan mode yang sama beserta jam kosong terdekatnya, atau "Coba Online", "Pilih jam lain", dan "Minta tentor" bila tidak ada; topik yang sama, catatan, durasi, dan mode sudah terisi.
+- MUST: Aplikasi meminta izin notifikasi saat murid mengirim permintaan pertama atau bergabung lewat tautan teman, dan saat tentor menyimpan jadwal pertama, bukan saat aplikasi pertama dibuka.
 - MUST: Saat memesan, murid memilih mode dan tempat sebelum jadwal; jam yang tampil sudah menyesuaikan pilihan itu, termasuk jeda antar kelas.
 - MUST: Bila murid mengganti mode atau tempat setelah memilih jam, jam dikosongkan dan murid memilih lagi, dengan penjelasan singkat.
 - MUST: Bila hari yang dipilih tidak memiliki jam kosong, layar menunjukkan jam kosong terdekat di hari lain.

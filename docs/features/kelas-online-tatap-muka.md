@@ -28,8 +28,11 @@ Kelas dapat dilakukan online lewat meeting di dalam aplikasi atau tatap muka di 
 - MUST: Untuk kelas online, catatan masuk dan keluar meeting menjadi bukti, tanpa foto.
 - MUST NOT: Mencatat atau memantau lokasi pengguna.
 - MUST: Kelas tetap berakhir sesuai jadwal walaupun murid terlambat; tentor boleh menambah waktu, tetapi tidak wajib.
-- MUST: Pada kelas online, tombol "Akhiri kelas" di HP tentor baru muncul pada jam selesai; kelas tetap terbuka sampai tombol itu ditekan.
-- MUST: Bila video call mati karena gangguan dan tidak dapat dibuka lagi, murid memilih "Jadwal ulang" tanpa biaya atau "Uang kembali"; tidak ada yang mendapat pelanggaran.
+- MUST: Pada kelas online, tombol "Akhiri kelas" di HP tentor baru muncul pada jam selesai; kelas tetap terbuka sampai tombol itu ditekan atau berakhir otomatis.
+- MUST: Kelas online berakhir otomatis bila tentor tidak sedang di dalam kelas dan jam selesai sudah lewat; kelas tatap muka berakhir pada jam selesai terjadwal. Batas 24 jam untuk pencairan dan komplain dihitung dari saat kelas berakhir.
+- MUST: Pada hari kelas, tombol utama di Detail pesanan adalah "Masuk kelas" (online), atau "Masukkan kode" di HP murid dan "Lihat kode" di HP tentor (tatap muka); selama kelas bersama teman baru dibayar 1 murid, tombol utama murid adalah "Bagikan tautan" sampai 2 jam sebelum kelas.
+- MUST: Bila video call kelas privat mati karena gangguan dan tidak dapat dibuka lagi, murid memilih "Jadwal ulang" tanpa biaya atau "Uang kembali"; tidak ada yang mendapat pelanggaran.
+- MUST: Pada kelas kelompok, gangguan video call dan beda tempat menunggu hanya mendapat refund penuh, tanpa jadwal ulang dan tanpa pelanggaran.
 - SHOULD: Pengingat sebelum kelas dimulai.
 - MUST NOT: Mengizinkan pertemuan di luar kampus tentor atau kampus murid, termasuk rumah, kos, dan kafe.
 - MUST NOT: Menampilkan opsi tatap muka untuk murid dan tentor yang berada di kota kampus berbeda.
@@ -46,7 +49,7 @@ Kelas dapat dilakukan online lewat meeting di dalam aplikasi atau tatap muka di 
 - [ ] Pada kelas kelompok, HP tentor menampilkan daftar murid dengan status Hadir atau Belum.
 - [ ] Kode yang benar mengubah label kelas menjadi Berlangsung (status dana tetap Dana Ditahan); kode yang salah menampilkan pesan dan dapat dicoba lagi.
 - [ ] Foto tempat hanya dapat diambil dengan kamera aplikasi; foto dari galeri tidak dapat dipilih.
-- [ ] Layar gangguan video call menampilkan dua tombol: "Jadwal ulang" dan "Uang kembali".
+- [ ] Layar gangguan video call menampilkan dua tombol: "Jadwal ulang" dan "Uang kembali"; pada kelas kelompok hanya "Uang kembali".
 - [ ] Unggah foto memberi umpan balik sukses/gagal yang jelas; jika gagal ada opsi coba lagi.
 - [ ] Foto tampil di detail pesanan murid dan tentor, lalu terhapus 30 hari setelah sesi bila tidak ada sengketa.
 - [ ] Tombol "Murid tidak hadir" baru aktif 30 menit setelah jadwal mulai, dan tombol "Tentor tidak hadir" baru aktif setelah 15 menit.

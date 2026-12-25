@@ -112,7 +112,7 @@ Menu bawah mode Mengajar: Beranda, Pesanan, Jadwal, Chat, Profil. Saldo dibuka d
 
 | Keadaan | Yang tampil |
 |---|---|
-| Terverifikasi | "Kamu sudah terverifikasi." Kelas yang tampil di pencarian. Bila jadwal masih kosong: "Atur jadwal supaya murid bisa memesan." |
+| Terverifikasi | "Kamu sudah terverifikasi." Kelas yang tampil di pencarian. Bila jadwal masih kosong: "Atur jadwal supaya murid bisa memesan." Tombol "Atur jadwal", atau "Ke Dashboard" bila jadwal sudah ada |
 | Ditolak | Alasan yang jelas, misalnya "Foto KHS buram", cara memperbaikinya, dan tombol "Unggah ulang" untuk dokumen itu saja |
 | Sebagian mata kuliah ditolak | "Kalkulus 1 sudah tampil. Fisika Dasar belum bisa, karena nilainya di bawah B+." |
 
@@ -205,7 +205,7 @@ Bila permintaan masuk saat tentor memakai mode Belajar, notifikasinya langsung m
 3. **Paling banyak:** 2 sampai 5 murid
 4. **Harga per orang per jam,** dengan saran harga
 5. **Perkiraan pendapatan setelah biaya layanan 5%:** "2 murid: Rp71.250. 4 murid: Rp142.500." Contoh ini untuk Rp25.000 per jam dan durasi 90 menit
-6. **Bila "Siapa saja":** topik, hari, jam, durasi 60, 90, atau 120 menit, dan Online atau di kampusmu. Satu jadwal untuk satu kelas, tidak berulang
+6. **Bila "Siapa saja":** topik, hari, jam, durasi 60, 90, atau 120 menit, dan Online atau di kampusmu. Satu jadwal untuk satu kelas, tidak berulang. "Jam ini langsung dikunci di jadwalmu."
 
 **Tombol:** "Simpan". "Kelas berjalan kalau minimal 2 murid sudah membayar. Kalau hanya 1, kelas bisa batal sampai 1 jam sebelum mulai, dan kamu tidak dibayar."
 
@@ -248,6 +248,7 @@ Sama dengan halaman tentor di layar 4 murid, dengan tombol "Ubah" di foto, bio, 
 | Batas waktu lewat | "Permintaan kedaluwarsa." Setelah 2 kali berturut-turut: "Kalau 1 permintaan lagi tidak dijawab, kelasmu disembunyikan sementara." Permintaan yang masuk setelah 21.00 dan batasnya habis sebelum 08.00 tidak dihitung |
 | Kelas kelompok | Tempat yang terisi, misalnya "2 dari 5", batas menjawab 3 jam sebelum kelas, dan "Yang kamu terima" per murid. Menerima permintaan pemesan berlaku untuk semua temannya |
 | Permintaan sebagai tentor pengganti | "Tentor sebelumnya membatalkan. Murid sudah membayar." Batas menjawab 30 menit sebelum kelas |
+| Murid menarik permintaannya, atau memilih uang kembali saat menunggu pengganti | "Murid membatalkan permintaan ini. Jam ini kosong lagi." |
 | Sesi pengganti garansi | "Sesi ini gratis untuk murid. AmiGrow tetap membayarmu sesuai tarifmu." |
 
 ### 19. Detail pesanan
@@ -258,6 +259,8 @@ Sama dengan halaman tentor di layar 4 murid, dengan tombol "Ubah" di foto, bio, 
 3. Murid, topik, dan catatan. Kelas kelompok: daftar murid yang sudah dan belum membayar
 4. Pendapatan setelah biaya layanan
 5. Foto tempat, bila ada
+
+**Tombol utama pada hari kelas:** "Masuk kelas" (online, membuka layar 22) atau "Lihat kode" (tatap muka, membuka layar 23).
 
 **Tombol:** "Chat murid", "Bagikan info kelas", "Ubah jadwal", "Batalkan kelas", dan lapor. "Ubah jadwal" dan "Bagikan info kelas" baru tampil setelah murid membayar.
 
@@ -274,7 +277,9 @@ Sama dengan halaman tentor di layar 4 murid, dengan tombol "Ubah" di foto, bio, 
 | Kelas Selesai | "Menunggu murid memastikan. Dana cair otomatis paling lambat Jumat, 11.30." |
 | Dana Dicairkan | "Rp49.875 masuk ke saldomu." Tombol "Lihat saldo" |
 | Ditinjau | "Tim AmiGrow memeriksa. Dana tetap ditahan." |
-| Video call mati, atau menunggu di tempat berbeda | "Murid sedang memilih jadwal ulang atau uang kembali. Ini bukan pelanggaran." |
+| Video call mati, atau menunggu di tempat berbeda | "Murid sedang memilih jadwal ulang atau uang kembali. Ini bukan pelanggaran." Kelas kelompok: "Uang murid kembali penuh. Ini bukan pelanggaran." |
+| Dibatalkan karena laporan ancaman atau pelecehan, di HP terlapor | "Kelas ini dibatalkan." Tanpa sebab dan tanpa menyebut siapa yang membatalkan |
+| Murid melaporkan tentor tidak hadir | "Murid melaporkan kamu tidak hadir." Tombol "Tanggapi" membuka layar 29. Kelas privat sudah ditutup; kelas kelompok tetap berjalan |
 | Murid membatalkan | "Murid membatalkan kelas." Bila uangnya hanya kembali separuh: "Kamu tetap menerima separuhnya, setelah biaya layanan 5%." Bila batal kurang dari 3 jam sebelum kelas: "Kamu tetap dibayar penuh, setelah biaya layanan 5%." |
 
 ### 20. Ubah jadwal
@@ -293,7 +298,7 @@ Sama dengan layar 18 murid. Tentor mengajukan jadwal baru dari jam kosongnya, at
 2. Akibatnya:
     - Murid belum membayar: "Murid belum membayar, jadi tidak ada pelanggaran."
     - 24 jam atau lebih sebelum kelas: "Murid mendapat uang kembali penuh. Tidak ada pelanggaran."
-    - Kurang dari 24 jam: "Murid mendapat uang kembali penuh. Ini pelanggaran ke-2 semester ini, jadi kamu ditangguhkan 7 hari."
+    - Kurang dari 24 jam: "Murid mendapat uang kembali penuh. Ini pelanggaran ke-2 semester ini, jadi kamu ditangguhkan 7 hari. Selama itu, murid lain yang sudah membayar boleh batal dengan uang kembali penuh."
 3. Kurang dari 24 jam: pilihan "Ini darurat". "Sekali per semester, tanpa pelanggaran dan tanpa surat."
 
 **Tombol:** "Batalkan kelas" dan "Tidak jadi". Untuk kelas 24 jam atau lebih, ada juga "Ubah jadwal saja".
@@ -310,7 +315,7 @@ Sama dengan layar 18 murid. Tentor mengajukan jadwal baru dari jam kosongnya, at
 Sama dengan layar 24 murid, dengan tambahan:
 
 1. Daftar murid yang sudah masuk, untuk kelas kelompok
-2. Tombol "Akhiri kelas" baru muncul pada jam selesai, supaya kelas tidak dipotong. Kelas tetap terbuka sampai tombol itu ditekan, sehingga tentor boleh menambah waktu
+2. Tombol "Akhiri kelas" baru muncul pada jam selesai, supaya kelas tidak dipotong. Kelas tetap terbuka sampai tombol itu ditekan, sehingga tentor boleh menambah waktu. Bila tentor tidak sedang di dalam kelas dan jam selesai sudah lewat, kelas berakhir otomatis
 3. Sebelum jam selesai hanya ada "Keluar". "Kelas belum selesai. Kamu bisa masuk lagi."
 
 | Keadaan | Yang tampil |
@@ -324,11 +329,13 @@ Sama dengan layar 24 murid, dengan tambahan:
 2. **Kode 4 angka** dalam ukuran besar. "Tunjukkan ke murid setelah bertemu."
 3. Daftar murid: Hadir atau Belum. Kelas kelompok: mulai 30 menit setelah jadwal, tombol "Tidak hadir" tampil di samping murid yang Belum
 4. Tombol "Chat murid", untuk mencari titik temu di area umum kampus
+5. Tautan "Kode tidak bisa dipakai"
 
 | Keadaan | Yang tampil |
 |---|---|
 | Kode dimasukkan murid pertama | Label "Berlangsung" dan jam mulainya |
 | Belum ada kode 15 menit setelah jadwal | Layar 24 |
+| Murid memilih "Aku masih di jalan" | "Muridmu masih di jalan. Kelas tetap selesai sesuai jadwal." |
 | Kode tidak bisa dipakai | Potret tempat kelas lewat kamera aplikasi. "Wajah tidak perlu terlihat." |
 
 ### 24. Siapa yang belum datang
@@ -338,6 +345,7 @@ Sama dengan layar 24 murid, dengan tambahan:
 2. **"Murid tidak hadir"** baru aktif 30 menit setelah jadwal: "Tunggu sampai 10.30."
 3. Tatap muka: potret tempat kelas lewat kamera aplikasi. Online: tanpa foto
 4. "Murid punya waktu 24 jam untuk membantah. Kalau tidak dibantah, kamu dibayar penuh."
+5. "Keterangan yang terbukti bohong membuat akunmu ditangguhkan 30 hari."
 
 **Tombol:** "Kirim".
 
@@ -348,7 +356,7 @@ Sama dengan layar 24 murid, dengan tambahan:
 | 30 menit setelah jadwal | Notifikasi "Murid belum datang? Laporkan sebelum pergi, supaya kamu tetap dibayar." |
 | Laporan terkirim | "Kelas dianggap selesai, jadi kamu boleh pergi. Kalau tidak dibantah, kamu dibayar paling lambat Jumat, 10.30." |
 | Kelas kelompok | Laporan hanya untuk murid yang belum hadir. Kelas tetap berjalan untuk yang lain |
-| Murid membantah, atau menekan "Tentor tidak hadir" | Status Ditinjau |
+| Murid membantah, atau sudah lebih dulu melaporkan tentor tidak hadir | Status Ditinjau |
 
 ### 25. Kelas berakhir
 **Tujuan:** tentor tahu kapan uangnya cair. Ini Detail pesanan dengan status Kelas Selesai.
@@ -410,6 +418,7 @@ Sama dengan layar 24 murid, dengan tambahan:
 3. Keterangan singkat dan foto, tidak wajib
 4. Akibatnya bila tidak ditanggapi: laporan tidak hadir mengembalikan uang murid penuh dan dihitung sebagai pelanggaran; komplain diputuskan tanpa tanggapanmu
 5. "Chat pesanan ini akan dibaca tim AmiGrow selama kasusnya terbuka."
+6. "Keterangan yang terbukti bohong membuat akunmu ditangguhkan 30 hari."
 
 **Tombol:** "Kirim tanggapan". Hasilnya tampil di Detail pesanan: keputusan, uangnya, dan alasan singkat.
 
@@ -435,12 +444,12 @@ Percakapan, lapor, sanksi, ubah profil, pengaturan, dan bantuan sama dengan laya
 
 - **Daftar chat:** berisi murid, bukan tentor.
 - **Lapor:** pilihannya "Ancaman atau pelecehan" dan "Joki", tanpa "Cara mengajar".
-- **Sanksi:** "Kamu tidak bisa menerima pesanan baru sampai 5 Januari. Kelas yang sudah dibayar tetap berjalan." Pelanggaran ke-4: "Mode Mengajar ditutup. Kamu tetap bisa belajar." Keduanya dengan tombol "Ajukan banding".
+- **Sanksi:** "Kamu tidak bisa menerima pesanan baru sampai 5 Januari. Kelas yang sudah dibayar tetap berjalan, tetapi muridnya boleh batal dengan uang kembali penuh." Pelanggaran ke-4: "Mode Mengajar ditutup. Kamu tetap bisa belajar." Keduanya dengan tombol "Ajukan banding". Bila mode ditutup, ada juga tombol "Tarik saldo", dan kelas yang belum berjalan dibatalkan dengan uang murid kembali penuh.
 
 ### 31. Profil mode Mengajar
 **Tujuan:** semua pengaturan mengajar ada di satu tempat.
 
-1. Foto, nama, kampus, dan status verifikasi, dengan tombol ganti mode
+1. Foto, nama, kampus, dan status verifikasi, dengan tombol "Ubah profil" dan ganti mode
 2. Halamanmu (layar 16)
 3. Kelas saya (layar 14)
 4. Saldo (layar 26)
@@ -450,4 +459,58 @@ Percakapan, lapor, sanksi, ubah profil, pengaturan, dan bantuan sama dengan laya
 ### 32. Notifikasi mode Mengajar
 **Tujuan:** tentor tidak melewatkan permintaan dan batas waktu.
 
-Sama dengan layar 41 murid, dengan isi: permintaan baru; batas menjawab hampir habis; murid sudah membayar atau tidak membayar; murid membatalkan; usulan ubah jadwal; pengingat kelas; laporan tidak hadir atau komplain dengan batas menanggapi; dana cair; penarikan terkirim; hasil verifikasi; pengingat verifikasi ulang; kelas disembunyikan; sanksi.
+Sama dengan layar 41 murid, dengan isi: permintaan baru; batas menjawab hampir habis; murid sudah membayar atau tidak membayar; murid membatalkan; usulan ubah jadwal; pengingat kelas; laporan tidak hadir atau komplain dengan batas menanggapi; dana cair; penarikan terkirim; kelas kelompok menjadi privat atau batal karena muridnya kurang; hasil laporan atau komplain; hasil verifikasi; pengingat verifikasi ulang; kelas disembunyikan; sanksi.
+
+## Tujuan Tombol
+Bagian ini melengkapi tombol yang tujuannya belum tertulis di layar 1 sampai 32. Tombol kembali, foto, bagikan, kirim ulang, dan lapor sama dengan [Tujuan Tombol di Isi Halaman Murid](halaman-murid.md#tujuan-tombol).
+
+| Tombol | Yang terjadi |
+|---|---|
+| 1. "Mulai mengajar" | Layar 2, atau langkah terakhir yang belum selesai |
+| 2. "Lanjut" | Layar 3 |
+| 3. "Mulai verifikasi" | Layar 4, lalu 5, lalu 6. Menekan satu baris membuka dokumen itu saja |
+| 4. "Pakai foto ini" | Layar 5 |
+| 5. "Verifikasi" | "Email kampusmu terverifikasi." Lalu layar 6 |
+| 5. "Tidak punya email kampus" | Pilih file atau foto, pratinjau, lalu "Kirim". Setelah itu layar 6 |
+| 7. Video 1 menit | Lembar "Rekam video" dan "Pilih dari galeri", lalu pratinjau dengan "Pakai video ini" dan "Ulangi". Lebih dari 1 menit: "Video paling lama 1 menit. Pilih video lain." |
+| 7, 11. "Nanti saja" (setelah kelas pertama tersimpan) | Layar 9 |
+| 8. "Siapkan jadwal" atau "Atur jadwal" | Layar 11 |
+| 8. "Unggah ulang" | Layar 4, 5, atau 6, sesuai dokumen yang ditolak |
+| 8. "Ke Dashboard" | Layar 9 |
+| 9. Foto profil dan lonceng | Layar 31 dan layar 32 |
+| 9. Ganti mode (juga layar 31) | Animasi singkat, lalu Beranda murid |
+| 9. Kartu utama | Layar yang menyelesaikan hal itu: permintaan ke 18, ubah jadwal ke 20, laporan ke 29, verifikasi ke 3 atau 30, jadwal ke 11, kelas ke 22 atau 23 |
+| 9. "Saya aktif lagi" | "Kelasmu tampil lagi di pencarian." |
+| 9. "Lihat halamanmu" (juga layar 17) | Layar 16 |
+| 10. Permintaan, jam kosong, dan jam yang diblokir | Permintaan membuka layar 18. Jam kosong membuka layar 12 dengan jam itu terisi. Jam yang diblokir membuka daftarnya di layar 12 |
+| 10. "Terima otomatis" | Layar 13 |
+| 11. "Salin ke hari lain" | Lembar pilih hari, lalu "Salin" |
+| 11, 12. "Simpan" | "Jadwalmu tersimpan." Lalu layar 10, atau layar 9 bila ini jadwal pertama |
+| 12. Hapus blokir | "Jam ini dibuka lagi." |
+| 13. Terima otomatis dan jeda | Tersimpan langsung. Menyalakan "Terima otomatis" meminta kepastian: "Nyalakan" dan "Batal" |
+| 14. Kartu kelas | Isian yang sama dengan layar 7, ditambah "Sembunyikan kelas" atau "Tampilkan lagi". Kartu kelas kelompok membuka layar 15 |
+| 14, 15. "Simpan" | "Kelasmu tersimpan." Lalu layar 14. Kelas "Siapa saja" juga tampil di layar 10 |
+| 16. "Ubah" | Di foto dan bio membuka lembar ubah. Di kelas membuka isian layar 7 |
+| 17. Kartu | Permintaan membuka layar 18, usulan ubah jadwal membuka layar 20, dan yang lain membuka layar 19 |
+| 18. "Tolak" setelah dipastikan | "Permintaan ditolak." Lalu layar 17. "Tidak jadi" kembali ke layar 18 |
+| 18, 19, 23. "Chat" atau "Chat murid" | Percakapan dengan murid itu |
+| 19. "Ubah jadwal" dan "Batalkan kelas" | Layar 20 dan layar 21 |
+| 20. "Setuju", "Tidak bisa", dan "Ajukan jadwal baru" | Detail pesanan dengan hasilnya, seperti di layar 18 murid |
+| 19. "Lihat saldo" | Layar 26 |
+| 21. "Batalkan kelas" | Detail pesanan: "Kelas dibatalkan. Murid mendapat uang kembali penuh." |
+| 21. "Ubah jadwal saja" | Layar 20 |
+| 22. "Akhiri kelas" | "Akhiri kelas untuk semua?" Tombol "Akhiri" ke layar 25, dan "Belum" |
+| 23. "Kode tidak bisa dipakai" | Kamera aplikasi untuk memotret tempat kelas |
+| 23. "Tidak hadir" | Layar 24, langsung ke konfirmasi untuk murid itu |
+| 24. "Kirim" | Detail pesanan dengan keadaan "Laporan terkirim" |
+| 25. "Ke Beranda" | Layar 9 |
+| 26. "Tarik saldo" | Layar 27. Bila belum bisa ditarik, alasannya tampil |
+| 27. "Ganti" | Layar 28 |
+| 27. "Tarik semua" | Jumlah terisi seluruh saldo |
+| 27. "Tarik Rp50.000" | "Uangmu sedang dikirim, paling lama 1 hari kerja." Tombol "Selesai" ke layar 26 |
+| 28. "Simpan" | "Tujuan penarikan tersimpan." Lalu kembali ke layar 27 atau 26 |
+| 29. "Kirim tanggapan" | Detail pesanan berstatus Ditinjau |
+| 30. "Kirim" | Keadaan "Diproses" di layar yang sama |
+| 31. "Ubah profil" | Layar 39 murid. Untuk tentor terverifikasi, nama dan kampus tidak bisa diubah sendiri: "Hubungi tim AmiGrow untuk mengubahnya." Foto baru diperiksa paling lama 1 hari kerja, dan foto lama tetap tampil sampai lolos |
+| 31. "Pengaturan", "Bantuan", dan "Keluar" | Sama dengan layar 38 murid |
+| 32. Satu notifikasi | Layar yang menyelesaikan hal itu, seperti kartu utama di layar 9 |

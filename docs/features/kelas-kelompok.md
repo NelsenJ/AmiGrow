@@ -16,6 +16,7 @@ Beberapa murid belajar bersama dalam satu kelas, sehingga biaya per orang lebih 
 - MUST: Teman yang bergabung tidak menunggu persetujuan tentor lagi; persetujuan tentor atas permintaan pemesan berlaku untuk semua teman sampai batas jumlah murid.
 - MUST NOT: Mengizinkan teman dari kota kampus lain bergabung ke kelas tatap muka; ia melihat alasannya.
 - MUST: Pada Siapa saja, tentor menentukan topik, jadwal, durasi (60, 90, atau 120 menit), dan bentuknya (online atau tatap muka di kampus tentor); kelas tampil di hasil pencarian dan profil tentor dengan jadwal, tempat, dan sisa tempatnya (misalnya "Sabtu 10.00, sisa 2 tempat").
+- MUST: Jam kelas Siapa saja dikunci sejak kelas dibuat, sehingga tidak dapat dipesan untuk kelas privat.
 - MUST: Pada Siapa saja, murid mengajukan ikut, tentor menerima atau menolak, lalu murid membayar, sama seperti kelas privat; langsung diterima bila "Terima otomatis" aktif.
 - MUST: Tempat murid yang sedang menunggu jawaban tentor atau pembayaran dikunci sampai batas waktunya habis.
 - MUST: Kelas kelompok diajukan paling lambat 4 jam sebelum kelas, dan tentor menjawab dalam 12 jam atau paling lambat 3 jam sebelum kelas, mana yang lebih dulu.
@@ -28,6 +29,7 @@ Beberapa murid belajar bersama dalam satu kelas, sehingga biaya per orang lebih 
 - MUST: Kelas berjalan bila minimal 2 murid sudah membayar.
 - MUST: Murid yang membatalkan mendapat refund sesuai aturan kelas privat. Bila hanya 1 murid yang membayar atau tersisa, ia memilih lanjut sebagai kelas privat atau refund penuh.
 - MUST: Murid yang lanjut sebagai kelas privat membayar selisih antara harga per orang dan harga privat tentor untuk kelas dan durasi yang sama; jumlahnya tampil sebelum ia memilih, dan tentor dibayar sesuai harga privat.
+- MUST: Selama pilihan ini terbuka, "Batalkan pesanan" membuka pilihan yang sama, sehingga murid tidak kehilangan uangnya karena salah tombol.
 - MUST: Selisih dibayar paling lambat 1 jam sebelum kelas; bila lewat, kelas batal dan murid mendapat refund penuh.
 - MUST: Bila murid lain batal kurang dari 3 jam sebelum kelas sehingga tersisa 1 murid, kelas tetap berjalan dan murid itu tidak membayar selisih, karena uang murid yang batal tidak kembali.
 - MUST: Garansi sesi pengganti mengikuti aturan kelas kelompok di [Feature 8](komplain-refund.md).

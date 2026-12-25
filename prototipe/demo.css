@@ -1,0 +1,16 @@
+/* Kendali prototipe: di luar aplikasi, jadi warnanya sengaja berbeda dari layar AmiGrow */
+.demo{width:320px;height:min(820px,calc(100vh - 40px));flex:none;color:#2b1810}
+.dmp,.dml header button,.dmt{display:none}
+.dml{height:100%;display:flex;flex-direction:column}
+.dml header{display:flex;align-items:center;justify-content:space-between}.dml header b{font-size:22px;letter-spacing:-.01em}.dmk{color:#6d5546;font-size:15px;margin-top:4px;line-height:1.35}
+.dmtab{display:flex;gap:22px;margin-top:18px;border-bottom:2px solid #d2c2b1}.dmtab button{min-height:44px;font-weight:700;color:#6d5546;margin-bottom:-2px;border-bottom:3px solid transparent}.dmtab [aria-selected=true]{color:#2b1810;border-color:#2b1810}
+.dmi{flex:1;overflow:hidden auto;padding:12px 6px 30px 0;scrollbar-width:thin;scrollbar-color:#c3ae99 transparent}.dmi>button{display:block;width:100%;min-height:44px;padding:9px 14px;margin-top:6px;border-radius:9px;background:#f7f1ea;font-weight:600;line-height:1.25}.dmi>button:hover{background:#fff}.dmi>button:active{background:#e0d0bf}.dmi .ut{background:#2b1810;color:#fff}.dmi .ut:hover{background:#4a2c1d}.dmi .ul{background:none;color:#6d5546;margin-top:18px;text-decoration:underline;text-underline-offset:3px;padding-left:0}.dmi h3{font-size:16px;margin:20px 0 4px}.dmi h3:first-child{margin-top:4px}
+.dmo{font-weight:700;line-height:1.3;padding:4px 0 6px}.dmo span{font-weight:500;color:#6d5546}
+@media(max-width:1010px) and (min-width:760px){.demo{width:270px}}
+.di-hp .demo{position:fixed;inset:0;width:auto;height:auto;z-index:200;pointer-events:none}
+.di-hp .dmp{display:block}.dmb{position:absolute;right:0;top:17%;display:flex;align-items:center;gap:7px;min-width:38px;min-height:44px;max-width:210px;padding:0 8px 0 10px;border-radius:14px 0 0 14px;background:#2b1810e6;box-shadow:0 0 0 1.500px #ffffff3d;color:#fff;font-weight:600;font-size:14px;line-height:1.15;pointer-events:auto;touch-action:none;transition:opacity .2s,top .3s cubic-bezier(.23,1,.32,1);opacity:.62}.dmb.ada{opacity:1}.dmb .ik{width:20px;height:20px}.dmb span:empty{display:none}
+.di-hp .dmt{display:block;position:absolute;inset:0;background:#120a0699;opacity:0;transition:opacity .22s}.di-hp .dml{position:absolute;inset:auto 0 0;height:auto;max-height:78%;background:#e9dfd3;border-radius:18px 18px 0 0;padding:16px 20px 0;transform:translateY(102%);visibility:hidden;transition:transform .34s cubic-bezier(.32,.72,0,1),visibility 0s .34s}
+.di-hp .dml header button{display:grid;place-items:center;width:44px;height:44px;margin:-6px -10px -6px 0}.di-hp .buka{pointer-events:auto}.di-hp .buka .dmt{opacity:1}.di-hp .buka .dml{transform:none;visibility:visible;transition-delay:0s}.di-hp .buka .dmp{visibility:hidden}
+.demo.kecil .dmb span{display:none}
+.demo.kam .dmb,.demo.sembunyi .dmb{visibility:hidden}
+.dmb.rgk0 span{display:none}

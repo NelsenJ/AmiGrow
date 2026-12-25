@@ -1,0 +1,29 @@
+/* Layar 11: splash dan onboarding */
+.spl{position:absolute;inset:0;z-index:90;overflow:hidden;touch-action:none}
+.prt{position:absolute;inset:0;background:#f09137;will-change:opacity}.btg{position:absolute;left:0;top:0;will-change:transform,opacity}.btg svg{display:block;width:100%;height:100%;overflow:visible}.btg path{fill:#ffe04a;stroke:#ffe04a;stroke-width:12;stroke-linejoin:round}.henti .pdn *{animation-play-state:paused!important}
+.pgw{position:absolute;left:0;top:0;width:250px;height:296px;transform-origin:40.3% 98.6%;will-change:transform}.pgw .growie{width:100%;height:100%}
+.plogo{will-change:transform,opacity;position:absolute;left:46px;width:300px;height:87px}.phrf{position:absolute;inset:0;will-change:transform}
+.smbt{background:#fff}.pdn{position:absolute;inset:0;overflow:hidden;background:#c5e6ee;touch-action:pan-y;user-select:none}
+.pw{position:absolute;left:0;top:0;width:0;height:0;transform-origin:0 0;will-change:transform}
+.ptp,.psb{position:absolute;top:0;width:560px;height:0}.ptp>svg:not(.pbd,.pbp),.psb>svg{position:absolute;left:0;top:-800px;overflow:visible}.psb{z-index:6}.ptp svg.pbd,.ptp svg.pbp{position:absolute}
+.pbd{transform-origin:0 50%;animation:pbd 1.6s ease-in-out infinite alternate}@keyframes pbd{from{transform:skewY(-7deg)}to{transform:skewY(7deg) scaleX(.9)}}
+.psn{position:absolute;left:26px;top:-470px;animation:psn 60s linear infinite}@keyframes psn{to{transform:rotate(1turn)}}
+.paw{position:absolute}.paw svg{display:block}.paw0 svg{animation:awn 9s ease-in-out infinite alternate}.paw1 svg{animation:awn 12s ease-in-out infinite alternate-reverse}
+.pps{position:absolute;left:0;top:0;opacity:0;will-change:transform}.pps.on{animation:pps 6s linear}
+@keyframes pps{0%{opacity:1;transform:translate(40px,-300px) rotate(-4deg)}22%{transform:translate(170px,-430px) rotate(-14deg)}36%{transform:translate(262px,-440px) rotate(24deg)}52%{transform:translate(330px,-372px) rotate(18deg)}70%{transform:translate(430px,-396px) rotate(-26deg)}100%{opacity:1;transform:translate(600px,-520px) rotate(-22deg)}}
+.por{position:absolute;left:0;top:0;width:0;height:0;will-change:transform}.por>i{position:absolute;left:-62px;top:-8px;width:130px;height:17px;border-radius:50%;background:#702212;opacity:.16;transition:opacity .2s}
+.prg{position:absolute;left:-85.5px;top:-248.800px;width:212px;height:252px;transform-origin:85.5px 100%}.prg svg{width:212px;height:252px;overflow:visible}
+.pkn{position:absolute;top:0;width:0;height:0;z-index:2}.pko{position:absolute;left:0;top:0;width:44px;height:36px;background-size:44px 36px;visibility:hidden}
+.pbt{position:absolute;top:0;width:0;height:0;pointer-events:none}.pbt svg{position:absolute;left:230px;top:-222px;opacity:0}.pbt.on svg{animation:pbt .55s cubic-bezier(.2,.8,.4,1)}@keyframes pbt{0%{opacity:1;transform:scale(.2)}60%{opacity:1}100%{opacity:0;transform:scale(1.35) rotate(12deg)}}
+.phn1{position:absolute;left:0;top:0;will-change:transform;pointer-events:none}.phn1 svg{transform-origin:0 0;animation:prt 5s ease-in-out infinite alternate}@keyframes prt{from{transform:rotate(-2deg)}to{transform:rotate(3deg)}}
+.pbp path{stroke-dasharray:1 1.1;stroke-dashoffset:1;stroke-opacity:0;transition:stroke-dashoffset .3s ease-in,stroke-opacity .1s .25s}
+.pbp[data-v="1"] .ksu path{stroke-dashoffset:0;stroke-opacity:1;transition:stroke-dashoffset .7s cubic-bezier(.6,0,.3,1),stroke-opacity 0s}
+.pbp[data-v="2"] .ksu path{stroke-dashoffset:-1;transition:stroke-dashoffset .4s cubic-bezier(.6,0,.8,.5),stroke-opacity .1s .33s}
+.pbp[data-v="2"] :is(.lmp,.sin) path{stroke-dashoffset:0;stroke-opacity:1;transition:stroke-dashoffset .6s .22s cubic-bezier(.5,0,.2,1),stroke-opacity 0s .22s}.pbp[data-v="2"] .sin path{transition-delay:.68s;transition-duration:.28s}
+.ppk{position:absolute;left:0;right:0;bottom:0;background:#fff;text-align:center;touch-action:pan-y;user-select:none;transition:transform .68s cubic-bezier(.3,.6,.1,1);will-change:transform}.ppk .tepi{position:absolute;left:0;top:-14px;width:100%;height:22px}
+.pjd{position:relative;height:78px;margin-top:20px}.pjd .slo{position:absolute;inset:0;min-height:0}.pbr{display:block;overflow:hidden;padding-bottom:5px;margin-bottom:-4px;white-space:nowrap}.pbr>span{display:inline-block;will-change:transform}
+.smbt .ttk3{margin-top:16px}.smbt .kk,.smbt .lwt{transition:transform .68s cubic-bezier(.3,.6,.1,1),opacity .34s .34s}
+.smbt.lewat{background:none}.lb.depan{z-index:2}.smbt.lewat .ppk{box-shadow:0 255px #fff,0 510px #fff;z-index:1}.pdm{position:absolute;inset:0;pointer-events:none}.psb.psj{z-index:auto;left:-280px;will-change:transform}
+.smbt.tunggu .ppk,.smbt.tunggu .kk{transform:translateY(120%)}.smbt.tunggu .lwt{opacity:0}
+.lwt{z-index:21}
+@media (prefers-reduced-motion:reduce){.pbd,.psn,.paw svg,.phn1 svg{animation:none}}

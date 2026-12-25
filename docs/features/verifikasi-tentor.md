@@ -26,6 +26,8 @@ Sistem verifikasi bertahap yang memastikan tentor adalah mahasiswa aktif dengan 
 - MUST: Menyediakan fitur sensor/crop pada KHS untuk menyembunyikan IPK keseluruhan dan data pribadi lain sebelum diunggah.
 - MUST NOT: Meminta langkah tambahan untuk membuktikan KHS tidak diedit, misalnya rekaman layar.
 - SHOULD: Menampilkan progres verifikasi (misalnya 1 dari 3 selesai).
+- MUST: Tentor terverifikasi tidak dapat mengubah nama dan kampusnya sendiri; perubahan lewat tim AmiGrow.
+- MUST: Foto profil baru dari tentor terverifikasi diperiksa tim paling lama 1 hari kerja; foto lama tetap tampil sampai foto baru lolos.
 - MUST NOT: Menampilkan dokumen asli KTM/KHS ke murid.
 - MUST NOT: Mewajibkan verifikasi untuk murid.
 
