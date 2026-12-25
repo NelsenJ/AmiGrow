@@ -26,14 +26,14 @@ Satu akun dipakai untuk murid dan tentor. Akun memiliki dua mode: Belajar (murid
 - Kartu pengingat di Beranda (hanya bila ada yang harus dibayar, kelas hari ini, laporan tidak hadir yang bisa dibantah, pilihan "tersisa 1 murid", usulan ubah jadwal dari tentor, kelas yang dibatalkan tentor, atau permintaan yang ditolak atau kedaluwarsa) → Detail pesanan
 - Lewat Beranda: Mata kuliah semester ini (dengan jumlah tentor) → Hasil pencarian → Profil tentor
 - Lewat pencarian: Menu Cari → Kolom pencarian (nama kelas atau tag, misalnya "Python"; saran tag muncul saat mengetik) → Hasil pencarian (kartu tentor dengan lencana asal universitas, nama kelas, tag, tarif, jam kosong terdekat, dan lencana video bila ada) → Profil tentor
-- Filter: Mode kelas (Online: semua tentor; Tatap muka: hanya tentor di universitas atau kota kampus yang sama dengan murid) · Tag · Bentuk kelas (Privat atau Kelompok) · Jurusan (opsional) · Rentang tarif
+- Filter: Mode kelas (Online: semua tentor; Tatap muka: hanya tentor di universitas atau kota kampus yang sama dengan murid) · Tag · Bentuk kelas (Privat atau Kelompok) · Jurusan (opsional) · Tarif paling tinggi
 - Urutkan: Relevan (default; tentor sekampus lebih dulu, lalu jadwal kosong terdekat) · Tarif termurah · Rating tertinggi
 - Hasil kosong: Tidak ada tentor yang cocok → Saran mengubah filter dengan tombol cepat, misalnya Coba Online atau Hapus filter tarif
 - Mata kuliahnya belum ada tentor: Tentor dengan tag mirip → Tombol "Minta tentor" → Permintaan dicatat
 
 ### Murid: Memesan Sesi
 - Persona: [Persona 1](persona1.md)
-- Alur: Profil tentor → Chat in-app (opsional) → Pesan → Langkah 1: pilih bentuk kelas (privat atau bersama teman, bila tentor membukanya), topik (catatan singkat opsional), dan durasi (60/90/120 menit) → Langkah 2: pilih mode (online; tatap muka jika satu kota kampus; sudah terisi dari filter) → Pilih tempat bila tatap muka (kampus tentor atau kampus murid) → Pilih jadwal dari jam yang tersedia (paling cepat 3 jam dari sekarang) → Ringkasan (harga final, batas tentor menjawab, waktu membayar, dan aturan batal untuk jam itu) → Ajukan permintaan (pengguna tanpa akun mendaftar dulu, lalu kembali ke ringkasan dan mengirimnya) → Animasi singkat → Detail pesanan (Menunggu Persetujuan Tentor; permintaan pertama: izin notifikasi) → Tentor menerima (maksimal 12 jam, paling lambat 2 jam sebelum sesi; langsung bila "Terima otomatis" aktif) → Detail pesanan (Menunggu Pembayaran): bayar dengan QRIS, maksimal 3 jam setelah diterima (diterima antara 21.00 dan 06.00: sampai 09.00), paling lambat 1 jam sebelum sesi → Detail pesanan (Dana Ditahan)
+- Alur: Profil tentor → Chat in-app (opsional) → Pesan → Langkah 1: pilih topik, bentuk kelas (privat atau bersama teman, bila tentor membukanya), durasi (60/90/120 menit), dan catatan singkat (opsional) → Langkah 2: pilih mode (online; tatap muka jika satu kota kampus; sudah terisi dari filter) → Pilih tempat bila tatap muka (kampus tentor atau kampus murid) → Pilih jadwal dari jam yang tersedia (paling cepat 3 jam dari sekarang) → Ringkasan (harga final, batas tentor menjawab, waktu membayar, dan aturan batal untuk jam itu) → Ajukan permintaan (pengguna tanpa akun mendaftar dulu, lalu kembali ke ringkasan dan mengirimnya) → Animasi singkat → Detail pesanan (Menunggu Persetujuan Tentor; permintaan pertama: izin notifikasi) → Tentor menerima (maksimal 12 jam, paling lambat 2 jam sebelum sesi; langsung bila "Terima otomatis" aktif) → Detail pesanan (Menunggu Pembayaran): bayar dengan QRIS, maksimal 3 jam setelah diterima (diterima antara 21.00 dan 06.00: sampai 09.00), paling lambat 1 jam sebelum sesi → Detail pesanan (Dana Ditahan)
 - Ditolak atau tidak dijawab: Notifikasi atau kartu pengingat → Detail pesanan dengan paling banyak 3 tentor lain untuk kelas dan mode yang sama → Pilih tentor (catatan, durasi, mode, dan topik yang sama sudah terisi) → Pilih topik bila belum ada yang cocok → Pilih tempat bila tatap muka → Pilih jam → Ringkasan → Ajukan permintaan
 - Batal sebelum membayar: Detail pesanan → Batalkan permintaan → Tanpa biaya → Tentor lain untuk kelas yang sama
 - Lewat batas waktu bayar: Pesanan kedaluwarsa dan jam tentor dilepas → Murid memesan lagi dari awal
@@ -130,22 +130,3 @@ Satu akun dipakai untuk murid dan tentor. Akun memiliki dua mode: Belajar (murid
 - Berbohong soal kehadiran atau komplain: 30 hari → permanen
 - Banding: Pesan sanksi → Ajukan banding (sekali, maksimal 7 hari) → Dijawab dalam 3x24 jam; sanksi tetap berjalan
 - Sanksi murid tidak hadir (per semester): ke-1 dan ke-2 peringatan → ke-3 akun dibekukan 7 hari
-
-## Daftar Layar (Draft)
-
-### Umum
-Splash · Onboarding (3 layar) · Pilih kampus · Pilih jenjang · Pilih jurusan · Pilih semester · Daftar · Masuk · Lupa kata sandi · Kabari saat ada di kampusku · Ganti mode (Belajar / Mengajar) · Pengaturan & hapus akun · Lapor ancaman atau pelecehan · Pesan sanksi & banding
-
-### Murid (Persona 1)
-Isi 42 layar murid, termasuk layar umum, ada di [Isi Halaman Murid](halaman-murid.md).
-
-Menu bawah: Beranda · Cari · Kalender (pesanan dan jadwal) · Chat · Profil
-
-Beranda (mata kuliah semester ini) · Notifikasi · Cari (saran tag) · Minta tentor · Filter & urutkan (mode kelas, tag, bentuk kelas, jurusan, rentang tarif) · Hasil pencarian (kartu tentor) · Profil tentor · Chat · Langkah 1 (topik & durasi) · Langkah 2 (mode, tempat & jadwal) · Ringkasan · Detail pesanan (menunggu tentor, bayar QRIS, dana ditahan, selesai, ditolak, kedaluwarsa, dibatalkan, ditinjau) · Ubah jadwal · Batalkan pesanan · Pilih tentor pengganti · Tujuan uang kembali (rekening atau e-wallet) · Bagikan info kelas · Kelas online (meeting di dalam aplikasi) / tatap muka (masukkan kode 4 angka) · Siapa yang belum datang · Tentor tidak hadir & foto tempat (juga bila kode tidak bisa dipakai) · Bantah laporan tidak hadir · Gangguan video call · Konfirmasi selesai (Selesai / Ada masalah) · Ulasan · Riwayat & pesan lagi · Kelas kelompok (halaman tentor versi kelas kelompok, bagikan tautan, tersisa 1 murid) · Ajukan komplain · Hasil komplain · Ajukan garansi · Lapor joki
-
-### Tentor (Persona 2)
-Isi 32 layar tentor ada di [Isi Halaman Tentor](halaman-tentor.md).
-
-Menu bawah: Beranda (Dashboard Mengajar) · Pesanan · Jadwal · Chat · Profil
-
-Mulai mengajar · Onboarding 3 langkah (foto & bio, verifikasi, kelas) · Verifikasi (KTM, email OTP atau bukti aktif kuliah, KHS + sensor) · Status verifikasi · Verifikasi ulang semester · Dashboard Mengajar (prompt jadwal) · Kelas saya (tag, tarif & video) · Halamanmu · Atur kelas kelompok (siapa yang ikut, jumlah murid, harga, jadwal) · Jadwal (jam aktif harian, blok, jeda antar kelas, dan Terima otomatis) · Pesanan (permintaan, terjadwal, riwayat) · Detail permintaan (terima atau tolak) · Detail pesanan · Ubah jadwal · Batalkan kelas · Kelas, meeting, kode 4 angka & daftar hadir · Siapa yang belum datang · Kelas berakhir · Tanggapi laporan atau komplain · Saldo, tujuan penarikan & pencairan

@@ -13,7 +13,7 @@ Murid mengajukan sesi, dan setelah tentor menerima, murid membayar per sesi di m
 - MUST: Detail permintaan di HP tentor menampilkan pendapatan setelah biaya layanan dan batas waktu menjawab, sebelum tentor menerima atau menolak.
 - MUST: Detail permintaan menampilkan nama, kampus, dan semester murid, tanpa jurusannya, supaya penulis ulasan tidak dapat ditebak.
 - MUST: Saat menolak, tentor dapat sekaligus memblokir jam itu.
-- MUST: Form pemesanan terdiri dari dua langkah, lalu ringkasan: Langkah 1 bentuk kelas (hanya bila tentor membuka kelas bersama teman), topik, catatan, dan durasi; Langkah 2 mode, tempat, dan jadwal.
+- MUST: Form pemesanan terdiri dari dua langkah, lalu ringkasan: Langkah 1 topik, bentuk kelas (hanya bila tentor membuka kelas bersama teman), durasi, dan catatan; Langkah 2 mode, tempat, dan jadwal.
 - MUST: Setelah permintaan dikirim, animasi singkat tampil, lalu Detail pesanan terbuka otomatis dengan status Menunggu Persetujuan Tentor, atau Menunggu Pembayaran bila tentor memakai "Terima otomatis".
 - MUST: Detail pesanan adalah satu halaman untuk semua status, dari menunggu tentor, membayar, sampai dana dicairkan.
 - MUST: Batas waktu tentor menjawab dan lama waktu membayar tampil sebelum murid mengajukan permintaan.

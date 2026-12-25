@@ -38,7 +38,7 @@ L('beranda', {
     const kampusAda = ADATENTOR.includes(S.aku.kampus);
     const ajak = S.tentor || S.ajar.langkah > 3 ? '' : `<button class="ajak" data-a="ke:mulaiajar"><span><b>Nilaimu bagus? Coba mengajar</b>Bantu teman belajar, dapat penghasilan.<br><u>Lihat caranya</u></span><i class="gm" data-g="semangat"></i></button>`;
     if (!kampusAda) return `${kartuIngat()}<h2>Belum ada tentor di kampusmu</h2><p class="s">Sementara ini, kamu bisa belajar online dengan tentor kampus lain.</p>${S.kabari ? cat('cek', `<b>Siap</b>Kami kirim email saat ada tentor di ${aman(S.aku.kampus)}.`) : `<button class="tb pucat" style="margin-top:16px" data-a="kabari">${I('lonceng')}Kabari saat ada di kampusku</button>`}<h2 class="jr">Tentor online</h2><div class="pts">${Object.values(TENTOR).slice(0, 4).map(t => pita(t, t.kls[0].k)).join('')}</div>${ajak}`;
-    return `${kartuIngat()}<h2>Mau belajar apa hari ini?</h2><p class="s">Mata kuliah semester ini</p>${tumpukan()}${ajak}`;
+    return `${kartuIngat()}<h2>Mau belajar apa hari ini?</h2><p class="s">Mata kuliah semester ini</p>${tumpukan(KELAS.filter(k => k.smt && pengajar(k.id).length))}${ajak}`;
   },
   masuk(e) { App.an($('.catat', e), [{ transform: 'rotate(-2deg) scale(.5)', opacity: 0 }, { transform: 'rotate(-2deg)', opacity: 1 }], 460, { delay: 420, easing: E.mental }); App.an($('.ingat', e), [{ transform: 'scale(.9)', opacity: 0 }, { transform: 'none', opacity: 1 }], 480, { delay: 460, easing: E.mental }); growieKecil(e); }
 });

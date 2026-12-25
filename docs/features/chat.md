@@ -15,7 +15,6 @@ Seluruh komunikasi murid dan tentor, yaitu chat dan meeting kelas online, berlan
 ## Acceptance Criteria
 - [ ] Pesan berisi nomor HP/medsos tampil tersensor (misalnya `08••••••••`) dan pengirim melihat penjelasan singkat.
 - [ ] Chat tetap tersedia setelah pembayaran dan setelah sesi selesai, kecuali diputus karena laporan ancaman atau pelecehan, tanpa tombol ke aplikasi lain.
-- [ ] Pengguna memahami alasan sensor tanpa merasa dituduh (copy/microcopy ramah).
 
 ## Persona Terkait
 - [Persona 1: Murid](../persona/persona1.md)

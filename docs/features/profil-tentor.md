@@ -10,10 +10,10 @@ Halaman profil yang menampilkan identitas akademik tentor dan kelas yang diajark
 - MUST: Menampilkan foto, bio singkat, asal universitas (sebagai lencana yang jelas), jurusan, dan semester.
 - MUST: Menampilkan daftar kelas beserta tarif per jam yang ditentukan tentor; nama kelas diambil dari mata kuliah di KHS tentor, dan tarif boleh berbeda untuk tiap kelas.
 - MUST: Tentor menambahkan tag atau kata kunci pada tiap kelas untuk menjelaskan materi yang diajarkan (misalnya Dasar Pemrograman, Java, Python); setiap kelas wajib memiliki minimal 1 dan maksimal 5 tag, dan tag tampil di profil dan kartu hasil pencarian.
-- MUST: Saat tentor mengetik tag, sistem menampilkan saran tag yang sudah ada; tentor dapat memilih saran atau membuat tag baru. Saran tag awal diambil dari mata kuliah yang paling sering disebut sulit di survei AmiGrow.
+- MUST: Saat tentor mengetik tag, sistem menampilkan saran tag yang sudah ada; tentor dapat memilih saran atau membuat tag baru.
 - MUST: Pencarian mencocokkan nama kelas dan tag, sehingga murid menemukan kelas yang setara dari kampus lain walaupun nama mata kuliahnya berbeda.
 - MUST: Murid dapat menyaring hasil pencarian berdasarkan mode kelas, tag, dan bentuk kelas (Privat atau Kelompok). Filter Online menampilkan semua tentor; filter Tatap muka hanya menampilkan tentor di universitas atau kota kampus yang sama dengan murid.
-- MUST: Murid dapat menyaring berdasarkan rentang tarif per jam dan mengurutkan hasil: Relevan (default), Tarif termurah, atau Rating tertinggi.
+- MUST: Murid dapat menyaring berdasarkan tarif paling tinggi per jam dan mengurutkan hasil: Relevan (default), Tarif termurah, atau Rating tertinggi.
 - MUST: Halaman Cari menampilkan pencarian terakhir murid sebelum ia mengetik.
 - MUST: Bila pencarian tidak menemukan tentor, menampilkan saran mengubah filter dengan tombol cepat (misalnya Coba Online atau Hapus filter tarif).
 - MUST: Kota pengguna diambil dari kota kampus yang dipilih saat pertama membuka AmiGrow; kampus yang memiliki beberapa lokasi memilih lokasi kampusnya.
@@ -56,7 +56,7 @@ Halaman profil yang menampilkan identitas akademik tentor dan kelas yang diajark
 - [ ] Saat tentor mengetik tag, saran tag yang sudah ada muncul, dan tentor tetap dapat menyimpan tag baru.
 - [ ] Jenjang tentor terlihat di profil dan tidak menjadi filter wajib pencarian.
 - [ ] Tentor dapat menambah dan menghapus tag per kelas (minimal 1, maksimal 5), dan tag tampil di profil dan kartu hasil pencarian.
-- [ ] Murid dapat mengatur rentang tarif dan mengubah urutan hasil; urutan default adalah Relevan.
+- [ ] Murid dapat mengatur tarif paling tinggi dan mengubah urutan hasil; urutan default adalah Relevan.
 - [ ] Hasil pencarian kosong menampilkan saran dan tombol cepat untuk mengubah filter.
 - [ ] Filter Privat hanya menampilkan kelas privat, dan filter Kelompok hanya menampilkan kelas kelompok.
 - [ ] Kartu pengingat tampil di atas mata kuliah hanya bila ada pesanan yang menunggu pembayaran, kelas hari ini, laporan tidak hadir yang bisa dibantah, pilihan "tersisa 1 murid", usulan ubah jadwal dari tentor, kelas yang dibatalkan tentor, atau permintaan yang ditolak atau kedaluwarsa dan belum dibuka.

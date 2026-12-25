@@ -28,7 +28,7 @@ Menu bawah tampil di layar 1 sampai 3, 17, 21, dan 38: Beranda, Cari, Kalender, 
 **Tujuan:** murid menemukan mata kuliahnya walaupun namanya berbeda di kampus lain.
 
 1. Kolom "Cari mata kuliah atau topik"
-2. Sebelum mengetik: pencarian terakhir
+2. Sebelum mengetik: pencarian terakhir, lalu "Mata kuliah semester ini"
 3. Saat mengetik: saran nama kelas dan tag, misalnya "Kalkulus 1" dan "Turunan"
 
 **Tombol:** saran atau tombol cari di keyboard membuka hasil pencarian.
@@ -51,7 +51,7 @@ Menu bawah tampil di layar 1 sampai 3, 17, 21, dan 38: Beranda, Cari, Kalender, 
 
 **Tombol:** kartu tentor membuka layar 4. Kartu kelas kelompok membuka layar 4 dengan kelas itu paling atas.
 
-**Isi filter:** mode, tag, bentuk kelas (Privat atau Kelompok), jurusan, dan rentang tarif. **Urutan:** Relevan, Tarif termurah, Rating tertinggi.
+**Isi filter:** mode, tag, bentuk kelas (Privat atau Kelompok), jurusan, dan tarif paling tinggi. **Urutan:** Relevan, Tarif termurah, Rating tertinggi.
 
 | Keadaan | Yang tampil |
 |---|---|
@@ -93,10 +93,10 @@ Nama kelas dan tentor tampil di atas layar 5 dan 6. Harga tampil di bawah, di sa
 **Tujuan:** tentor tahu apa yang harus disiapkan, dan murid tahu harganya.
 
 1. Penanda "Langkah 1 dari 2"
-2. **Bentuk kelas:** Privat atau Bersama teman. Hanya tampil bila tentor membuka kelas kelompok lewat tautan. "Bersama teman" menampilkan harga per orang per jam dan batas jumlah murid
-3. **Topik:** diambil dari tag kelas, misalnya Turunan, Integral, Limit. Boleh lebih dari satu
-4. **Catatan (opsional):** "Contoh: aku bingung di aturan rantai"
-5. **Durasi:** 60, 90, atau 120 menit, masing-masing dengan harganya
+2. **Topik:** diambil dari tag kelas, misalnya Turunan, Integral, Limit. Boleh lebih dari satu
+3. **Bentuk kelas:** Privat atau Bersama teman. Hanya tampil bila tentor membuka kelas kelompok lewat tautan. "Bersama teman" menampilkan harga per orang per jam dan batas jumlah murid
+4. **Durasi:** 60, 90, atau 120 menit, masing-masing dengan harganya
+5. **Catatan (opsional):** "Contoh: aku bingung di aturan rantai"
 
 **Tombol:** "Lanjut", aktif setelah topik dan durasi dipilih.
 
@@ -221,7 +221,7 @@ Bila tidak ada tentor lain: "Belum ada tentor lain untuk kelas ini." Tombol "Cob
 ### 11. Splash dan onboarding
 **Tujuan:** pengguna baru paham AmiGrow dalam beberapa detik, lalu langsung masuk.
 
-1. Splash: logo AmiGrow
+1. Splash: wajah Growie, lalu logo AmiGrow
 2. Tiga layar geser, masing-masing satu gambar dan satu kalimat:
     - "Every Friend Has Something to Teach"
     - "Learn from Someone Who Gets You"

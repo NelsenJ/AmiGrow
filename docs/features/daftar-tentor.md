@@ -31,7 +31,6 @@ Satu akun memiliki mode Belajar dan Mengajar. Pendaftaran tentor dibuka dari mod
 - [ ] Kelas tidak dapat disimpan tanpa minimal 1 tag, dan tag dibatasi maksimal 5 per kelas.
 - [ ] Tentor dapat menyimpan kelas tanpa video micro-teaching.
 - [ ] Pengguna dapat berpindah antara mode Belajar dan Mengajar dari satu tombol.
-- [ ] Usability test manual ke 5 mahasiswa: minimal 80% (4 dari 5) peserta menyelesaikan langkah pertama tanpa bantuan.
 
 ## Persona Terkait
 - [Persona 2: Tentor](../persona/persona2.md)

@@ -67,7 +67,7 @@ Menu bawah mode Mengajar: Beranda, Pesanan, Jadwal, Chat, Profil. Saldo dibuka d
 2. Email kampus yang berakhiran `.ac.id`, lalu enam kotak kode OTP
 3. Tautan "Tidak punya email kampus"
 
-**Tombol:** "Kirim kode", lalu "Verifikasi". "Kirim ulang" tersedia setelah hitung mundur.
+**Tombol:** "Kirim kode". Kode diperiksa otomatis setelah angka ke-6. "Kirim ulang" tersedia setelah hitung mundur.
 
 | Keadaan | Yang tampil |
 |---|---|
@@ -365,7 +365,7 @@ Sama dengan layar 24 murid, dengan tambahan:
 2. Pendapatan: "Rp52.500, dikurangi biaya layanan 5% Rp2.625, menjadi Rp49.875"
 3. "Cair setelah murid menekan Selesai, atau otomatis paling lambat Jumat, 11.30."
 
-**Tombol:** "Ke Beranda". Tidak ada catatan untuk murid atau bonus, karena tidak ada di aturan.
+**Tombol:** "Ke Beranda".
 
 ## Uang
 
@@ -470,7 +470,7 @@ Bagian ini melengkapi tombol yang tujuannya belum tertulis di layar 1 sampai 32.
 | 2. "Lanjut" | Layar 3 |
 | 3. "Mulai verifikasi" | Layar 4, lalu 5, lalu 6. Menekan satu baris membuka dokumen itu saja |
 | 4. "Pakai foto ini" | Layar 5 |
-| 5. "Verifikasi" | "Email kampusmu terverifikasi." Lalu layar 6 |
+| 5. Angka ke-6 dari kode terisi | "Email kampusmu terverifikasi." Lalu layar 6 |
 | 5. "Tidak punya email kampus" | Pilih file atau foto, pratinjau, lalu "Kirim". Setelah itu layar 6 |
 | 7. Video 1 menit | Lembar "Rekam video" dan "Pilih dari galeri", lalu pratinjau dengan "Pakai video ini" dan "Ulangi". Lebih dari 1 menit: "Video paling lama 1 menit. Pilih video lain." |
 | 7, 11. "Nanti saja" (setelah kelas pertama tersimpan) | Layar 9 |

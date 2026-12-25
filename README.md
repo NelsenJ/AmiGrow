@@ -1,7 +1,6 @@
 # AmiGrow
 
 > **Amigo** (teman) + **Grow** (berkembang)
-> Every Friend Has Something to Teach
 
 ## Overview
 AmiGrow adalah aplikasi les privat antar-mahasiswa dengan sistem bayar per sesi. Mahasiswa yang kesulitan memahami mata kuliah belajar dari kakak tingkat atau teman sebaya yang nilainya sudah diperiksa.
@@ -9,21 +8,21 @@ AmiGrow adalah aplikasi les privat antar-mahasiswa dengan sistem bayar per sesi.
 ## Prototype
 > **Link:** [nelsenj.github.io/AmiGrow/prototipe](https://nelsenj.github.io/AmiGrow/prototipe/).
 
-## Cakupan Desain
-- Aplikasi mobile untuk murid (mode Belajar) dan tentor (mode Mengajar)
-- Alur utama: cari, pesan, bayar, belajar, ulasan, dan daftar menjadi tentor
-- Keadaan kosong, gagal, ditolak, batal, dan komplain
+## Maskot
+<p align="center">
+  <img src="assets/logo/logo.png" alt="Logo AmiGrow" width="420">
+</p>
 
-## Kalimat dan Maskot
-| Layar onboarding | Kalimat |
-|---|---|
-| Pembuka | Every Friend Has Something to Teach |
-| Untuk murid | Learn from Someone Who Gets You |
-| Untuk tentor | Share Your Skills. Earn Your Worth. |
-
-- **Growie** adalah maskot murid (kacamata di atas kepala). **Migow** adalah maskot tentor (kacamata di mata). Gambarnya ada di `assets/maskot/`.
-- Bahasa di dalam aplikasi: Indonesia. Kalimat onboarding di atas tetap berbahasa Inggris.
-- Onboarding tidak menampilkan kategori ilmu. Pencarian memakai nama kelas, tag, dan jurusan.
+<table align="center">
+  <tr>
+    <td align="center"><img src="assets/maskot/murid-sapa.png" alt="Growie, maskot murid" width="200"></td>
+    <td align="center"><img src="assets/maskot/tentor-sapa.png" alt="Migow, maskot tentor" width="244"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Growie</b><br>Maskot murid</td>
+    <td align="center"><b>Migow</b><br>Maskot tentor</td>
+  </tr>
+</table>
 
 ## Problem & Solution
 | | Deskripsi |
@@ -92,11 +91,11 @@ Label cakupan: **Nasional**, **Pendekatan** (sekunder atau mengukur hal berdekat
 4. **Edge cases ditangani:** alur penolakan, komplain, dan refund punya desain yang jelas.
 
 ## Tech Stack (Design Stack)
-- **Design & Prototyping:** Figma (high-fidelity + prototype interaktif)
+- **Design & Prototyping:** desain high-fidelity di Figma, dan prototipe interaktif lengkap versi web di folder `prototipe/` (data contoh)
 - **Research & Flow:** Figma / FigJam (user flow, user journey, information architecture)
-- **Usability Testing:** uji manual prototype Figma ke 5 mahasiswa dari jurusan berbeda; tugas: mencari dan memesan tentor, serta onboarding tentor; target 80% peserta menyelesaikan tugas tanpa bantuan
+- **Usability Testing:** uji manual prototipe web ke 5 mahasiswa dari jurusan berbeda; tugas: mencari dan memesan tentor, serta onboarding tentor; target 80% peserta menyelesaikan tugas tanpa bantuan
 - **Design System:** Figma Variables + Components (warna, tipografi, spacing, komponen reusable)
-- **Platform target:** Mobile app; desain dibuat di Figma dengan frame iPhone 16 (393 × 852)
+- **Platform target:** Mobile app; desain di Figma memakai frame iPhone 16 (393 × 852), dan prototipe web menampilkan layar ukuran HP
 - **Website:** tidak didesain sekarang. Bila dibuat, website memiliki fitur yang sama dengan aplikasi mobile; keduanya memakai akun dan data yang sama, sehingga pesanan, chat, dan status dana selalu sama di kedua tempat
 - **Alasan platform mobile:** mayoritas mahasiswa mengakses lewat HP, dan fitur membutuhkan HP (kamera untuk KTM/KHS, bukti hadir kelas tatap muka, notifikasi, dan meeting kelas online). Data pendukung: [Akses internet](docs/data/data.md#akses-internet) (data pendekatan, bukan kepemilikan smartphone mahasiswa).
 
@@ -139,6 +138,7 @@ AmiGrow/
 │   └── data/
 │       ├── data.md (data yang dipakai, per topik D1 sampai D10)
 │       └── survei.md (pertanyaan survei sendiri)
+├── prototipe/ (prototipe web, buka index.html)
 └── assets/
     ├── logo/
     └── maskot/
@@ -150,7 +150,7 @@ AmiGrow/
 |---|---|
 | [docs/persona/persona1.md](docs/persona/persona1.md) | Persona 1: Murid |
 | [docs/persona/persona2.md](docs/persona/persona2.md) | Persona 2: Tentor |
-| [docs/persona/persona-flow.md](docs/persona/persona-flow.md) | Core user flows dan daftar layar per persona |
+| [docs/persona/persona-flow.md](docs/persona/persona-flow.md) | Core user flows per persona |
 | [docs/persona/halaman-murid.md](docs/persona/halaman-murid.md) | Isi 42 layar murid dan layar umum |
 | [docs/persona/halaman-tentor.md](docs/persona/halaman-tentor.md) | Isi 32 layar tentor |
 

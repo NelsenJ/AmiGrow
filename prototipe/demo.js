@@ -9,6 +9,7 @@ const sapu = () => {
     if (o.st == 'tunggu' && S.kini > batasJawab(o)) { if (o.pengganti) kembalikan(o, hargaO(o), 'pengganti', 't'); else { o.st = 'lewat'; o.lihat = 0; } }
     if (o.st == 'bayar' && S.kini > o.batasBayar) { o.st = 'lewat'; o.lewatBayar = 1; o.lihat = 0; }
     if (o.peran == 't' && o.st == 'ditahan' && o.teman && bayarT(o) < 2 && !o.mulaiKelas && S.kini > o.mulai - JAMMS) { kembalikan(o, 0, 'kurang', ''); continue; }
+    if (o.sisa1 && o.st == 'ditahan' && S.kini > o.mulai - JAMMS) { kembalikan(o, hargaO(o), 'sisaLewat', ''); continue; }
     if (o.st == 'ditahan' && !o.laporan && !o.ganggu && S.kini > selesaiO(o) + 5 * MNT) tandaiSelesai(o, 1);
     if (o.st == 'selesai' && S.kini > selesaiO(o) + HARIMS) { o.st = 'cair'; if (o.peran == 't' && !o.masukSaldo) uangMasuk(o); }
     if (o.usul?.st == 'tunggu' && S.kini > o.usul.batas) o.usul.st = 'tolak';
@@ -42,7 +43,7 @@ const kejadianMurid = o => {
     if (!o.mulaiKelas && !o.ganggu) {
       if (s <= 12 * MNT) tb(`${n} melaporkan kamu tidak hadir`, () => laporT(o));
       if (kel?.some(x => !x.b)) tb('Teman membayar', () => { kel.find(x => !x.b).b = 1; segarPesanan(o); }, kel.every(x => !x.b));
-      if (s > 12 * MNT) tb(hariIni(o) ? 'Lompat ke 10 menit sebelum kelas' : 'Lompat ke jam kelas', async () => { await lompatKe(o.mulai - 10 * MNT); App.surat({ i: o.m == 'o' ? 'video' : 'pin', j: `${judulO(o)} mulai ${jam(o.mulai)}`, x: o.m == 'o' ? 'Kelasnya sudah dibuka.' : o.tempat, ke: `detail:${o.id}` }); }, 1);
+      if (s > 12 * MNT) tb(hariIni(o) ? 'Lompat ke 10 menit sebelum kelas' : 'Lompat ke jam kelas', async () => { await lompatKe(o.mulai - 10 * MNT); if (o.st == 'batal') return segarPesanan(o), App.surat({ i: 'uang', j: `${judulO(o)} dibatalkan`, x: 'Uangmu kembali penuh.', ke: `detail:${o.id}` }); App.surat({ i: o.m == 'o' ? 'video' : 'pin', j: `${judulO(o)} mulai ${jam(o.mulai)}`, x: o.m == 'o' ? 'Kelasnya sudah dibuka.' : o.tempat, ke: `detail:${o.id}` }); }, 1);
       if (s > HARIMS && !u && !kel) tb(`${n} minta pindah jadwal`, () => { const b = o.mulai + HARIMS; o.usul = { dari: 't', mulai: b, st: 'tunggu', batas: S.kini + 12 * JAMMS }; segarPesanan(o); App.surat({ i: 'tanggal', j: `${n} minta pindah jadwal`, x: `Ke ${hj(b)}`, ke: `ubahjadwal:${o.id}` }); });
       if (s > 60 * MNT) tb(`${n} membatalkan`, () => { const x = !kel && s < HARIMS; if (x && penggantiJam(o).length) { o.st = 'batal'; o.oleh = 't'; o.pilihan = 1; o.lihat = 0; } else kembalikan(o, H, 'tentor', 't'); segarPesanan(o); App.surat({ i: 'awas', j: `${n} membatalkan ${judulO(o)}`, x: x ? 'Pilih tentor pengganti atau uang kembali.' : 'Uangmu kembali penuh.', ke: `detail:${o.id}` }); });
       if (kel?.some(x => x.b) && s > 2 * JAMMS) tb('Teman lain batal, tersisa kamu', async () => { kel.length = 0; await lompatKe(o.mulai - 2 * JAMMS); o.sisa1 = 1; App.surat({ i: 'orang', j: 'Tinggal kamu di kelas ini', x: `Pilih sebelum ${jam(o.mulai - JAMMS)}`, ke: `tersisa:${o.id}` }); App.buka('tersisa', { id: o.id }); });
