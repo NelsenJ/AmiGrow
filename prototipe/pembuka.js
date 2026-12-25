@@ -117,7 +117,7 @@ const { splash, sambungan } = (() => {
 
   L('sambut', {
     kls: 'smbt', gerak: 'pudar', akar: 1, tab: null, utuh: 1, isi: () => '',
-    a: { lewati() { ingatKunjungan(1); App.buka('dataawal', { f: {}, s: 0 }); }, lanjutS() { const q = App.cur.pmb, n = q.tuju ?? Math.round(q.p); n >= 2 ? LAYAR.sambut.a.lewati() : q.ke(n + 1); } },
+    a: { lewati() { App.buka('dataawal', { f: {}, s: 0 }); }, lanjutS() { const q = App.cur.pmb, n = q.tuju ?? Math.round(q.p); n >= 2 ? LAYAR.sambut.a.lewati() : q.ke(n + 1); } },
     masuk(e, par) { e.pmb = new Pembuka(e, par); if (par.splash) e.classList.add('tunggu'); }
   });
 

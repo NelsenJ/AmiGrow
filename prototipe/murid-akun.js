@@ -2,7 +2,6 @@
 
 /* keadaan sebelum punya akun */
 const jadiTamu = () => { S.akun = false; S.pesanan = []; S.notif = []; S.chat = {}; S.belumBaca = {}; S.riwayatCari = []; S.tujuan = null; S.tamu = 1; };
-const ingatKunjungan = v => { try { if (v) localStorage.setItem('amigrow-lihat', '1'); return localStorage.getItem('amigrow-lihat'); } catch { return null; } };
 
 /* 11. Splash dan onboarding ada di pembuka.js */
 

@@ -86,7 +86,8 @@ const Demo = {
   /* membuka satu layar memakai data contoh yang baru, supaya selalu pas */
   lompat(f) { App.stop(); Laci.tutup(true); $$('.layarvideo,.surat,.kabar,.lompat').forEach(e => e.remove()); S = awalS(); Dunia.koin(0); App.tumpuk = []; f(); }
 };
-const mulaiUlang = () => { S = awalS(); App.tumpuk = []; App.stop(); Laci.tutup(true); App.buka('beranda', {}, { akar: true, gerak: 'pudar' }); };
+/* simpanan dihapus, lalu penguji mulai lagi dari splash seperti baru pertama kali membuka */
+const mulaiUlang = () => { Simpan.hapus(); Demo.lompat(mulaiAwal); };
 /* menyiapkan pesanan contoh untuk melompat ke satu keadaan */
 const contoh = (x = {}) => { const o = { id: ++S.no, peran: 'm', t: 'rara', k: 'kalkulus', topik: ['Turunan'], cat: 'Aku bingung di aturan rantai', bentuk: 'privat', d: 90, m: 't', tempat: 'Universitas MDP', mulai: Date.UTC(2026, 9, 15, 10), h: 35000, st: 'tunggu', dikirim: S.kini, teman: null, ...x }; if (o.m == 'o') o.tempat = ''; if (['ditahan', 'selesai', 'cair', 'tinjau'].includes(o.st)) o.dibayar ??= S.kini - 20 * JAMMS; if (o.st == 'bayar') o.batasBayar ??= batasBayar(o, S.kini); S.pesanan.unshift(o); return o; };
 /* membuka layar dengan layar utama di bawahnya, supaya tombol kembali masuk akal */
@@ -123,17 +124,43 @@ DAFTARLAYAR.unshift({ g: 'Pembuka dan akun', m: 'belajar', L: [['11. Splash dan 
 /* ---------- mulai ---------- */
 /* tentor contoh menjawab sendiri setelah beberapa detik, dan pembayaran masuk setelah QR disimpan */
 const otomatis = () => { const t = App.atas; if (t?.id != 'detail' || Laci.ada || Demo.ada) return; const o = psn(t.par.id); if (!o || o.peran != 'm') return; o.lama = (o.lama || 0) + 1; if (o.st == 'tunggu' && t.par.baru && o.lama > 9) { S.kini += 14 * MNT; terima(o); o.lama = 0; } if (o.st == 'bayar' && o.disimpan && ++o.disimpan > 5) { o.disimpan = 0; lunas(o); } };
-const detik = () => { S.kini += 1000; $('.sb .jm').textContent = jam(S.kini); $$('[data-batas]').forEach(e => { e.textContent = hitungMundur(+e.dataset.batas); }); if (document.hidden) return; otomatis(); LAYAR[App.atas?.id]?.detik?.(App.atas.par); };
+const detik = () => { S.kini += 1000; $('.sb .jm').textContent = jam(S.kini); $$('[data-batas]').forEach(e => { e.textContent = hitungMundur(+e.dataset.batas); }); if (document.hidden) return; if (++Simpan.hitung % 3 == 0) Simpan.tulis(); otomatis(); LAYAR[App.atas?.id]?.detik?.(App.atas.par); };
 /* tombol kembali di HP Android mengikuti layar aplikasi */
 const jaga = () => { try { history.pushState({ amigrow: 1 }, ''); } catch { } };
 addEventListener('popstate', () => { if (Demo.ada) Demo.tutup(); else if (App.balik() === false) return; jaga(); });
 const mulai = d => {
   App.ukur(); Dunia.siap(); addEventListener('resize', () => { const f = document.activeElement?.matches?.('input,textarea'); if (f && App.hpAsli) return; const H = App.H; App.ukur(); if (Math.abs(H - App.H) > 2) App.segar({ diam: 1 }); });
-  if (d?.S) { S = d.S; Demo.siap(); App.tumpuk = d.tumpuk.slice(0, -1); const t = d.tumpuk.at(-1); App.tumpuk.push(t); App.pindah(null, t, 1); }
-  else { Demo.siap(); mulaiAwal(); }
+  Demo.siap(); const d0 = d?.S ? d : Simpan.baca(); if (!d0 || !lanjutkan(d0)) mulaiAwal();
   setInterval(detik, 1000); addEventListener('pointerdown', jaga, { once: true });
 };
-const mulaiAwal = () => { if (ingatKunjungan()) return splash(() => App.buka('beranda', {}, { akar: true })); jadiTamu(); splash(() => App.buka('sambut', { s: 0, splash: 1 }, { akar: true })); };
-const hot = window.claude?.hot; hot?.snapshot?.(() => ({ S, tumpuk: App.tumpuk.map(t => ({ id: t.id == 'kirim' ? 'beranda' : t.id, par: JSON.parse(JSON.stringify(t.par)) })) }));
+const mulaiAwal = () => { jadiTamu(); splash(() => App.buka('sambut', { s: 0, splash: 1 }, { akar: true })); };
+/* ---------- simpanan: layar terakhir dan semua isian disimpan di browser penguji, supaya muat ulang tidak mengulang dari awal ---------- */
+const keadaan = () => {
+  let t = App.tumpuk;
+  /* permintaan yang sedang terbang ke tentor dilanjutkan di detail pesanannya, supaya tidak terkirim dua kali */
+  if (App.sibuk || App.atas?.id == 'kirim') t = [{ id: 'beranda', par: {} }, { id: 'detail', par: { id: S.pesanan[0].id, baru: 1 } }];
+  /* kata sandi yang diketik tidak ikut disimpan */
+  return JSON.parse(JSON.stringify({ v: 1, S, tumpuk: t.map(t => ({ id: t.id, par: t.par, gulir: t == App.atas ? $('.gulir', App.cur)?.scrollTop || 0 : t.gulir || 0 })) }, (k, v) => k == 'sandi' || k == 'splash' ? undefined : v));
+};
+const Simpan = {
+  kunci: 'amigrow-simpan', hitung: 0,
+  baca() { try { const d = JSON.parse(localStorage.getItem(this.kunci)); return d?.v == 1 && d.S && d.tumpuk?.length ? d : null; } catch { return null; } },
+  /* selama splash belum ada yang perlu disimpan: kalau dimuat ulang, splash diputar lagi */
+  tulis() { if (!App.atas || App.atas.par.splash) return; try { localStorage.setItem(this.kunci, JSON.stringify(keadaan())); } catch { } },
+  /* disimpan sebentar setelah penguji mengetuk, mengetik, atau menggulir, saat browser sedang senggang */
+  nanti() { clearTimeout(this.tn); this.tn = setTimeout(() => window.requestIdleCallback ? requestIdleCallback(() => this.tulis(), { timeout: 500 }) : this.tulis(), 250); },
+  hapus() { clearTimeout(this.tn); try { localStorage.removeItem(this.kunci); } catch { } }
+};
+/* melanjutkan dari simpanan. Kalau simpanannya rusak atau layarnya sudah tidak ada, mulai dari awal */
+const lanjutkan = d => {
+  const awal = awalS();
+  try {
+    if (d.tumpuk.some(t => !LAYAR[t.id])) throw 0;
+    S = { ...awal, ...d.S, aku: { ...awal.aku, ...d.S.aku }, ajar: { ...awal.ajar, ...d.S.ajar } }; App.tumpuk = d.tumpuk.map(t => ({ ...t, par: t.par || {} })); $('.sb .jm').textContent = jam(S.kini); App.pindah(null, App.atas, -1); return true;
+  } catch { Simpan.hapus(); S = awalS(); App.tumpuk = []; App.stop(); $('.layar').innerHTML = ''; App.cur = null; return false; }
+};
+for (const n of ['click', 'input', 'scroll']) document.addEventListener(n, () => Simpan.nanti(), { capture: true, passive: true });
+addEventListener('pagehide', () => Simpan.tulis()); document.addEventListener('visibilitychange', () => { if (document.hidden) Simpan.tulis(); });
+const hot = window.claude?.hot; hot?.snapshot?.(keadaan);
 hot?.ready ? hot.ready(mulai) : mulai(hot?.data ?? {});
 
