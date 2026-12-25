@@ -93,7 +93,12 @@ Label cakupan: **Nasional**, **Pendekatan** (sekunder atau mengukur hal berdekat
 ## Tech Stack (Design Stack)
 - **Design & Prototyping:** desain high-fidelity di Figma, dan prototipe interaktif lengkap versi web di folder `prototipe/` (data contoh)
 - **Research & Flow:** Figma / FigJam (user flow, user journey, information architecture)
-- **Usability Testing:** uji manual prototipe web ke 5 mahasiswa dari jurusan berbeda; tugas: mencari dan memesan tentor, serta onboarding tentor; target 80% peserta menyelesaikan tugas tanpa bantuan
+- **Usability Testing (rencana):** dua kali uji manual prototipe web, masing-masing ke 5 mahasiswa dari jurusan berbeda
+  1. **Uji pertama:** peserta mencoba prototipe, lalu mengisi SUS (System Usability Scale, 10 pertanyaan tentang kemudahan pemakaian dengan skor 0 sampai 100)
+  2. **Revisi:** desain dan prototipe diperbaiki berdasarkan hasil uji pertama
+  3. **Uji kedua:** tugas yang sama diuji lagi dan SUS diukur lagi, lalu skornya dibandingkan dengan uji pertama
+  - Tugas: mencari dan memesan tentor, serta onboarding tentor
+  - Target: 80% peserta (4 dari 5) menyelesaikan tugas tanpa bantuan
 - **Design System:** Figma Variables + Components (warna, tipografi, spacing, komponen reusable)
 - **Platform target:** Mobile app; desain di Figma memakai frame iPhone 16 (393 × 852), dan prototipe web menampilkan layar ukuran HP
 - **Website:** tidak didesain sekarang. Bila dibuat, website memiliki fitur yang sama dengan aplikasi mobile; keduanya memakai akun dan data yang sama, sehingga pesanan, chat, dan status dana selalu sama di kedua tempat
