@@ -1,13 +1,13 @@
 # AmiGrow
 
 > **Amigo** (teman) + **Grow** (berkembang)
-
 > Every Friend Has Something to Teach
 
 ## Overview
 AmiGrow adalah aplikasi les privat antar-mahasiswa dengan sistem bayar per sesi. Mahasiswa yang kesulitan memahami mata kuliah belajar dari kakak tingkat atau teman sebaya yang nilainya sudah diperiksa.
 
-AmiGrow dikerjakan sebagai project UI/UX untuk lomba. Hasil akhirnya adalah desain dan prototipe Figma.
+## Prototype
+> **Link:** [nelsenj.github.io/AmiGrow/prototipe](https://nelsenj.github.io/AmiGrow/prototipe/).
 
 ## Cakupan Desain
 - Aplikasi mobile untuk murid (mode Belajar) dan tentor (mode Mengajar)
